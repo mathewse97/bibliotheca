@@ -13,7 +13,7 @@ introduction_by: null
 register: null
 framing: null
 format: []
-pages: null
+pages: 896                      # uma fonte só: resenha do Jornal Opção, 2026-12-02; confirmar na editora
 isbn13: "978-85-7326-550-7"
 
 availability_br: null
@@ -24,7 +24,7 @@ links:
 
 verified_fields: [title_as_published, publisher, isbn13]
 research_status: partially_researched
-missing: ["ano", pages, format, "número de edição",
+missing: ["ano", "páginas confirmadas em segunda fonte", format, "número de edição",
           "aparato crítico, introdução e notas",
           "confirmação em fonte tier 1 (página da própria editora)"]
 source_of_record: claude

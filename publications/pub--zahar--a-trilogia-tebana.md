@@ -13,7 +13,7 @@ introduction_by: null
 register: null
 framing: null
 format: []
-pages: null
+pages: 264                      # Companhia das Letras (selo Zahar), Goodreads e Skoob, 2026-12-02
 isbn13: "978-85-7110-081-7"
 
 availability_br: null
@@ -24,7 +24,7 @@ links:
 
 verified_fields: [title_as_published, publisher]
 research_status: partially_researched
-missing: ["ano", pages, format, "número de edição",
+missing: ["ano", format, "número de edição",
           "aparato crítico, introdução e notas",
           "confirmação em fonte tier 1 (página da própria editora)"]
 source_of_record: claude
