@@ -592,6 +592,17 @@ def build():
         d["body_html"] = md(body)
         if isinstance(d.get("publisher"), str) and d["publisher"] in pub_names:
             d["publisher"] = pub_names[d["publisher"]]
+        # Caixas: cada livro traz as próprias páginas (contains[].pages); o
+        # total da publicação é a soma. Se o total estiver escrito, tem de bater.
+        vols = [c.get("pages") for c in (d.get("contains") or []) if isinstance(c, dict)]
+        if any(v is not None for v in vols):
+            if len(vols) < 2 or not all(isinstance(v, int) and v > 0 for v in vols):
+                issues.append({"kind": "paginas-por-livro-incompletas", "where": pid})
+            elif d.get("pages") is None:
+                d["pages"] = sum(vols)
+            elif d["pages"] != sum(vols):
+                issues.append({"kind": "paginas-da-caixa-nao-batem", "where": pid,
+                               "ref": f"{d['pages']} ≠ {sum(vols)}"})
         for c in (d.get("contains") or []):
             wid = c.get("work")
             w = idx["works"].get(wid)

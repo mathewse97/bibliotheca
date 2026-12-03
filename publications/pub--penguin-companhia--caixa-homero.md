@@ -15,7 +15,7 @@ framing: null
 format: []
 packaging: caixa               # valor do vocabulário (embalagem com vários volumes); o nome do produto é 'Box'. Dois volumes
                                # numa embalagem, não duas obras num tomo.
-pages: null
+pages: null                     # total = soma dos livros (o build calcula)
 isbn13: "978-85-6356-094-0"
 
 availability_br: null
@@ -26,7 +26,7 @@ links:
 
 verified_fields: [title_as_published, publisher, isbn13]
 research_status: partially_researched
-missing: ["ano", pages, format, "número de edição",
+missing: ["ano", format, "número de edição",
           "aparato crítico, introdução e notas",
           "confirmação em fonte tier 1 (página da própria editora)"]
 source_of_record: claude
@@ -41,6 +41,7 @@ contains:
     source_text: null
     completeness: null
     apparatus: []
+    pages: 720                     # Companhia das Letras e Skoob, 2026-12-02
   - work: homero--odysseia
     why: "Seu exemplar. A caixa da Penguin-Companhia com a tradução de Frederico Lourenço, direto do grego. A edição bilíngue da Editora 34 entra junto, por escolha sua."
     verdict: recommended
@@ -50,6 +51,7 @@ contains:
     source_text: null
     completeness: null
     apparatus: []
+    pages: 576                     # Companhia das Letras e Skoob, 2026-12-02
     # Objeto que você JÁ POSSUI (dito por você; posse só vale na interface,
     # em state/personal.yaml, que o agente não escreve). Você pretende comprar
     # também as edições bilíngues da Editora 34 (Ilíada e Odisseia).
