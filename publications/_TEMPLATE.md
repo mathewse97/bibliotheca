@@ -30,7 +30,7 @@ format: []                      # capa-dura | brochura | bolso
 packaging: volume               # volume | caixa — o OBJETO é um tomo ou uma
                                 # embalagem com vários? Separa "no mesmo volume"
                                 # de "na mesma caixa" na interface.
-pages: null
+pages: null                     # numa caixa, deixe null: o total é a soma dos contains[].pages
 isbn13: null
 
 availability_br: null           # em-catalogo | esgotado | importacao | usado
@@ -58,6 +58,7 @@ contains:
     source_text: null
     completeness: null          # complete | abridged | selections
     apparatus: []
+    pages: null                 # só em caixas (vários livros físicos): páginas deste livro
 
 # ---- 3 · capa ---------------------------------------------------------------
 # A capa é deste OBJETO, não da obra. Uma obra não tem capa.

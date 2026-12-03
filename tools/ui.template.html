@@ -2162,7 +2162,7 @@ function vPub(id){
     p.year?['Ano',E(p.year)]:null,
     tr?['Tradução',E(tr)]:null,
     p.language?['Idioma',E(langPt(p.language))+(p.bilingual===true?' (bilíngue)':'')]:null,
-    p.pages?['Páginas',E(p.pages)]:null,
+    p.pages?['Páginas',E(pagesTxt(p).replace(/ páginas/,''))]:null,
     p.series?['Série',E(p.series)]:null,
     p.isbn13?['ISBN',E(p.isbn13)]:null].filter(Boolean);
   const cs = p.contains||[];
@@ -2926,7 +2926,14 @@ function gpTitle(it){ return it.title || wTitle(gpWorks(it)[0]); }
 function gpShort(it){ return gpTitle(it).split(':')[0]; }
 function gpLabel(it){ const t = gpShort(it); return t.length>24 ? t.slice(0,23).trimEnd()+'…' : t; }
 function gpAuthors(it){ return [...new Set(gpWorks(it).map(wAuthors))].join(', '); }
-function gpPages(it){ const p = gpPub(it); return (p && +p.pages) || 0; }
+/* Caixas: cada livro tem as próprias páginas (contains[].pages); p.pages é o total. */
+function volPages(p, wid){ const c=(p&&p.contains||[]).find(c=>c.work===wid); return c&&+c.pages||0; }
+function pagesFor(p, wids){ if(!p) return 0;
+  const v=(wids||[]).map(w=>volPages(p,w)); return v.length&&v.every(Boolean) ? v.reduce((a,b)=>a+b,0) : (+p.pages||0); }
+function pagesTxt(p){ if(!p||!p.pages) return '';
+  const cs=(p.contains||[]).filter(c=>+c.pages); if(cs.length<2) return p.pages+' páginas';
+  return p.pages+' páginas no total ('+cs.map(c=>wTitle(c.work)+', '+c.pages).join(' · ')+')'; }
+function gpPages(it){ return pagesFor(gpPub(it), gpWorks(it)); }
 function gpCover(it){ const p = gpPub(it); return p && p.cover && (p.cover.data_uri || p.cover.relative_path) || ''; }
 function gpColl(it){
   const w = W(gpWorks(it)[0]) || {}; const m = (w.memberships||[])[0];
@@ -3026,7 +3033,7 @@ function rcBody(it){
   if(k==='edicao'){ const p=P(id); if(!p) return null; const cov=rcCov(p), cs=p.contains||[], c0=cs[0]||{};
     const f = c0.work ? edFacts(p, c0.work) : '';
     return {kind:'Edição', open:'#/publicacao/'+id, label:pubTitulo(p), h:`<div class="rctop${cov?'':' nocov'}">${cov?`<img class="cover" src="${cov}" alt="Capa de ${E(pubTitulo(p))}">`:''}
-      <div><h3>${E(pubTitulo(p))}</h3><div class="rcs">${[p.publisher,p.year,p.pages?p.pages+' páginas':''].filter(Boolean).map(E).join(' · ')}</div>
+      <div><h3>${E(pubTitulo(p))}</h3><div class="rcs">${[p.publisher,p.year,p.pages?pagesTxt(p):''].filter(Boolean).map(E).join(' · ')}</div>
       ${f?`<div class="rcs">${E(f.charAt(0).toUpperCase()+f.slice(1))}</div>`:''}
       ${cs.length===1&&RC_VER[c0.verdict]?`<span class="rcv">${RC_VER[c0.verdict]}</span>`:''}</div></div>
       ${rcCtx(it.ctx)}
@@ -3060,7 +3067,7 @@ function rcBody(it){
       ['Bilíngue', e=>e.p.bilingual===true?'sim':e.p.bilingual===false?'não':no],
       ['Texto', e=>({complete:'completo',abridged:'abreviado',selections:'seleção',partial:'parcial'})[e.c.completeness]||no],
       ['Aparato', e=>(e.c.apparatus||[]).length?E(e.c.apparatus.map(aparPt).join(', ')):no],
-      ['Páginas', e=>e.p.pages?E(e.p.pages):no],
+      ['Páginas', e=>{ const v=volPages(e.p,id); return v?E(v)+(e.p.pages&&e.p.pages!==v?`<div class="rcs">caixa: ${E(e.p.pages)} no total</div>`:''):e.p.pages?E(e.p.pages):no; }],
       ['Parecer', e=>e.c.why?`<div class="clip">${mdi(e.c.why)}</div>`:no],
       ['Comprar', e=>buyLink(e.p)||'<span class="rcno">sem link</span>'],
     ];

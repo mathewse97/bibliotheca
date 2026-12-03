@@ -322,6 +322,12 @@ Teatro completo VI da Editora 34.
   Mitos e deuses, Impérios, Colonização e conquista). Próximos passos
   possíveis com lugar e tema: usar as marcas no resto do site, ou o mapa
   histórico.
+- **Páginas em caixas (2026-12-03, aprovado pelo Mathews):** numa caixa com
+  vários livros físicos, cada livro traz as próprias páginas
+  (`contains[].pages`) e o build calcula o total. A página da edição mostra o
+  total e cada livro; o Guia do ano conta só o livro do mês. Feito no Box
+  Homero (Ilíada 720, Odisseia 576). A caixa Grandes obras de Shakespeare
+  (Nova Fronteira) tem só o total (1664); falta o número por livro.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido
