@@ -1,10 +1,10 @@
 ---
 id: vernant--les-origines-de-la-pensee-grecque
 id_aliases: []
-title_pt: "A Origem do Pensamento Grego"
+title_pt: "As Origens do Pensamento Grego"   # título da edição brasileira (Record); ajustado por pedido do Mathews, 2026-12-04
 title_original: null            # a pesquisar (§E)
 title_en: null
-alt_titles: []
+alt_titles: ["A Origem do Pensamento Grego"]
 authors: [vernant]
 original_language: null
 form: null                      # book | essay | lecture | dialogue | treatise | novel …
