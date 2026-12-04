@@ -42,7 +42,9 @@ months:
   6:
     - work: hesiodo--erga-kai-hemerai
       before: {work: hesiodo--theogonia, text: "Prometeu e Pandora na Teogonia", note: "Releia esse trecho: os dois poemas contam o mito de jeitos diferentes."}
-      after: {work: vernant--les-origines-de-la-pensee-grecque, note: "Greco-Romana, movimento V: como se passou do mito à razão."}
+    - work: vernant--les-origines-de-la-pensee-grecque   # acrescentado por decisão do Mathews, 2026-12-04
+      before: {work: vernant--mythe-et-religion-en-grece-ancienne, text: "Seu resumo de Mito e Religião na Grécia Antiga", note: "O mesmo autor: lá, os deuses e os ritos; aqui, a passagem do mito à razão na cidade."}
+      after: {work: hadot--quest-ce-que-la-philosophie-antique, note: "O livro de julho: a filosofia que nasce dessa passagem, vivida como modo de vida."}
   7:
     - work: hadot--quest-ce-que-la-philosophie-antique
       before: {work: platao--apologia-sokratous, note: "Curta; Sócrates é o modelo central do livro."}

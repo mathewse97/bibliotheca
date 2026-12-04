@@ -283,6 +283,10 @@ Teatro completo VI da Editora 34.
   viram fio; tema novo "Guerra de Troia" (marcado em Homero, Eneida, Cline,
   Oresteia e nas tragédias troianas); "Mitos e deuses" virou "Deuses e
   heróis". Em 2027: Impérios, Deuses e heróis, Guerra de Troia, Tirania.
+  Em 2026-12-04 entrou *As origens do pensamento grego* (Vernant) em junho,
+  junto com *Os Trabalhos e os Dias*, como ponte entre Hesíodo e Hadot.
+  Paul Veyne (*Os gregos acreditavam em seus mitos?*) foi considerado e ficou
+  de fora, por escolha dele.
 - **Aplicativo instalável (2026-11-26, pedido do Mathews):** o site publicado
   tem manifesto, ícones (o mesmo favicon em PNG, gerado por `tools/icons.js`)
   e service worker (`tools/pages.py`). No Chrome do celular, "Instalar app"
