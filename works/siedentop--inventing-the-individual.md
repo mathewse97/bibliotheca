@@ -32,6 +32,16 @@ relations:
     note: "As duas contam como o Ocidente moderno saiu de dentro do cristianismo: Larry Siedentop pelo lado do direito e da política, Charles Taylor pelo lado da fé e da experiência religiosa."
     by: claude
     proposed: 2026-12-20
+  - type: complements
+    target: berlin--two-concepts-of-liberty
+    note: "Larry Siedentop conta de onde veio a liberdade do indivíduo; Isaiah Berlin mostra como ela se perde quando o poder fala em nome do 'verdadeiro eu' ou do bem coletivo, e coagir passa a ser chamado de libertar."
+    by: claude
+    proposed: 2026-12-20
+  - type: complements
+    target: voegelin--the-new-science-of-politics
+    note: "Duas leituras cristãs do Ocidente moderno: para Larry Siedentop, o liberalismo é herdeiro do cristianismo; para Eric Voegelin, as ideologias totalitárias são uma heresia dele, que quer a salvação dentro da história e por isso disputa o lugar da religião."
+    by: claude
+    proposed: 2026-12-20
 
 provenance:
   - claim: "Belknap Press of Harvard University Press, 2014; tese: as ideias liberais sobre o indivíduo vêm do cristianismo, e não do Renascimento, de John Locke ou do Iluminismo."
