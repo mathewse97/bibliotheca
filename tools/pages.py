@@ -73,16 +73,18 @@ def main():
     # Com os três, o Chrome do celular instala o site como aplicativo, que abre
     # sem a barra do navegador e funciona sem internet, porque a página já traz
     # todos os dados e capas dentro dela.
-    for n in (192, 512):
-        shutil.copyfile(os.path.join(ROOT, "images/icon-%d.png" % n),
-                        os.path.join(SITE, "icon-%d.png" % n))
+    # Abertura: azul liso com só o desenho no centro; ícone da tela inicial com
+    # o degradê (decisão do Mathews, 2026-12-05; ver tools/icons.js).
+    for nome in ("icon-192.png", "icon-512.png", "icon-maskable-512.png"):
+        shutil.copyfile(os.path.join(ROOT, "images", nome), os.path.join(SITE, nome))
     with open(os.path.join(SITE, "manifest.webmanifest"), "w", encoding="utf-8") as f:
         json.dump({
             "name": "Bibliotheca", "short_name": "Bibliotheca", "lang": "pt-BR",
             "start_url": "./", "scope": "./", "display": "standalone",
-            "background_color": "#0F1512", "theme_color": "#0F1512",
-            "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-                      {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}],
+            "background_color": "#093E9C", "theme_color": "#093E9C",
+            "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+                      {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+                      {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         }, f, ensure_ascii=False, indent=1)
     with open(os.path.join(SITE, "sw.js"), "w", encoding="utf-8") as f:
         f.write(SW)
