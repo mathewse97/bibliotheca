@@ -180,3 +180,15 @@ descartes:
   dates: "1596–1650"
   about: "Filósofo e matemático francês. Separou o mundo em duas substâncias, a mente, que pensa, e o corpo, que ocupa espaço, e fez da dúvida metódica o ponto de partida do conhecimento (\"penso, logo existo\")."
   known_for: {title: "Meditações sobre a filosofia primeira", year: "1641"}
+
+paulo:
+  name: "Paulo de Tarso"
+  dates: "c. 5–c. 64/67"
+  about: "Judeu da diáspora, de cidadania romana, que passou de perseguidor a apóstolo dos cristãos. Levou a fé aos não judeus e escreveu as cartas mais antigas do Novo Testamento."
+  known_for: {title: "Carta aos Gálatas", year: "c. 50–55", about: "Defende que a fé, e não a lei judaica, une os fiéis: 'não há judeu nem grego, nem escravo nem livre, nem homem nem mulher'."}
+
+ockham:
+  name: "Guilherme de Ockham"
+  dates: "c. 1287–1347"
+  about: "Frade franciscano e filósofo inglês. Defendeu que só existem coisas individuais, e não as essências gerais, e enfrentou o papa em nome da pobreza franciscana e dos limites do poder da Igreja."
+  known_for: {title: "Diálogo", year: "c. 1334–1346", about: "Longa discussão sobre o poder do papa e do imperador, que limita a autoridade da Igreja sobre os direitos dos fiéis."}

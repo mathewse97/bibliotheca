@@ -337,6 +337,12 @@ Teatro completo VI da Editora 34.
   total e cada livro; o Guia do ano conta só o livro do mês. Feito no Box
   Homero (Ilíada 720, Odisseia 576). A caixa Grandes obras de Shakespeare
   (Nova Fronteira) tem só o total (1664); falta o número por livro.
+- **Siedentop, *Inventing the Individual* (2026-12-20, sugestão e aprovação
+  do Mathews):** entrou em Política, fim do movimento III (complementar,
+  ponte para o IV), em inglês (sem tradução em português encontrada), edição
+  Belknap 2017; Penguin 2015 comparada e preterida (mesmo texto). Relação de
+  tradição oposta com *Entre a Honra e o Nada* (Julio Lobo) e complementar
+  com Charles Taylor. Glossário ganhou Paulo de Tarso e Guilherme de Ockham.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido
