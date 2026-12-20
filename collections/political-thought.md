@@ -226,6 +226,20 @@ sequence:
     edition_pref: {text: "Edipro, trad. Arlindo Veiga dos Santos.", by: voce, verified: false}
     publication_pref: pub--vozes--escritos-politicos-de-santo-tomas-de-aquino--1995   # decisão sua, 2026-10-31 (cartão d-ed-aquino, edição B); a da Edipro fica como alternativa
 
+  # PARTICIPAÇÃO NOVA — sugestão e aprovação do Mathews, 2026-12-20. Estudo de
+  # 2014, não fonte medieval: fica no fim do movimento III porque o assunto é
+  # este período, e serve de ponte para o IV.
+  - work: siedentop--inventing-the-individual
+    role: supplementary
+    demand: moderado
+    why_here: "Explica por que a política moderna pensa a partir do indivíduo:
+               a igualdade das almas diante de Deus, vinda de [[pessoa:paulo|Paulo de Tarso]] e de [[obra:agostinho--de-civitate-dei|Agostinho de Hipona]],
+               vira direito nas mãos dos juristas da Igreja medieval. É a ponte
+               entre [[obra:aquino--de-regno|Tomás de Aquino]] e [[obra:locke--second-treatise|John Locke]]."
+    why_here_by: claude
+    inserted_by: claude
+    publication_pref: pub--belknap--inventing-the-individual--2017
+
   - movement: "IV. Formação da política moderna"
     purpose: "O eixo da coleção. A pergunta muda: deixa de ser qual o melhor
               regime e passa a ser de onde vem o poder e o que o obriga."
