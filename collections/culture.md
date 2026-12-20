@@ -129,6 +129,7 @@ scope_map:
        held_by: [nietzsche--zur-genealogie-der-moral,
                  freud--das-unbehagen-in-der-kultur,
                  weber--die-protestantische-ethik,
+                 henrich--the-weirdest-people-in-the-world,
                  eliot--notes-towards-the-definition-of-culture],
        note: "O conceito de cultura como tal: antropologia, transmissão,
               tradição como mecanismo. Distinto de julgá-la."}
@@ -287,6 +288,21 @@ sequence:
                chegou ao mundo desencantado que [[obra:weber--wissenschaft-als-beruf|a conferência sobre a ciência]] descreve."
     why_here_by: claude
     placement_status: a-confirmar
+
+  # PARTICIPAÇÃO NOVA — sugestão e aprovação do Mathews, 2026-12-20: logo
+  # depois de Weber, que ele retoma.
+  - work: henrich--the-weirdest-people-in-the-world
+    role: critical-response
+    demand: exigente
+    why_here: "Como a cultura se transmite e molda a própria mente: as regras
+               da Igreja medieval sobre casamento desfizeram os clãs e, com o
+               tempo, produziram o ocidental que pensa a partir de si. Retoma
+               a pergunta de [[obra:weber--die-protestantische-ethik|Max Weber]] com outra base, e
+               conversa com [[obra:siedentop--inventing-the-individual|Larry Siedentop]], que conta a mesma origem
+               pelas ideias."
+    why_here_by: claude
+    inserted_by: claude
+    publication_pref: pub--picador--the-weirdest-people-in-the-world--2021
 
   # -------------------------------------------------------------------------
   # ENTRADAS POR LACUNA APROVADA — 2026-09-19. Você aprovou os candidatos de
@@ -610,6 +626,12 @@ tensions:
       - {work: scruton--culture-counts, answer: "O abandono da tradição e o relativismo, sobretudo nas universidades, que deixaram de transmitir a alta cultura."}
       - {work: gregory--the-unintended-reformation, answer: "A ruptura da Reforma, que sem querer acabou com o acordo sobre a verdade e deixou o pluralismo sem um bem comum."}
       - {work: han--muedigkeitsgesellschaft, answer: "A sociedade do desempenho, em que cada um se explora e se esgota, e a informação toma o lugar da narração."}
+  - a: weber--die-protestantische-ethik      # 2026-12-20, com a entrada de Henrich
+    b: henrich--the-weirdest-people-in-the-world
+    about: "O que fez o Ocidente moderno pensar e trabalhar como pensa?"
+    positions:
+      - {work: weber--die-protestantische-ethik, answer: "Uma ética religiosa: o protestantismo ascético, que fez do trabalho metódico um sinal da graça."}
+      - {work: henrich--the-weirdest-people-in-the-world, answer: "A família: a Igreja medieval desfez os clãs com as regras de casamento, e a mente individualista veio daí; a Reforma só acelerou, pela leitura."}
   - a: hume--of-the-standard-of-taste
     b: kant--kritik-der-urteilskraft
     about: "O juízo sobre a beleza é só pessoal, ou pode valer para todos?"
