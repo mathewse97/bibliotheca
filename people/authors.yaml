@@ -632,6 +632,13 @@ vernant:
   about: "Helenista francês, professor no Collège de France, estudioso do mito e da religião gregos."
   note: null
 
+henrich:
+  name_display: "Joseph Henrich"
+  name_variants: []
+  dates: "n. 1968"
+  about: "Antropólogo americano, professor de biologia evolutiva humana em Harvard. Estuda como a cultura se transmite e molda a mente."
+  note: null
+
 siedentop:
   name_display: "Larry Siedentop"
   name_variants: []

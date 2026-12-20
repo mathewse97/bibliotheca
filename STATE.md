@@ -343,6 +343,11 @@ Teatro completo VI da Editora 34.
   Belknap 2017; Penguin 2015 comparada e preterida (mesmo texto). Relação de
   tradição oposta com *Entre a Honra e o Nada* (Julio Lobo) e complementar
   com Charles Taylor. Glossário ganhou Paulo de Tarso e Guilherme de Ockham.
+- **Henrich, *The WEIRDest People in the World* (2026-12-20, sugestão e
+  aprovação do Mathews):** entrou em Cultura, movimento I, logo depois de
+  Weber; edição Picador 2021 (brochura), comparada com a capa dura da FSG
+  2020 (mesmo texto). Relações com Weber (resposta), Siedentop e Lobo
+  (complementares); tensão nova na Cultura: Weber × Henrich.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido
