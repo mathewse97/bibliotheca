@@ -291,6 +291,11 @@ Teatro completo VI da Editora 34.
   tem manifesto, ícones (o mesmo favicon em PNG, gerado por `tools/icons.js`)
   e service worker (`tools/pages.py`). No Chrome do celular, "Instalar app"
   passa a funcionar; abre sem a barra do navegador e funciona sem internet.
+- **Abertura do aplicativo (2026-12-05, aprovado pelo Mathews):** o Android
+  pinta a abertura com uma cor lisa só; ficou o azul do meio do degradê
+  (#093E9C) com o desenho branco no centro, e o ícone da tela inicial é a
+  versão "maskable", com o degradê inteiro (tools/icons.js). Para ver a
+  mudança no celular, pode ser preciso reinstalar o aplicativo.
 - **Woolf pela Cultrix (2026-11-02):** o Mathews escolheu ler a tradução da
   Cultrix (2017, tradutor não confirmado), sabendo que a recomendada é a da
   Oxford. A Cultrix é a `publication_pref` em Greco-Romana; a página da obra
