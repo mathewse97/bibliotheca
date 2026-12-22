@@ -1,0 +1,24 @@
+# Conversa — livros de coleções diferentes que respondem à mesma pergunta.
+# Aprovada pelo Mathews em 2026-12-22 (config/interface-rules.md §21).
+#
+# O que a separa de uma coleção:
+#   - uma pergunta só, poucas obras (3 a 10), de pelo menos duas coleções;
+#   - sem sequência, sem movimentos, sem papéis: a obra continua morando
+#     na coleção dela, e a conversa só aponta para lá;
+#   - a ordem NÃO é escrita aqui: vem das dependências registradas nas
+#     obras (review/dependencias-de-leitura.md). Se metade das obras
+#     depende de outra, o build avisa: isso é um argumento em sequência,
+#     ou seja, uma coleção.
+#
+# Arquivos que começam com _ são ignorados pelo build.
+id: exemplo                     # igual ao nome do arquivo
+question: "A pergunta, que é o título da conversa?"
+summary: "Uma frase que diz do que se trata."
+by: claude                      # quem propôs
+approved: null                  # data da aprovação do Mathews; sem ela, nada entra
+groups:
+  - label: "Nome do grupo"      # o ângulo de cada grupo de obras
+    contrast: false             # true: "outra leitura", que discorda das demais
+    works:
+      - work: id-da-obra
+        why: "O que esta obra responde, numa linha."

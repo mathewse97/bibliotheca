@@ -37,7 +37,7 @@ Nada do que importa fica de fora disso, e nada do que fica de fora importa.
 | `config/` | as regras: curadoria, bibliografia, interface, pesquisa, vocabulários, esquemas | fonte | clone ou download | sim |
 | `sources/` | proveniência congelada: o blueprint fundador e as listas originais | fonte | clone ou download | sim |
 | `state/personal.yaml` | leitura, posse, prioridade pessoal | fonte — e o único arquivo que a interface escreve | clone ou download | sim |
-| `tools/` | `build.py`, `check.py`, `pages.py`, `ui.template.html` | fonte | clone ou download | sim |
+| `tools/` | `build.py`, `check.py`, `pages.py`, `smoke.js`, `ui.template.html`, `ui.styles.css` | fonte | clone ou download | sim |
 | `README.md`, `AGENT.md`, `STATE.md` | mecânica, contrato de leitura, estado operacional | fonte | clone ou download | sim |
 | `.github/workflows/build.yml` | quando construir, conferir e publicar | fonte — mas só tem efeito dentro do GitHub (§12) | clone ou download | sim |
 | `_generated/` | `index.json`, `bibliotheca.html`, `artifact.html` | **derivado** | não sai — reconstrua com `python3 tools/build.py` | não |
@@ -437,6 +437,7 @@ git pull                      # antes de qualquer coisa
 # ... alterações nos arquivos canônicos ...
 python3 tools/build.py        # reconstrói o índice e a interface
 python3 tools/check.py        # aprova ou reprova
+node tools/smoke.js           # percorre a interface inteira (docs/interface.md)
 git add -A && git commit -m "o que mudou, e por quê"
 git push
 ```

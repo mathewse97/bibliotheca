@@ -70,6 +70,19 @@ jobs:
       - name: Conferir a integridade
         run: python3 tools/check.py
 
+      # A interface inteira, tela por tela: erro de JavaScript, link interno
+      # quebrado, tela que passa da largura do celular. Ver tools/smoke.js.
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar o navegador do teste da interface
+        run: npm install --no-save --no-package-lock playwright@1.63.0 && npx playwright install --with-deps chromium
+
+      - name: Percorrer a interface
+        run: node tools/smoke.js
+
       - name: Montar a pasta do site
         if: github.event_name != 'pull_request'
         run: python3 tools/pages.py

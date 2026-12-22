@@ -164,6 +164,7 @@ Detalhes em `README.md` §3. Rodar a build não é ler `_generated/`.
 ```bash
 python3 tools/build.py        # reconstrói
 python3 tools/check.py        # aprova ou reprova — saída 1 significa não entra
+node tools/smoke.js           # percorre a interface inteira (docs/interface.md)
 git add -A && git commit -m "..."
 git push
 ```
