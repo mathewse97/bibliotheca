@@ -29,7 +29,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: adorno-horkheimer--dialektik-der-aufklaerung,
+  - {type: prepares_for, target: adorno-horkheimer--dialektik-der-aufklaerung,
      note: "A [[termo:escola-de-frankfurt|Escola de Frankfurt]] enxerta Freud em [[pessoa:marx|Karl Marx]] para explicar por que a dominação
             é aceita. Sem esta obra, esse enxerto fica invisível."}
 

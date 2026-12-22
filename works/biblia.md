@@ -28,8 +28,12 @@ missing:
 priority_library: null
 obsidian_notes: []
 
-relations: []
-
+relations:
+  - type: prerequisite_for
+    target: jefferson--the-life-and-morals-of-jesus-of-nazareth
+    note: "Jefferson montou o livro recortando os evangelhos; sem eles, os cortes não aparecem."
+    by: claude
+    proposed: 2026-12-22
 derived_from:
   source: bootstrap-import
   collection: religion

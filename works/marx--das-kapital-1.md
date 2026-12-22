@@ -21,7 +21,12 @@ research_status: partially_researched
 missing: []
 priority_library: null
 
-relations: []
+relations:
+  - type: prepares_for
+    target: lukacs--geschichte-und-klassenbewusstsein
+    note: "A reificação de Lukács vem do fetichismo da mercadoria, no capítulo 1 de O Capital."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

@@ -32,6 +32,11 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: aristoteles--poietike
+    note: "Ajuda ter na memória uma tragédia completa, além de [[obra:sofocles--oidipous-tyrannos|*Édipo Rei*]]."
+    by: claude
+    proposed: 2026-12-22
   - type: literary_treatment_of
     target: hobbes--leviathan
     note: "A trilogia termina instituindo um tribunal: a vingança privada é substituída por uma instituição que julga. É o problema de Hobbes, encenado dois mil anos antes dele."

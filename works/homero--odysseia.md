@@ -22,6 +22,11 @@ priority_library: null          # curatorial; a ordem da lista é escopo de cole
 obsidian_notes: []
 
 relations:
+  - type: prerequisite_for
+    target: virgilio--aeneis
+    note: "A primeira metade da Eneida refaz as viagens de Ulisses; sem a Odisseia, a reescrita não aparece."
+    by: claude
+    proposed: 2026-12-22
   - type: continues
     target: homero--ilias
     note: "A *Odisseia* conta a volta para casa de um dos heróis da guerra de Troia narrada na *Ilíada*, e supõe o mundo e os personagens dela."
@@ -47,7 +52,7 @@ Poema épico atribuído a Homero, composto em grego na época arcaica. Narra o l
 
 - **A pergunta:** o que é voltar para casa, e o que faz de alguém quem ele é?
 - **Onde está o centro:** os cantos I a IV (Telêmaco procura notícias do pai); IX a XII (Ulisses conta as suas aventuras: o Ciclope, Circe, a descida aos mortos, as sereias); e XVII a XXIV (a volta a Ítaca disfarçado de mendigo, os reconhecimentos e a vingança contra os pretendentes).
-- **Postura:** A narrativa não segue a ordem dos fatos: começa no meio e volta pelas lembranças de Ulisses. Repare na astúcia como virtude, e nas cenas de reconhecimento. Leia depois da *Ilíada*.
+- **Postura:** A narrativa não segue a ordem dos fatos: começa no meio e volta pelas lembranças de Ulisses. Repare na astúcia como virtude, e nas cenas de reconhecimento. Leia depois da [[obra:homero--ilias|*Ilíada*]].
 
 ## Fatos
 

@@ -22,6 +22,11 @@ priority_library: null          # curatorial; ★ da lista é escopo de coleçã
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: hoppe--democracy-the-god-that-failed
+    note: "Hoppe assume a fundamentação de Rothbard, não a refaz."
+    by: claude
+    proposed: 2026-12-22
   - type: opposing_tradition_to
     target: rawls--a-theory-of-justice
     note: "Duas teorias da justiça opostas no ponto central: a redistribuição como exigência da justiça em Rawls, como violação de direitos em Rothbard."

@@ -29,7 +29,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: popper--the-open-society,
+  - {type: prepares_for, target: popper--the-open-society,
      note: "Popper ataca o historicismo — a tese de que a história tem leis e
             direção. É aqui que essa tese é enunciada de forma direta."}
 
@@ -73,9 +73,10 @@ autores e só foi publicada em 1932.
 
 ## Lugar na biblioteca
 
-Fecha `political-thought--g03`. É o alvo declarado de Popper, *A Sociedade
-Aberta e Seus Inimigos*, e o pressuposto de Lukács, *História e Consciência
-de Classe* — e a coleção tinha os dois sem ter isto.
+Fecha `political-thought--g03`. É um dos alvos de Popper, *A Sociedade
+Aberta e Seus Inimigos*, que ataca a tese de que a história tem leis e
+direção. Para Lukács, *História e Consciência de Classe*, a preparação é
+*O Capital*: é de lá que vem a reificação.
 
 ## Edições — pesquisa de 2026-10-09
 

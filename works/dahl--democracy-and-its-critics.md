@@ -41,4 +41,4 @@ A obra maior de Robert Dahl, cientista político americano, publicada em 1989. E
 
 - **A pergunta:** a democracia é o melhor fundamento para o direito de governar, e o que responder a quem diz que não?
 - **Onde está o centro:** as partes II e III, com a crítica anarquista e a crítica da "guardiania" (o governo dos que sabem, de [[pessoa:platao|Platão]] a [[pessoa:lenin|Lênin]]) e as respostas de Dahl; e a parte V, sobre a poliarquia.
-- **Postura:** É longo e argumentativo: Dahl expõe o adversário com o melhor argumento dele, antes de responder. Leia depois de [[obra:dahl--on-democracy|*Sobre a Democracia*]], que dá o mapa, e ao lado de Platão, cuja [[obra:platao--politeia|*República*]] é o primeiro dos críticos.
+- **Postura:** É longo e argumentativo: Dahl expõe o adversário com o melhor argumento dele, antes de responder. Leia depois de [[obra:dahl--on-democracy|*Sobre a Democracia*]], que dá o mapa. Leia também ao lado de Platão, cuja [[obra:platao--politeia|*República*]] é o primeiro dos críticos.

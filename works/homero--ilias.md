@@ -21,7 +21,17 @@ research_status: not_researched
 priority_library: null          # curatorial; a ordem da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prepares_for
+    target: homero--odysseia
+    note: "A Odisseia supõe o mundo e os personagens da Ilíada."
+    by: claude
+    proposed: 2026-12-22
+  - type: prerequisite_for
+    target: virgilio--aeneis
+    note: "A Eneida reescreve os dois poemas de Homero: a primeira metade segue a Odisseia, a segunda a Ilíada."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

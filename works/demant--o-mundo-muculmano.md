@@ -21,7 +21,12 @@ research_status: partially_researched
 missing: []
 priority_library: null
 
-relations: []
+relations:
+  - type: prepares_for
+    target: alcorao
+    note: "Dá o contexto histórico para ler o Alcorão."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:
@@ -40,4 +45,4 @@ Livro do historiador Peter Demant, professor da USP, escrito em português e pub
 
 - **A pergunta:** o que é o islã como religião e civilização, e por que parte dele se tornou um projeto político?
 - **Onde está o centro:** os capítulos sobre a doutrina e a lei islâmica e os que explicam o surgimento do fundamentalismo no século XX.
-- **Postura:** a parte histórica não envelhece; a parte sobre o presente vai até 2004. Leia antes do Alcorão.
+- **Postura:** a parte histórica não envelhece; a parte sobre o presente vai até 2004. Leia antes do [[obra:alcorao|Alcorão]].

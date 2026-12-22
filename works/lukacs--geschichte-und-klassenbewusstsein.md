@@ -28,7 +28,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: adorno-horkheimer--dialektik-der-aufklaerung,
+  - {type: prepares_for, target: adorno-horkheimer--dialektik-der-aufklaerung,
      note: "A reificação formulada aqui é o antecedente direto da análise da
             cultura como mercadoria."}
 

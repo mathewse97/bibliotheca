@@ -154,7 +154,8 @@ gap_types:
     judgement: nenhum
     note: "Detecção pura: a biblioteca já afirma que a obra importa."
   broken-prerequisite:
-    signal: "um `requires:` apontando para obra ausente da coleção"
+    signal: "uma dependência (`prerequisite_for`, registrada na obra) cuja
+             obra-base está fora da coleção da obra que depende dela"
     judgement: nenhum
     note: "Ou se acrescenta a obra, ou a dependência era uma afirmação
            universal disfarçada."

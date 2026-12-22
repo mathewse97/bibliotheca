@@ -485,7 +485,6 @@ sequence:
                economia. É por aqui que a tradição se desloca para o terreno
                em que a [[termo:escola-de-frankfurt|Escola de Frankfurt]] vai operar."
     why_here_by: claude
-    requires: [marx-engels--die-deutsche-ideologie]
     closes_gap: political-thought--g04   # desde 2026-10-31, com a saída de Marcuse (cartão d-pol-adler-marxismo)
     inserted_by: claude          # ver order_changes
     publication_pref: pub--wmf-martins-fontes--historia-e-consciencia-de-classe--2018   # escolha minha em 2026-10-09 (Etapa 1): única integral em catálogo; pesquisa na obra

@@ -841,7 +841,6 @@ sequence:
     perspective: "Filosofia da arte e teoria da tragédia."
     subjects_stated: [poesia, imitacao, tragedia, enredo, personagem,
                       reconhecimento, peripecia, catarse]
-    requires: [esquilo--oresteia, sofocles--oidipous-tyrannos]
 
   - work: aristoteles--ethika-nikomacheia
     role: foundational
@@ -867,7 +866,6 @@ sequence:
     perspective: "Filosofia política e análise da pólis."
     subjects_stated: [cidade, cidadania, constituicoes, justica, escravidao,
                       educacao, familia, formas-de-governo]
-    requires: [aristoteles--ethika-nikomacheia]
     scope: "Aqui ela fecha o par ética→política dentro do percurso grego; em
             Política ela é fonte fundadora da teoria política ocidental."
     publication_pref: pub--vega--politica-bilingue   # decisão sua, 2026-10-13 (d-ed-politica): bilíngue da Vega no lugar da UnB, nas duas coleções
@@ -957,7 +955,6 @@ sequence:
     subjects_stated: [fim-da-guerra-do-peloponeso, derrota-de-atenas,
                       hegemonia-espartana, conflitos-politicos, guerras,
                       transformacoes-do-mundo-grego]
-    requires: [tucidides--historiai]
     publication_pref: pub--anchor--landmark-xenophons-hellenika--2010   # 2026-10-14: Landmark no lugar da Loeb
 
   - work: aristoteles--athenaion-politeia
@@ -971,7 +968,6 @@ sequence:
     subjects_stated: [formacao-da-democracia, reformas-politicas, solon,
                       clistenes, instituicoes, magistraturas, assembleia,
                       tribunais, cidadania, estado-ateniense]
-    requires: [aristoteles--politika]
 
   - work: hansen--the-athenian-democracy-in-the-age-of-demosthenes
     role: supplementary
@@ -1134,7 +1130,6 @@ sequence:
     perspective: "Épica romana e construção da identidade de Roma."
     subjects_stated: [troia, eneias, destino, deuses, fundacao, guerra, dever,
                       familia, missao-historica]
-    requires: [homero--ilias, homero--odysseia]
 
   - work: ovidio--metamorphoses
     role: primary-source
@@ -1276,7 +1271,6 @@ sequence:
     perspective: "Estoicismo romano e exercício pessoal de reflexão."
     subjects_stated: [dever, morte, natureza, razao, impermanencia,
                       autocontrole, destino, responsabilidade]
-    requires: [epicteto--encheiridion]
 
   # MOVIMENTO NOVO — decisão sua de 2026-10-13. Título e propósito meus,
   # aprovados por você. Ordem minha: o ensaio que define o período, a

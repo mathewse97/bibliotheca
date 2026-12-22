@@ -21,7 +21,12 @@ research_status: partially_researched
 missing: []
 priority_library: null
 
-relations: []
+relations:
+  - type: prepares_for
+    target: bhagavad-gita
+    note: "Dá o quadro do hinduísmo para chegar à Gita sabendo onde ela se encaixa."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

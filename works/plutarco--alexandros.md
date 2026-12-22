@@ -23,6 +23,11 @@ priority_library: null          # curatorial; a ordem da lista é escopo de cole
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: plutarco--kaisar
+    note: "As duas vidas formam um par nas Vidas Paralelas."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: plutarco--kaisar
     note: "Plutarco escreveu as duas vidas como par, para comparar os dois conquistadores."

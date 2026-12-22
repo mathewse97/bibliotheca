@@ -22,6 +22,11 @@ priority_library: null          # curatorial; a ordem da lista é escopo de cole
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: burkert--griechische-religion
+    note: "A introdução curta antes do tratado."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: burkert--griechische-religion
     note: "A religião grega praticada: Mikalson em introdução curta, Burkert na obra de referência."

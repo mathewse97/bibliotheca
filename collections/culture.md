@@ -248,7 +248,6 @@ sequence:
                segura. Entra também como ponte entre coleções — é o mesmo Burke das [[obra:burke--reflections-france|*Reflexões sobre a Revolução na França*]], trinta e
                três anos mais novo."
     why_here_by: claude
-    requires: [hume--of-the-standard-of-taste]
     inserted_by: claude          # ver order_changes
     publication_pref: pub--unicamp--uma-investigacao-filosofica-sobre-o-sublime-e-o-belo--2013   # escolhida em 2026-10-10 (Etapa 1): tradução brasileira com apresentação e notas; pesquisa na obra
 
@@ -465,7 +464,6 @@ sequence:
                quem a defesa conservadora foi escrita."
     why_here_by: claude
     closes_gap: culture--g01
-    requires: [kant--kritik-der-urteilskraft]
     publication_pref: pub--zahar--dialetica-do-esclarecimento--1985   # escolhida em 2026-10-10 (Etapa 1): única tradução brasileira; pesquisa na obra
 
 

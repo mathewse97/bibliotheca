@@ -27,7 +27,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: kant--kritik-der-urteilskraft,
+  - {type: prepares_for, target: kant--kritik-der-urteilskraft,
      note: "Põe o problema que a terceira Crítica herda: como um juízo que
             nasce do sentimento pode reivindicar padrão. Kant responde com
             outra estratégia; Hume enuncia a dificuldade."}

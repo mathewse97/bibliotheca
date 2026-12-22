@@ -21,7 +21,12 @@ research_status: not_researched
 priority_library: null          # curatorial; ★ da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prepares_for
+    target: dahl--democracy-and-its-critics
+    note: "O livro curto dá o mapa que o longo discute."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

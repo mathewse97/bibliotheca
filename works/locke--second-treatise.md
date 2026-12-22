@@ -22,6 +22,11 @@ priority_library: null          # curatorial; ★ da lista é escopo de coleçã
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: rousseau--du-contrat-social
+    note: "Rousseau responde a Locke."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: hobbes--leviathan
     note: "Os dois partem do estado de natureza e do contrato, e chegam a conclusões opostas: o soberano absoluto em Hobbes, o governo limitado e o direito de resistência em Locke."

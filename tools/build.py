@@ -727,7 +727,8 @@ def build():
             m["display_edition"] = _pref_state(wid, w, pref, verd)
 
     # ---- relações inversas ----------------------------------------------
-    INV = {"prerequisite_for": "requires", "responds_to": "answered_by",
+    INV = {"prerequisite_for": "requires", "prepares_for": "prepared_by",
+           "responds_to": "answered_by",
            "criticizes": "criticized_by", "continues": "continued_by",
            "influenced_by": "influenced", "same_tradition_as": "same_tradition_as",
            "opposing_tradition_to": "opposing_tradition_to",
@@ -746,6 +747,53 @@ def build():
             t["relations_in"].append({"type": INV.get(r.get("type"), r.get("type")),
                                       "original_type": r.get("type"),
                                       "target": wid, "note": r.get("note")})
+
+    # ---- ordem de leitura (review/dependencias-de-leitura.md) ----------------
+    # A ordem vive só na obra: `prerequisite_for` (dependência: não se lê B sem
+    # A) e `prepares_for` (preparação: A ajuda, B se sustenta sozinho). A
+    # coleção não declara `requires`: herda as dependências entre os seus
+    # membros. Avisos (não reprovam): coleção que põe uma obra antes daquela
+    # de que depende; "Como ler" que manda ler antes/depois de uma obra sem a
+    # ligação registrada.
+    deps_in = {}
+    order_pairs = set()
+    for wid, w in idx["works"].items():
+        for r in w["relations"]:
+            if not isinstance(r, dict): continue
+            if r.get("type") in ("prerequisite_for", "prepares_for"):
+                order_pairs.add(frozenset((wid, r.get("target"))))
+            if r.get("type") == "prerequisite_for":
+                deps_in.setdefault(r.get("target"), []).append(wid)
+    order_warns = []
+    for cid, c in idx["collections"].items():
+        pos = {e["work"]: e["n"] for e in c.get("sequence") or [] if e.get("kind") == "work"}
+        for e in c.get("sequence") or []:
+            if e.get("kind") != "work": continue
+            if "requires" in e:
+                issues.append({"kind": "requires-na-colecao", "where": cid, "ref": e["work"]})
+            req = [a for a in deps_in.get(e["work"], []) if a in pos]
+            e["requires"] = req
+            for a in req:
+                if pos[a] > e["n"]:
+                    order_warns.append({"where": "coleção %s" % cid,
+                                        "ref": "%s vem antes de %s, de que depende" % (e["work"], a)})
+        for wid in pos:
+            for m in idx["works"][wid]["memberships"]:
+                if m["collection"] == cid:
+                    m["requires"] = [a for a in deps_in.get(wid, []) if a in pos]
+    RX_ORD = re.compile(r"\b[Ll]eia\b[^.]*?\b(antes|depois)\b|\b(antes|depois) de ler\b")
+    RX_OBRA = re.compile(r"\[\[obra:([^|\]]+)")
+    for wid, w in idx["works"].items():
+        body = WORK_BODIES.get(wid, "")
+        mm = re.search(r"^## Como ler\s*\n(.*?)(?=^## |\Z)", body, re.M | re.S)
+        if not mm: continue
+        for sent in re.split(r"(?<=[.!?:])\s+", mm.group(1)):
+            if not RX_ORD.search(sent) or re.search(r"\b[Ll]eia junto", sent): continue
+            for tg in RX_OBRA.findall(sent):
+                if tg != wid and frozenset((wid, tg)) not in order_pairs:
+                    order_warns.append({"where": "obra %s" % wid,
+                                        "ref": "Como ler pede ordem com %s sem ligação registrada" % tg})
+    idx["order_warnings"] = order_warns
 
     # ---- lacunas ---------------------------------------------------------
     for f in sorted(glob.glob(os.path.join(ROOT, "review/gaps/*.yaml"))):
@@ -1063,6 +1111,7 @@ def build():
         "translators": len([a for a in idx["authors"].values()
                             if (a.get("role") or "author") != "author"]),
         "ref_warnings": len(idx.get("ref_warnings") or []),
+        "order_warnings": len(idx.get("order_warnings") or []),
         # Pesquisa da OBRA (data, gênero, tradição, relações) e existência de
         # EDIÇÃO são coisas diferentes. O painel antigo fundia as duas e por
         # isso negava trabalho que estava feito.
