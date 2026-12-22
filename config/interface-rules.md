@@ -508,3 +508,22 @@ Consultar não deve custar o lugar onde se está.
   `python3 tools/check.py --refs` lista os casos. Sobrenomes ambíguos ficam
   em `config/referencias.yaml`.
 
+
+## 20 · Ordem de leitura — decisão do Mathews, 2026-12-22
+
+Um vocabulário só, em toda a interface (ver `review/dependencias-de-leitura.md`):
+
+- **Precisa ter lido**: dependência (`prerequisite_for`). Na obra que vem antes, aparece como **É base para**.
+- **Ajuda ter lido**: preparação (`prepares_for`). Na obra que vem antes, aparece como **Ajuda a ler**.
+
+Onde cada coisa aparece:
+
+- **Página da obra**: a seção **Antes de ler** fica logo antes de "Como ler".
+  - Mostra capa, título, autor e o porquê de cada obra.
+  - Dependências vêm primeiro, com filete à esquerda; preparações vêm depois, mais discretas.
+  - Uma obra que você marcou como lida ganha "✓ lido".
+  - Essas ligações saem da lista de "Relações", para não aparecer duas vezes.
+- **Coleção**: cada entrada mostra só "Precisa ter lido", herdado das dependências entre os membros.
+- **Painel lateral**: mostra só "Precisa ter lido".
+- **"Nas coleções", dentro da página da obra**: não repete a ordem.
+- **Guia do ano**: não muda. As notas de "Antes de ler" e "Depois de ler" são do plano.

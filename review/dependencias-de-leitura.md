@@ -143,3 +143,7 @@ Nada na tela ainda. Este levantamento vira a lista única, ligada às obras e n�
   - "os pré-socráticos", antes de Hipócrates e de Vernant;
   - "Max Weber", antes da Dialética do Esclarecimento.
 - **Leia junto:** Édipo em Colono e Antígona tiveram o texto reescrito para não sugerir exigência.
+
+## Passo 3 aplicado (2026-12-22)
+
+Vocabulário único e a seção "Antes de ler" na página da obra. As regras estão em config/interface-rules.md §20. O próximo passo são as Conversas.
