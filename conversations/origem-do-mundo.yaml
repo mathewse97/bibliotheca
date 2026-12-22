@@ -1,0 +1,28 @@
+id: origem-do-mundo
+question: "Como os antigos explicaram a origem do mundo?"
+summary: "Os mitos de criação da Mesopotâmia, do Egito, de Israel e da Grécia, e o momento em que os gregos passaram a explicar o mundo sem os deuses."
+by: claude
+approved: null
+groups:
+  - label: "Os mitos de criação"
+    works:
+      - work: enuma-elis
+        why: "Na Babilônia, o mundo nasce de uma batalha: Marduk parte ao meio o corpo de Tiamat."
+      - work: shaw--the-egyptian-myths
+        why: "No Egito, o mundo surge das águas primordiais, por obra de Atum ou pela palavra de Ptah."
+      - work: biblia
+        why: "No Gênesis, um Deus só cria pela palavra, sem combate nem rivais."
+      - work: hesiodo--theogonia
+        why: "Na Grécia, do Caos às gerações de deuses, até a ordem de Zeus."
+  - label: "Os estudiosos"
+    works:
+      - work: bottero--au-commencement-etaient-les-dieux
+        why: "O que os mesopotâmicos entendiam por deuses e por criação."
+      - work: smith--the-memoirs-of-god
+        why: "Como o Deus de Israel se separou dos deuses vizinhos."
+  - label: "Depois dos deuses"
+    works:
+      - work: kirk-raven-schofield--the-presocratic-philosophers
+        why: "Os primeiros a explicar o mundo por água, ar ou átomos, e não por deuses."
+      - work: vernant--les-origines-de-la-pensee-grecque
+        why: "Por que isso aconteceu na Grécia: a ordem do cosmos imita a ordem da cidade."
