@@ -533,7 +533,7 @@ Onde cada coisa aparece:
 Uma **conversa** junta livros de coleções diferentes que respondem à mesma pergunta. A coleção é um argumento em sequência; a conversa só junta quem responde. Os dados ficam em `conversations/*.yaml`. O modelo do arquivo está em `conversations/_TEMPLATE.yaml`.
 
 - **Forma:**
-  - uma pergunta como título;
+  - um título: uma pergunta ("Como uma república morre?") ou uma frase de efeito com subtítulo ("Do caos ao cosmos: como os antigos explicavam a origem do mundo"). O título diz o que as obras de fato discutem, sem frase genérica (Mathews, 2026-12-22);
   - uma frase de resumo;
   - grupos que dão o ângulo de cada parte, um deles podendo ser "outra leitura", que discorda das demais.
   - Cada obra traz uma linha dizendo o que ela responde.
