@@ -1,27 +1,30 @@
 id: como-viver-bem
-question: "Como se aprende a viver bem?"
-summary: "Gregos, romanos, a Índia e o Buda responderam com práticas, não com teorias: o que treinar, o que largar, o que fazer com o medo e com o desejo."
+question: "Não são as coisas que nos perturbam: o estoicismo e outros caminhos"
+summary: "O estoicismo diz que o sofrimento vem do juízo que fazemos das coisas, não delas. Epicuro, o Buda e a Gita buscam a paz por outras vias; Aristóteles acha que a virtude sozinha não basta."
 by: claude
 approved: null
 groups:
-  - label: "Gregos e romanos"
+  - label: "Os estoicos"
     works:
-      - work: aristoteles--ethika-nikomacheia
-        why: "A felicidade é uma vida inteira bem vivida, e a virtude se forma pelo hábito."
-      - work: epicuro--epistole-pros-menoikea
-        why: "Prazeres simples e nenhum medo, nem dos deuses nem da morte."
       - work: epicteto--encheiridion
         why: "Separar o que depende de nós do que não depende, e só cuidar do primeiro."
       - work: seneca--epistulae-morales-ad-lucilium
         why: "O tempo é a única coisa realmente nossa; não o desperdice."
       - work: marco-aurelio--ta-eis-heauton
         why: "Um imperador se exercitando, à noite, para ser um homem bom."
-  - label: "A Índia e o Buda"
+  - label: "Outros caminhos"
     works:
+      - work: epicuro--epistole-pros-menoikea
+        why: "Prazeres simples e nenhum medo, nem dos deuses nem da morte."
       - work: dhammapada
         why: "A mente é a origem de tudo: domá-la é a libertação."
       - work: bhagavad-gita
         why: "Agir pelo dever, sem se prender ao fruto da ação."
+  - label: "Quem discorda"
+    contrast: true
+    works:
+      - work: aristoteles--ethika-nikomacheia
+        why: "A virtude é necessária, mas não basta: a felicidade também precisa de amigos, da cidade e de alguma sorte."
   - label: "Para entender"
     works:
       - work: hadot--quest-ce-que-la-philosophie-antique
