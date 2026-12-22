@@ -1,0 +1,31 @@
+id: como-uma-republica-morre
+question: "Como uma república morre?"
+summary: "Atenas, Roma e as democracias de hoje: o que corrói um governo livre por dentro, quase sempre sem golpe declarado."
+by: claude
+approved: 2026-12-22
+groups:
+  - label: "Atenas"
+    works:
+      - work: tucidides--historiai
+        why: "A guerra e os demagogos corroem a democracia ateniense por dentro."
+      - work: platao--politeia
+        why: "No livro VIII, o excesso de liberdade abre caminho para o tirano."
+  - label: "Roma"
+    works:
+      - work: beard--spqr
+        why: "A república que acabou nas mãos de generais com exércitos próprios."
+      - work: plutarco--kaisar
+        why: "O homem que atravessou o Rubicão, contado por quem admirava a república."
+      - work: shakespeare--julius-caesar
+        why: "Em teatro: matar o tirano não devolveu a república."
+  - label: "Hoje"
+    works:
+      - work: tocqueville--de-la-democratie-en-amerique
+        why: "A tirania da maioria e um despotismo brando, que nem precisa de violência."
+      - work: levitsky-ziblatt--how-democracies-die
+        why: "As democracias morrem pelas mãos de eleitos que dobram as regras aos poucos."
+  - label: "Outra leitura"
+    contrast: true
+    works:
+      - work: michels--zur-soziologie-des-parteiwesens
+        why: "Toda organização vira oligarquia: a democracia já nasce com a semente da sua queda."
