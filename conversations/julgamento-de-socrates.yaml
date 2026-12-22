@@ -1,0 +1,28 @@
+id: julgamento-de-socrates
+question: "Por que Atenas condenou Sócrates?"
+summary: "A democracia mais livre da Antiguidade condenou à morte o seu filósofo mais famoso. A acusação, a defesa, a cidade em volta, e o que os modernos fizeram com esse julgamento."
+by: claude
+approved: null
+groups:
+  - label: "A acusação"
+    works:
+      - work: aristofanes--nephelai
+        why: "Vinte anos antes do julgamento, a comédia já mostrava Sócrates como um sofista que corrompe os jovens."
+      - work: plutarco--alkibiades
+        why: "O discípulo mais famoso traiu Atenas, e a cidade não esqueceu quem o formou."
+      - work: xenofonte--hellenika
+        why: "Os Trinta Tiranos, liderados por Crítias, outro que andou com Sócrates, e a anistia que veio depois."
+  - label: "A defesa e a morte"
+    works:
+      - work: platao--apologia-sokratous
+        why: "O discurso diante dos juízes: não sei nada, e por isso o deus me chamou de sábio."
+      - work: platao--kriton
+        why: "Por que não fugir da prisão: as leis da cidade valem mesmo quando condenam injustamente."
+      - work: platao--phaidon
+        why: "O último dia, a conversa sobre a alma e o veneno bebido sem medo."
+  - label: "Os modernos"
+    works:
+      - work: mill--on-liberty
+        why: "O exemplo maior de que calar uma opinião, mesmo com boas intenções, é um erro."
+      - work: popper--the-open-society
+        why: "Sócrates como o crítico livre que a democracia precisa, e que Platão transformou no oposto."
