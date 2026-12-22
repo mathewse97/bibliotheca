@@ -1,0 +1,29 @@
+id: viver-sem-a-civilizacao
+question: "Dá para viver sem a civilização?"
+subtitle: "A sobrevivência, nas histórias e na prática"
+summary: "Náufragos, andarilhos e um cão que volta a ser lobo contam o que acontece quando a civilização some. Os manuais mostram o que é preciso saber para não depender dela."
+by: claude
+approved: null
+groups:
+  - label: "As histórias"
+    works:
+      - work: defoe--robinson-crusoe
+        why: "Um náufrago reconstrói, sozinho, uma pequena civilização inteira numa ilha."
+      - work: london--the-call-of-the-wild
+        why: "Um cão doméstico redescobre o lobo que havia nele."
+      - work: krakauer--into-the-wild
+        why: "Um jovem larga tudo para viver no Alasca, e a natureza não perdoa o despreparo."
+  - label: "A raiz antiga"
+    works:
+      - work: hesiodo--erga-kai-hemerai
+        why: "O trabalho da terra como destino e como virtude: a primeira lição de autossuficiência."
+  - label: "O saber prático"
+    works:
+      - work: seymour--guia-pratico-da-autossuficiencia
+        why: "Viver da própria terra: horta, animais, conservas e energia."
+      - work: canterbury--bushcraft-101
+        why: "Abrigo, fogo, água e ferramentas com o mínimo que se leva."
+      - work: gooley--the-lost-art-of-reading-natures-signs
+        why: "Achar o caminho pelo sol, pelas árvores e pelo vento, sem bússola."
+      - work: alton--the-survival-medicine-handbook
+        why: "Cuidar da saúde quando médico e hospital não estão disponíveis."

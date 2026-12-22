@@ -392,3 +392,30 @@ Decisão do Mathews, com uma resposta própria:
   acervo, sem coleção.
 
 As estrelas não mudam: nenhuma das três tinha estrela. Ficam 6 de 17.
+
+## 12 · Triagem de livros candidatos — decisões do Mathews, 2026-12-22
+
+Quatro livros que ainda não estavam na biblioteca foram avaliados. Decisões
+dele, sobre a proposta de Claude:
+
+- **Entram:**
+  - Fernando Antonio Reis Filgueira, *Novo Manual de Olericultura* (UFV, 3ª
+    ed., 2008), em Agricultura: o manual de referência para cultivar
+    hortaliças no Brasil. Até aqui, Agricultura só tinha as PANC, que tratam
+    de identificar plantas, não de cultivar.
+  - Dave Grossman e Loren W. Christensen, *On Combat* (3ª ed., 2008), em
+    Defesa: o que o medo e o estresse fazem com quem enfrenta um confronto
+    real. Complementa o *Tiro de Combate*, que é técnica.
+  - John Wiseman, *SAS Survival Handbook* (3ª ed., 2014), em Sobrevivência:
+    o manual geral, que cobre também mar, climas extremos, desastres e cidade.
+    Claude o tinha marcado como "talvez" por repetir parte dos livros de
+    bushcraft; o Mathews decidiu incluir. Há tradução portuguesa, de Portugal
+    (Lua de Papel, 2026), ainda sem tradutor identificado; por isso a edição
+    escolhida é a inglesa, até que se possa comparar.
+- **Não entram:**
+  - Giuliano Toniolo, *Guia Básico de Sobrevivência em Ambientes Naturais
+    Hostis do Brasil*: impressão sob demanda, sem editora nem revisão
+    verificáveis. O terreno brasileiro já está coberto por Lorenzi, Schlaad e
+    Becker e Dalponte.
+- **Já decididos antes, mantidos:** Eda Gomes Lambert continua fora (§8.3);
+  Werner continua fora da coleção, substituído por Alton (§9).

@@ -84,7 +84,8 @@ scope_map:
     - {id: sobrevivencia, coverage: covered, pursuit: open,
        held_by: [seymour--guia-pratico-da-autossuficiencia,
                  becker-dalponte--rastros-de-mamiferos-silvestres-brasileiros,
-                 canterbury--bushcraft-101],
+                 canterbury--bushcraft-101,
+                 wiseman--sas-survival-handbook],
        note: "Técnica de campo, autossuficiência doméstica e leitura do
               terreno: o que fazer com o que existe à volta."}
     - {id: medicina-e-socorro, coverage: covered, pursuit: open,
@@ -96,13 +97,15 @@ scope_map:
        note: "Cuidado do corpo sem hospital à mão: emergência, atenção
               continuada e recursos vegetais."}
     - {id: defesa, coverage: thin, pursuit: open,
-       held_by: [pellegrini-moraes--tiro-de-combate-pistola],
+       held_by: [pellegrini-moraes--tiro-de-combate-pistola,
+                 grossman-christensen--on-combat],
        note: "Proteção da vida e uso de força defensiva."}
     - {id: construcao, coverage: thin, pursuit: open,
        held_by: [van-lengen--manual-del-arquitecto-descalzo],
        note: "Abrigo: construir e reparar com meios locais."}
     - {id: agricultura, coverage: thin, pursuit: open,
-       held_by: [kinupp-lorenzi--plantas-alimenticias-nao-convencionais-no-brasil],
+       held_by: [kinupp-lorenzi--plantas-alimenticias-nao-convencionais-no-brasil,
+                 filgueira--novo-manual-de-olericultura],
        note: "Alimento: cultivar, identificar e aproveitar o que se come."}
     - {id: energia, coverage: absent, pursuit: open,
        note: "Geração, armazenamento e uso de energia fora da rede. REGIÃO
@@ -228,6 +231,16 @@ sequence:
     inserted_by: claude          # ver order_changes
     publication_pref: pub--bonilaure--bushcraft-habilidades-na-natureza--2022   # seu exemplar
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
+  - work: wiseman--sas-survival-handbook
+    demand: leve
+    why_here: "O manual geral de sobrevivência: além do mato, cobre o mar, os
+               climas extremos, os desastres e a cidade, que os livros de
+               bushcraft não cobrem."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--william-morrow--sas-survival-handbook--2014
+
   - work: gooley--the-lost-art-of-reading-natures-signs
     role: foundational
     core: true                  # ★ 2026-10-27, ver review/survival-self-sufficiency.md
@@ -348,6 +361,16 @@ sequence:
                incluindo segurança e manuseio."
     why_here_by: claude
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
+  - work: grossman-christensen--on-combat
+    demand: moderado
+    why_here: "O que o medo e o estresse fazem com o corpo e a mente num
+               confronto real, e como o treino prepara para isso: o lado
+               humano que a técnica de tiro supõe."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--warrior-science--on-combat--2008
+
   - movement: "Construção"
     purpose: "Abrigo: construir e reparar com meios locais."
     purpose_by: claude
@@ -371,6 +394,16 @@ sequence:
     why_here: "Identificação e uso alimentar de plantas não convencionais no
                Brasil — o alimento que já está no terreno."
     why_here_by: claude
+
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
+  - work: filgueira--novo-manual-de-olericultura
+    demand: moderado
+    why_here: "O manual de referência para cultivar hortaliças no Brasil:
+               clima, solo, adubação, pragas e o estudo de cada cultura. Ao
+               lado das PANC, que se colhem, é o alimento que se planta."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--ufv--novo-manual-de-olericultura--2008
 
   # MOVIMENTO E REGIÃO NOVOS — decisão sua de 2026-09-06, pós-importação.
   # Colocado ao final da sequência por ser o acréscimo mais recente, não por
@@ -463,6 +496,34 @@ order_changes:
     reason: "Referência brasileira; cartão d-sob-medicina, opção A. A posição é
              de Claude e fica a confirmar."
     reversible_by: "Remover a participação e o registro da obra."
+
+  - work: wiseman--sas-survival-handbook
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento Sobrevivência, depois de costa--bushcraft-habilidades-na-natureza"
+    approved_by: voce
+    date: 2026-12-22
+    reason: "Inclusão decidida por você em 2026-12-22. Ao lado dos livros de bushcraft, como o manual geral que cobre também mar, climas extremos, desastres e cidade."
+    reversible_by: "Remover a participação e o registro da obra."
+
+  - work: grossman-christensen--on-combat
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento Defesa, depois de pellegrini-moraes--tiro-de-combate-pistola"
+    approved_by: voce
+    date: 2026-12-22
+    reason: "Inclusão decidida por você em 2026-12-22. Depois da técnica de tiro, o lado humano do confronto."
+    reversible_by: "Remover a participação e o registro da obra."
+
+  - work: filgueira--novo-manual-de-olericultura
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento Agricultura, depois de kinupp-lorenzi--plantas-alimenticias-nao-convencionais-no-brasil"
+    approved_by: voce
+    date: 2026-12-22
+    reason: "Inclusão decidida por você em 2026-12-22. Depois do que se colhe, o que se planta."
+    reversible_by: "Remover a participação e o registro da obra."
+
 structural_changes: []
 
 updated: 2026-09-23

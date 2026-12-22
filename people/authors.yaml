@@ -3023,3 +3023,38 @@ gambarotto:
   dates: null
   note: "Tradutor, não autor. Traduziu O Anticristo, de Philip C. Almond, para a Vozes."
   role: translator
+
+filgueira:
+  name_display: "Fernando Antonio Reis Filgueira"
+  name_variants: ["Fernando A. R. Filgueira"]
+  dates: null
+  about: "Agrônomo brasileiro, autor de manuais de olericultura (cultivo de hortaliças)."
+  note: null
+
+grossman:
+  name_display: "Dave Grossman"
+  name_variants: ["David Grossman", "Lt. Col. Dave Grossman"]
+  dates: null
+  about: "Tenente-coronel reformado do Exército dos Estados Unidos e ex-professor de psicologia em West Point; estuda o que acontece com as pessoas no ato de matar e no combate."
+  note: null
+
+christensen-lw:
+  name_display: "Loren W. Christensen"
+  name_variants: ["Loren Christensen"]
+  dates: null
+  about: "Ex-policial e instrutor de artes marciais norte-americano, autor de livros sobre defesa e confronto."
+  note: null
+
+wiseman:
+  name_display: "John Wiseman"
+  name_variants: ["John 'Lofty' Wiseman", "Lofty Wiseman"]
+  dates: null
+  about: "Ex-militar do SAS, a força especial britânica, onde foi instrutor de sobrevivência."
+  note: null
+
+rosalie-david:
+  name_display: "Rosalie David"
+  name_variants: ["A. Rosalie David", "Ann Rosalie David"]
+  dates: null
+  about: "Egiptóloga britânica, professora da Universidade de Manchester."
+  note: null
