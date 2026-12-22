@@ -1,0 +1,26 @@
+id: gosto-se-discute
+question: "Gosto se discute? A estética, dos gregos ao Brasil"
+summary: "O ditado diz que não. De Platão a Kant, os filósofos tentaram mostrar que a beleza não é só preferência pessoal, e dois brasileiros pensaram o que isso significa aqui."
+by: claude
+approved: 2026-12-22
+groups:
+  - label: "Os gregos"
+    works:
+      - work: platao--symposion
+        why: "A beleza de um corpo é o primeiro degrau de uma escada que sobe até o belo em si."
+      - work: aristoteles--poietike
+        why: "A arte imita, e o prazer de reconhecer a imitação é natural ao homem."
+  - label: "O gosto em debate"
+    works:
+      - work: hume--of-the-standard-of-taste
+        why: "Os gostos variam, mas existe um padrão: o juízo dos críticos experientes, confirmado pelo tempo."
+      - work: burke--philosophical-enquiry-sublime-beautiful
+        why: "O belo atrai e acalma; o sublime assusta e engrandece."
+      - work: kant--kritik-der-urteilskraft
+        why: "O belo agrada sem interesse e sem conceito, e ainda assim pede o acordo de todos."
+  - label: "No Brasil"
+    works:
+      - work: suassuna--iniciacao-a-estetica
+        why: "As teorias do belo, de Platão aos modernos, contadas por um artista brasileiro."
+      - work: vieira-de-mello--desenvolvimento-e-cultura
+        why: "O risco de uma cultura que trata a beleza como enfeite, separada da moral e da política."
