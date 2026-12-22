@@ -348,6 +348,11 @@ Teatro completo VI da Editora 34.
   Weber; edição Picador 2021 (brochura), comparada com a capa dura da FSG
   2020 (mesmo texto). Relações com Weber (resposta), Siedentop e Lobo
   (complementares); tensão nova na Cultura: Weber × Henrich.
+- **Dependências de leitura (2026-12-22, classificação aprovada pelo
+  Mathews):** levantamento em `review/dependencias-de-leitura.md`: 10
+  dependências, o resto preparação, leitura conjunta ou descarte, e 5
+  registros a corrigir. Próximo passo (espera aprovação): registrar na obra,
+  com aviso no build; depois um jeito único de mostrar; depois as Conversas.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido

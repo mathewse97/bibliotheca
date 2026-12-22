@@ -1,7 +1,7 @@
 # Dependências de leitura — levantamento
 
 Levantamento de todo "leia antes" da biblioteca, feito em 2026-12-22.
-É só uma proposta: nenhum dado foi alterado.
+Classificação aprovada pelo Mathews em 2026-12-22. Nenhum dado foi alterado ainda.
 
 ## Onde isso aparece hoje
 
