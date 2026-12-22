@@ -1,0 +1,33 @@
+id: igreja-e-estado
+question: "Quem manda: a Igreja ou o Estado?"
+summary: "Da Igreja que se aliou ao império à separação moderna, e o que cada arranjo fez com a fé e com a liberdade."
+by: claude
+approved: null
+groups:
+  - label: "As duas cidades"
+    works:
+      - work: eusebio--historia-ecclesiastica
+        why: "O império convertido: Constantino como obra da Providência."
+      - work: agostinho--de-civitate-dei
+        why: "Nenhum poder terreno é a cidade de Deus, nem Roma cristã."
+      - work: aquino--de-regno
+        why: "O rei governa, mas o fim último pertence aos sacerdotes."
+  - label: "A ruptura"
+    works:
+      - work: lutero--von-der-freiheit-eines-christenmenschen
+        why: "A consciência só responde a Deus; a fé não se impõe de fora."
+      - work: maquiavel--il-principe
+        why: "A política sem tutela da Igreja: ao príncipe basta parecer religioso."
+      - work: hobbes--leviathan
+        why: "O soberano decide também sobre a religião, para acabar com a guerra."
+  - label: "A separação"
+    works:
+      - work: rousseau--du-contrat-social
+        why: "Uma religião civil, de poucos dogmas, a serviço da república."
+      - work: tocqueville--de-la-democratie-en-amerique
+        why: "Na América, a religião é forte justamente por estar longe do Estado."
+  - label: "Outra leitura"
+    contrast: true
+    works:
+      - work: taylor--a-secular-age
+        why: "Secularizar não foi só tirar poder da Igreja: a fé virou uma opção entre outras."
