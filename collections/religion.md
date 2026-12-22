@@ -339,7 +339,6 @@ sequence:
                Leia logo depois de Eliade."
     why_here_by: claude
     inserted_by: claude
-    requires: [eliade--das-heilige-und-das-profane]
     closes_gap: religion--g01
     publication_pref: pub--univ-chicago--to-take-place--1992
 

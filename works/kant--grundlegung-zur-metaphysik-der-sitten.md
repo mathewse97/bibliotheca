@@ -30,7 +30,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: rawls--a-theory-of-justice,
+  - {type: prepares_for, target: rawls--a-theory-of-justice,
      note: "Rawls constrói o procedimento da posição original sobre uma base
             declaradamente kantiana: agentes livres e iguais escolhendo
             princípios que possam valer para todos. Ler Rawls sem esta obra é

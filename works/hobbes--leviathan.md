@@ -21,7 +21,17 @@ research_status: not_researched
 priority_library: null          # curatorial; ★ da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prepares_for
+    target: rousseau--du-contrat-social
+    note: "Rousseau responde a Hobbes."
+    by: claude
+    proposed: 2026-12-22
+  - type: prepares_for
+    target: locke--second-treatise
+    note: "Locke aceita o contrato e recusa a conclusão absolutista."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

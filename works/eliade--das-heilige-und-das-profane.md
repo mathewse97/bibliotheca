@@ -29,6 +29,11 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - type: prerequisite_for
+    target: smith-jz--to-take-place
+    note: "Smith critica diretamente a teoria do espaço sagrado de Eliade."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: eliade--traite-dhistoire-des-religions
     note: "Síntese concentrada da morfologia exposta no Tratado."

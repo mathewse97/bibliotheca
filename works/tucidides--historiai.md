@@ -21,7 +21,12 @@ research_status: not_researched
 priority_library: null          # curatorial; ★ da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prerequisite_for
+    target: xenofonte--hellenika
+    note: "Xenofonte começa a narrativa exatamente onde Tucídides parou."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

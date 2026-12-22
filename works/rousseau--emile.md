@@ -21,7 +21,22 @@ research_status: partially_researched
 missing: ["Recepção acadêmica: nenhuma resenha lida"]
 priority_library: core
 
-relations: []
+relations:
+  - type: prepares_for
+    target: hirsch--why-knowledge-matters
+    note: "Hirsch critica a pedagogia que descende de Rousseau."
+    by: claude
+    proposed: 2026-12-22
+  - type: prepares_for
+    target: adler--the-paideia-proposal
+    note: "Adler discute o legado de Rousseau na escola moderna."
+    by: claude
+    proposed: 2026-12-22
+  - type: prepares_for
+    target: dewey--democracy-and-education
+    note: "Dewey herda a ideia de educação pela experiência."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

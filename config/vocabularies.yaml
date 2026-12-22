@@ -228,12 +228,16 @@ relations.type:
          volumes de uma obra autoral única — um ensaio numa coletânea de
          editor é uma publicação que contém obras
          (review/political-thought.md §2.3)."
-  values: [prerequisite_for, responds_to, criticizes, continues, influenced_by,
+  values: [prerequisite_for, prepares_for, responds_to, criticizes, continues, influenced_by,
            same_tradition_as, opposing_tradition_to, complements,
            literary_treatment_of, primary_source_for, commentary_on, part_of]
   observed_in_data: [complements]
   glosses:
-    prerequisite_for:      "dependência real: não se segue B sem A"
+    prerequisite_for:      "dependência: sem A, B perde o objeto (continua, reescreve,
+                            critica ponto a ponto, ou o autor declara). As
+                            coleções herdam daqui o seu \"requer\"; ver
+                            review/dependencias-de-leitura.md"
+    prepares_for:          "preparação: A ajuda a ler B, mas B se sustenta sozinho"
     responds_to:           "engajamento direto com um predecessor nomeado"
     criticizes:            "ataque sustentado, não discordância de passagem"
     continues:             "continuações e completamentos"

@@ -32,7 +32,7 @@ priority_library: null
 obsidian_notes: []
 
 relations:
-  - {type: prerequisite_for, target: kant--kritik-der-urteilskraft,
+  - {type: prepares_for, target: kant--kritik-der-urteilskraft,
      note: "O sublime como categoria estética autônoma entra no debate por
             aqui; Kant o retoma e o reformula."}
 

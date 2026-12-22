@@ -31,9 +31,12 @@ missing:
 priority_library: null
 obsidian_notes: []
 
-relations: []                   # a ligação com Fixe o Conhecimento está
-                                # registrada do outro lado, e a inversa é
-                                # derivada automaticamente
+relations:
+  - type: prepares_for
+    target: brown-roediger-mcdaniel--make-it-stick
+    note: "Os princípios do aprendizado antes das técnicas de estudo que os aplicam."
+    by: claude
+    proposed: 2026-12-22
 
 provenance:
   - claim: "How We Learn: Why Brains Learn Better Than Any Machine . . . for

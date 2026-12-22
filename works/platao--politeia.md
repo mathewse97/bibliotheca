@@ -28,7 +28,17 @@ missing: ["data/grupo cronológico com fonte tier 4–5 específica",
 priority_library: null          # curatorial; ★ da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prerequisite_for
+    target: popper--the-open-society
+    note: "O volume I de Popper é inteiro sobre Platão; sem a República, o ataque não tem alvo."
+    by: claude
+    proposed: 2026-12-22
+  - type: prerequisite_for
+    target: aristoteles--politika
+    note: "O livro II da Política critica a República ponto a ponto."
+    by: claude
+    proposed: 2026-12-22
 provenance:
   - claim: "Língua original grego antigo; título original; forma."
     source: "https://plato.stanford.edu/entries/plato/ (Kraut, SEP, 'Plato')"

@@ -22,6 +22,16 @@ priority_library: null          # curatorial; a ordem da lista é escopo de cole
 obsidian_notes: []
 
 relations:
+  - type: prerequisite_for
+    target: sofocles--oidipous-epi-kolonoi
+    note: "Édipo em Colono continua a história de Édipo Rei."
+    by: claude
+    proposed: 2026-12-22
+  - type: prerequisite_for
+    target: aristoteles--poietike
+    note: "É a tragédia que Aristóteles toma como modelo."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: aristoteles--poietike
     note: "Aristóteles toma *Édipo Rei* como modelo de tragédia na *Poética*: a reviravolta e o reconhecimento acontecem juntos. Uma é o exemplo, a outra a teoria."

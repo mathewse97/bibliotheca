@@ -22,6 +22,11 @@ priority_library: null          # curatorial; ★ da lista é escopo de coleçã
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: bauer-wise--the-well-trained-mind
+    note: "O método de Bauer e Wise pressupõe a estrutura do trivium."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: mcluhan--the-classical-trivium
     note: "McLuhan conta a história das três artes da linguagem; a Irmã Miriam Joseph ensina a praticá-las."

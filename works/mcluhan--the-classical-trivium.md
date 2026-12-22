@@ -21,7 +21,12 @@ research_status: not_researched
 priority_library: null          # curatorial; ★ da lista é escopo de coleção, não daqui
 obsidian_notes: []
 
-relations: []
+relations:
+  - type: prepares_for
+    target: miriam-joseph--the-trivium
+    note: "A história do trivium antes do trivium como instrumento."
+    by: claude
+    proposed: 2026-12-22
 provenance: []
 
 derived_from:

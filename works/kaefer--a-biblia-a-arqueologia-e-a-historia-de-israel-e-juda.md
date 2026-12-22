@@ -29,6 +29,11 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: smith--the-memoirs-of-god
+    note: "Dá o quadro histórico e arqueológico que Smith supõe."
+    by: claude
+    proposed: 2026-12-22
   - type: complements
     target: finkelstein-romer--aux-origines-de-la-torah
     note: "A mesma pergunta, o que a arqueologia diz sobre a história bíblica: Kaefer em síntese breve, Finkelstein e Römer em diálogo aprofundado."

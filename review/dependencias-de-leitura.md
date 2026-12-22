@@ -3,13 +3,13 @@ collection: null
 kind: levantamento (dependências de leitura)
 by: claude
 date: 2026-12-22
-status: "classificação aprovada pelo Mathews em 2026-12-22; nenhum dado alterado ainda"
+status: "classificação aprovada pelo Mathews em 2026-12-22; passo 2 (registro na obra) aprovado e aplicado no mesmo dia"
 ---
 
 # Dependências de leitura — levantamento
 
 Levantamento de todo "leia antes" da biblioteca, feito em 2026-12-22.
-Classificação aprovada pelo Mathews em 2026-12-22. Nenhum dado foi alterado ainda.
+Classificação aprovada pelo Mathews em 2026-12-22. O passo 2 foi aprovado e aplicado no mesmo dia (ver o fim do documento).
 
 ## Onde isso aparece hoje
 
@@ -126,3 +126,20 @@ Nada na tela ainda. Este levantamento vira a lista única, ligada às obras e n�
 - registrar as dependências na própria obra, com o aviso no build;
 - definir um único jeito de mostrar;
 - só então voltar às Conversas.
+
+## Passo 2 aplicado (2026-12-22)
+
+- **Onde vive:** na obra que vem antes. `prerequisite_for` é dependência; `prepares_for` é preparação.
+- **As coleções não têm mais `requires`.** O "requer" de cada entrada é herdado das dependências entre os membros. Um `requires` escrito à mão na coleção reprova o build.
+- **O build avisa, sem reprovar:**
+  - quando uma coleção põe uma obra antes daquela de que ela depende;
+  - quando o "Como ler" manda ler antes ou depois de uma obra marcada e a ligação não está registrada.
+- **Os 5 registros errados foram corrigidos:**
+  - Burke, Constituição de Atenas e Dialética do Esclarecimento perderam a exigência.
+  - Lukács passou a ser preparado por O Capital.
+  - A Ideologia Alemã ficou como preparação de Popper.
+- **O aviso achou um caso que o levantamento tinha deixado passar:** Gavin Flood, *Introdução ao Hinduísmo*, antes da *Bhagavad Gita*. Foi registrado como preparação.
+- **Ficaram de fora**, porque o que vem antes não é uma obra da biblioteca:
+  - "os pré-socráticos", antes de Hipócrates e de Vernant;
+  - "Max Weber", antes da Dialética do Esclarecimento.
+- **Leia junto:** Édipo em Colono e Antígona tiveram o texto reescrito para não sugerir exigência.

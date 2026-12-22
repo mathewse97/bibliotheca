@@ -351,8 +351,10 @@ Teatro completo VI da Editora 34.
 - **Dependências de leitura (2026-12-22, classificação aprovada pelo
   Mathews):** levantamento em `review/dependencias-de-leitura.md`: 10
   dependências, o resto preparação, leitura conjunta ou descarte, e 5
-  registros a corrigir. Próximo passo (espera aprovação): registrar na obra,
-  com aviso no build; depois um jeito único de mostrar; depois as Conversas.
+  registros a corrigir. Passo 2 aprovado e aplicado: a ordem vive na obra
+  (dependência ou preparação), as coleções herdam o "requer" e o build
+  avisa. Próximo (espera aprovação): um jeito único de mostrar; depois as
+  Conversas.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido

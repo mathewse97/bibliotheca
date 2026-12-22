@@ -23,8 +23,12 @@ missing: [work_type, collection, period, "número de edição brasileira"]
 priority_library: null
 obsidian_notes: []
 
-relations: []
-
+relations:
+  - type: prepares_for
+    target: han--die-krise-der-narration
+    note: "O diagnóstico de base de Byung-Chul Han, que o livro posterior pressupõe."
+    by: claude
+    proposed: 2026-12-22
 provenance:
   - claim: "Título original 'Müdigkeitsgesellschaft' (2010), Byung-Chul Han;
             edição brasileira 'Sociedade do Cansaço', tradução de Enio Paulo

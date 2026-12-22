@@ -29,6 +29,11 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - type: prepares_for
+    target: soljenitsin--arkhipelag-gulag
+    note: "O mesmo terror, visto de dentro do partido no romance e de dentro do campo em Soljenítsin."
+    by: claude
+    proposed: 2026-12-22
   - type: literary_treatment_of
     target: arendt--origins-of-totalitarianism
     note: "Arendt analisa de fora o que Koestler encena de dentro: a ideologia levada à confissão do próprio acusado. A adjacência na sequência é consequência desta relação, não acaso de ordem."

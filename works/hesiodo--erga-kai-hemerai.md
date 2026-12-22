@@ -51,7 +51,7 @@ Poema didático de Hesíodo, composto em grego por volta de 700 a.C. Dirigido ao
 
 - **A pergunta:** como viver com justiça num mundo duro, em que é preciso trabalhar para viver?
 - **Onde está o centro:** Prometeu e Pandora, contados de novo; o mito das cinco raças (de ouro, de prata, de bronze, dos heróis e de ferro, a nossa); a fábula do gavião e do rouxinol; e os conselhos ao irmão Perses sobre justiça e trabalho. A parte final é um calendário agrícola e pode ser lida mais depressa.
-- **Postura:** É um poema de conselhos, dirigido a um irmão que tentou ficar com a herança de Hesíodo com a ajuda de juízes corruptos. Leia depois da *Teogonia*: é o mesmo mundo, visto de baixo, do lado dos homens.
+- **Postura:** É um poema de conselhos, dirigido a um irmão que tentou ficar com a herança de Hesíodo com a ajuda de juízes corruptos. Leia depois da [[obra:hesiodo--theogonia|*Teogonia*]]: é o mesmo mundo, visto de baixo, do lado dos homens.
 
 ## Fatos
 

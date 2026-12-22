@@ -88,6 +88,12 @@ def main():
     if refw:
         print("  aviso (não reprova): %d nome(s) de autor ou título de obra citado(s) "
               "sem marcação no texto (interface-rules §19)" % refw)
+    ordw = c.get("order_warnings") or 0
+    if ordw:
+        print("  aviso (não reprova): %d ordem(ns) de leitura sem registro ou fora de ordem "
+              "(review/dependencias-de-leitura.md)" % ordw)
+        for it in idx.get("order_warnings") or []:
+            print("   ·", it.get("where"), "→", it.get("ref"))
     return 0
 
 
