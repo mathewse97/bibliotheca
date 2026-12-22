@@ -1,0 +1,28 @@
+id: como-viver-bem
+question: "Como se aprende a viver bem?"
+summary: "Gregos, romanos, a Índia e o Buda responderam com práticas, não com teorias: o que treinar, o que largar, o que fazer com o medo e com o desejo."
+by: claude
+approved: null
+groups:
+  - label: "Gregos e romanos"
+    works:
+      - work: aristoteles--ethika-nikomacheia
+        why: "A felicidade é uma vida inteira bem vivida, e a virtude se forma pelo hábito."
+      - work: epicuro--epistole-pros-menoikea
+        why: "Prazeres simples e nenhum medo, nem dos deuses nem da morte."
+      - work: epicteto--encheiridion
+        why: "Separar o que depende de nós do que não depende, e só cuidar do primeiro."
+      - work: seneca--epistulae-morales-ad-lucilium
+        why: "O tempo é a única coisa realmente nossa; não o desperdice."
+      - work: marco-aurelio--ta-eis-heauton
+        why: "Um imperador se exercitando, à noite, para ser um homem bom."
+  - label: "A Índia e o Buda"
+    works:
+      - work: dhammapada
+        why: "A mente é a origem de tudo: domá-la é a libertação."
+      - work: bhagavad-gita
+        why: "Agir pelo dever, sem se prender ao fruto da ação."
+  - label: "Para entender"
+    works:
+      - work: hadot--quest-ce-que-la-philosophie-antique
+        why: "A filosofia antiga era um exercício de vida, não um sistema para decorar."
