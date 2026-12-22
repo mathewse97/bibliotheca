@@ -1,0 +1,32 @@
+id: para-que-serve-a-educacao
+question: "Para que serve a educação?"
+subtitle: "A filosofia da educação, dos gregos aos dias de hoje"
+summary: "Moldar a pessoa segundo um ideal, deixar a criança se desenvolver por conta própria, ou passar adiante o que a humanidade já sabe: três respostas que ainda disputam a escola, e uma que quer acabar com ela."
+by: claude
+approved: 2026-12-22
+groups:
+  - label: "Formar a pessoa"
+    works:
+      - work: platao--politeia
+        why: "Educar é virar a alma da sombra para a luz: a alegoria da caverna."
+      - work: jaeger-werner--paideia
+        why: "Para os gregos, educar era moldar o homem segundo um ideal."
+      - work: newman--the-idea-of-a-university
+        why: "A universidade forma a mente pelo próprio conhecimento, não pela sua utilidade."
+  - label: "Libertar a criança"
+    works:
+      - work: rousseau--emile
+        why: "Deixar a natureza agir: a criança aprende pela experiência, não pelos livros."
+      - work: dewey--democracy-and-education
+        why: "A escola como uma pequena democracia, onde se aprende fazendo."
+  - label: "Transmitir o conhecimento"
+    works:
+      - work: hirsch--why-knowledge-matters
+        why: "Sem conhecimento compartilhado não há leitura nem pensamento crítico, e as teorias que esqueceram isso fracassaram."
+      - work: adler--the-paideia-proposal
+        why: "A mesma educação clássica para todos, numa democracia."
+  - label: "Outra leitura"
+    contrast: true
+    works:
+      - work: illich--deschooling-society
+        why: "A escola confunde ensino com aprendizado; melhor seria acabar com ela."

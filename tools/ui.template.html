@@ -163,9 +163,10 @@ const shortT = id => wTitle(id).split(':')[0];
 function convCard(c){
   const covs = c.works.map(wCover).filter(Boolean).slice(0,5);
   const href = '#/conversa/'+encodeURIComponent(c.id);
-  return `<div class="cvl" data-href="${href}" role="link" tabindex="0" aria-label="${E(c.question)}">
+  return `<div class="cvl" data-href="${href}" role="link" tabindex="0" aria-label="${E(c.question+(c.subtitle?' — '+c.subtitle:''))}">
     ${covs.length?`<div class="covs" aria-hidden="true">${covs.map(x=>`<img src="${x}" alt="" loading="lazy">`).join('')}</div>`:''}
     <h3><a href="${href}">${E(c.question)}</a></h3>
+    ${c.subtitle?`<p class="st">${E(c.subtitle)}</p>`:''}
     ${c.summary?`<p>${E(c.summary)}</p>`:''}
     <div class="m">${c.works.length} obras · ${c.collections.length} coleções</div></div>`;
 }
@@ -191,6 +192,7 @@ function vConversa(id){
     ? `<b>Comece por ${c.start.map(s=>lk('obra/'+s.work, shortT(s.work))).join(' e ')}</b>: ${c.start.map(s=>s.needed_by.length).reduce((a,b)=>a+b,0)===1?'uma das outras precisa':'outras precisam'} dela. As demais, em qualquer ordem.`
     : `<b>Sem ordem obrigatória:</b> nenhuma destas precisa de outra. Comece pela que chamar mais.`;
   return `<div class="cvh"><p class="k2">Conversa</p><h1>${E(c.question)}</h1>
+    ${c.subtitle?`<p class="st">${E(c.subtitle)}</p>`:''}
     ${c.summary?`<p class="sum">${E(c.summary)}</p>`:''}
     <div class="meta">${Object.entries(per).map(([k,v])=>`<a href="#/colecao/${encodeURIComponent(k)}">${E((C(k)||{}).title_pt||k)} · ${v}</a>`).join('')}<span>${c.works.length} obras</span></div>
     <div class="ord">${ord}</div></div>
@@ -200,7 +202,7 @@ function vConversa(id){
 function convRows(ids, wid){
   return `<div class="rows">${ids.map(cid=>{ const c=CV(cid); if(!c) return '';
     const it = wid && (c.groups||[]).flatMap(g=>g.works||[]).find(x=>x.work===wid);
-    return `<div class="row"><div class="n">↔</div><div class="t">${lk('conversa/'+cid, c.question)}
+    return `<div class="row"><div class="n">↔</div><div class="t">${lk('conversa/'+cid, c.question)}${c.subtitle?` <span class="cvst">${E(c.subtitle)}</span>`:''}
       <div class="au">${it&&it.why?mdi(it.why):E(c.summary||'')}</div></div><div class="meta"><span class="b">${c.works.length} obras</span></div></div>`; }).join('')}</div>`;
 }
 
@@ -1490,7 +1492,7 @@ function vBusca(q){
   const ws=Object.values(D.works).filter(w=>hit(w.title_pt)||hit(w.title_original)||hit(w.id)||hit(wAuthors(w.id))
     ||w.memberships.some(m=>hit(m.why_here)));
   const cs=Object.values(D.collections).filter(c=>hit(c.title_pt)||hit(c.question)||hit(c.id));
-  const cvs=Object.values(D.conversations||{}).filter(c=>hit(c.question)||hit(c.summary)||(c.groups||[]).some(g=>hit(g.label)||(g.works||[]).some(x=>hit(x.why))));
+  const cvs=Object.values(D.conversations||{}).filter(c=>hit(c.question)||hit(c.subtitle)||hit(c.summary)||(c.groups||[]).some(g=>hit(g.label)||(g.works||[]).some(x=>hit(x.why))));
   const ps=Object.values(D.publications).filter(p=>hit(p.title_as_published)||hit(p.publisher)||hit(p.id));
   const as=Object.values(D.authors).filter(a=>hit(a.name_display)&&(a.works||[]).length);
   const gs=D.gaps.filter(g=>hit(g.statement)||hit(g.id)||(g.candidates||[]).some(c=>hit(c.work_title)));
@@ -1498,7 +1500,7 @@ function vBusca(q){
   return `<h1>Busca: ${E(q)}</h1>
   ${sec('Obras', ws.map(w=>rowWork(w)))}
   ${sec('Coleções', cs.map(c=>`<div class="row"><div class="n"></div><div class="t">${lk('colecao/'+c.id,c.title_pt)}<div class="au">${E(c.question||'')}</div></div><div></div></div>`))}
-  ${sec('Conversas', cvs.map(c=>`<div class="row"><div class="n">↔</div><div class="t">${lk('conversa/'+c.id,c.question)}<div class="au">${E(c.summary||'')}</div></div><div></div></div>`))}
+  ${sec('Conversas', cvs.map(c=>`<div class="row"><div class="n">↔</div><div class="t">${lk('conversa/'+c.id,c.question)}${c.subtitle?` <span class="cvst">${E(c.subtitle)}</span>`:''}<div class="au">${E(c.summary||'')}</div></div><div></div></div>`))}
   ${sec('Autores', as.map(a=>`<div class="row"><div class="n">${(a.works||[]).length}</div><div class="t">${lk('autor/'+a.id,a.name_display)}</div><div></div></div>`))}
   ${sec('Publicações', ps.map(p=>`<div class="row"><div class="n">${coverImg(p,'sm')||'<span class="nothumb"></span>'}</div><div class="t">${lk('publicacao/'+p.id,p.title_as_published||p.id)}<div class="au">${E(p.publisher||'')}</div></div><div></div></div>`))}
   ${sec('Lacunas', gs.map(g=>`<div class="row"><div class="n">!</div><div class="t"><a href="#/revisao">${E(g.id)}</a><div class="au">${E(g.statement||'').slice(0,140)}…</div></div><div></div></div>`))}
@@ -2291,7 +2293,7 @@ function suggest(q){
     push('obra','#/obra/'+w.id, wTitle(w.id), wAuthors(w.id)); });
   Object.values(D.collections).forEach(k=>{ if(norm(k.title_pt).includes(n))
     push('coleção','#/colecao/'+k.id, k.title_pt, (k.question||'').slice(0,70)); });
-  Object.values(D.conversations||{}).forEach(c=>{ if(norm(c.question).includes(n)||norm(c.summary).includes(n))
+  Object.values(D.conversations||{}).forEach(c=>{ if(norm(c.question).includes(n)||norm(c.subtitle).includes(n)||norm(c.summary).includes(n))
     push('conversa','#/conversa/'+c.id, c.question, c.works.length+' obras'); });
   Object.values(D.authors).forEach(a=>{ if(norm(a.name_display).includes(n))
     push((a.role||'author')==='author'?'autor':'tradutor','#/autor/'+a.id, a.name_display,
