@@ -357,8 +357,9 @@ Teatro completo VI da Editora 34.
   "Ajuda ter lido" em toda a interface (interface-rules §20).
 - **Conversas (2026-12-22, aprovadas pelo Mathews):** tela nova (§21),
   dados em `conversations/`. Aprovadas: o indivíduo, Igreja e Estado
-  ("Quem manda: a Igreja ou o Estado?") e palavras e poder ("Quem controla
-  as palavras controla o que se pensa?"). As próximas serão propostas uma a uma. Junto veio a preparação para o ajuste geral do
+  ("Quem manda: a Igreja ou o Estado?") palavras e poder ("Quem controla
+  as palavras controla o que se pensa?") e "O que acontece com uma cultura
+  quando Deus sai de cena?". As próximas serão propostas uma a uma. Junto veio a preparação para o ajuste geral do
   visual, que o Mathews fará depois: os estilos estão em
   `tools/ui.styles.css`, o mapa em `docs/interface.md`, e `tools/smoke.js`
   percorre todas as telas (também no GitHub). Falta passar as ~100 cores

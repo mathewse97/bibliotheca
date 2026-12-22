@@ -1,0 +1,31 @@
+id: quando-deus-sai-de-cena
+question: "O que acontece com uma cultura quando Deus sai de cena?"
+summary: "O diagnóstico do Ocidente que perdeu a fé comum, o que veio no lugar dela, e quem acha que a cultura não se sustenta sem religião."
+by: claude
+approved: 2026-12-22
+groups:
+  - label: "O diagnóstico"
+    works:
+      - work: nietzsche--zur-genealogie-der-moral
+        why: "A vontade de verdade que o cristianismo ensinou acaba se voltando contra a própria fé."
+      - work: weber--wissenschaft-als-beruf
+        why: "O mundo desencantado: a ciência explica tudo, menos como viver."
+      - work: taylor--a-secular-age
+        why: "Crer deixou de ser o natural e virou uma opção entre outras."
+  - label: "O que veio no lugar"
+    works:
+      - work: dostoievski--besy
+        why: "Em romance: o vazio da fé ocupado pela revolução e pelo niilismo."
+      - work: freud--das-unbehagen-in-der-kultur
+        why: "A civilização exige renúncia e cobra em culpa; a religião era só um dos consolos."
+      - work: gregory--the-unintended-reformation
+        why: "Sem uma verdade comum, ficaram o mercado e a escolha individual."
+      - work: lobo--entre-a-honra-e-o-nada
+        why: "O sofrimento sem sentido compartilhado, carregado por cada um sozinho."
+  - label: "Outra leitura"
+    contrast: true
+    works:
+      - work: eliot--notes-towards-the-definition-of-culture
+        why: "Nenhuma cultura surgiu ou se manteve sem uma religião."
+      - work: scruton--culture-counts
+        why: "A alta cultura guarda o que a fé guardava, e por isso precisa ser defendida."
