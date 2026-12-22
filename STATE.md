@@ -362,7 +362,10 @@ Teatro completo VI da Editora 34.
   cultura de pé?", "Do caos ao cosmos: como os antigos explicavam a origem do
   mundo", "Como uma república morre?" e "Não são as coisas que nos perturbam,
   mas o que pensamos delas: o estoicismo e outros caminhos" , "Por que Atenas
-  condenou Sócrates?" e "Gosto se discute? A estética, dos gregos ao Brasil". Títulos podem ser
+  condenou Sócrates?" , "Gosto se discute? A estética, dos gregos ao Brasil" e "Para que serve a
+  educação? A filosofia da educação, dos gregos aos dias de hoje". O título e a
+  frase de apoio ficam em campos separados (question e subtitle); o visual
+  disso fica para o ajuste geral da interface. Títulos podem ser
   pergunta ou frase com subtítulo, e dizem o que as obras de fato discutem. As próximas serão propostas uma a uma. Junto veio a preparação para o ajuste geral do
   visual, que o Mathews fará depois: os estilos estão em
   `tools/ui.styles.css`, o mapa em `docs/interface.md`, e `tools/smoke.js`
