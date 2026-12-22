@@ -12,7 +12,8 @@
 #
 # Arquivos que começam com _ são ignorados pelo build.
 id: exemplo                     # igual ao nome do arquivo
-question: "O título: uma pergunta, ou uma frase de efeito com subtítulo"
+question: "O título: uma pergunta ou uma frase de efeito"
+subtitle: null                  # opcional: a frase de apoio, que aparece menor, abaixo do título
 summary: "Uma frase que diz do que se trata."
 by: claude                      # quem propôs
 approved: null                  # data da aprovação do Mathews; sem ela, nada entra

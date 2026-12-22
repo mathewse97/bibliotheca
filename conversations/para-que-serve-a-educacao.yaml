@@ -1,8 +1,9 @@
 id: para-que-serve-a-educacao
-question: "Para que serve a educação? Formar, libertar ou transmitir"
+question: "Para que serve a educação?"
+subtitle: "A filosofia da educação, dos gregos aos dias de hoje"
 summary: "Moldar a pessoa segundo um ideal, deixar a criança se desenvolver por conta própria, ou passar adiante o que a humanidade já sabe: três respostas que ainda disputam a escola, e uma que quer acabar com ela."
 by: claude
-approved: null
+approved: 2026-12-22
 groups:
   - label: "Formar a pessoa"
     works:
