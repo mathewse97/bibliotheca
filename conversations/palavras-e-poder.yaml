@@ -1,0 +1,28 @@
+id: palavras-e-poder
+question: "Quem controla as palavras controla o que se pensa?"
+summary: "Como regimes, a imprensa e o entretenimento moldam a linguagem, e o que um leitor pode fazer para pensar por conta própria."
+by: claude
+approved: null
+groups:
+  - label: "O poder sobre a língua"
+    works:
+      - work: klemperer--lti-lingua-tertii-imperii
+        why: "Um filólogo anota, dia a dia, como o nazismo mudou o alemão comum."
+      - work: orwell--politics-and-the-english-language
+        why: "A linguagem vaga e pronta serve para esconder o que se faz."
+      - work: orwell--nineteen-eighty-four
+        why: "Em romance: a novilíngua corta as palavras para cortar os pensamentos."
+  - label: "Onde se conversa em público"
+    works:
+      - work: habermas--strukturwandel-der-oeffentlichkeit
+        why: "O debate público nasce nos cafés e jornais e é tomado pela comunicação de massa."
+      - work: vargas-llosa--la-civilizacion-del-espectaculo
+        why: "Quando o entretenimento ocupa o lugar da cultura, tudo vira espetáculo."
+      - work: han--die-krise-der-narration
+        why: "A informação em excesso desfaz as narrativas que davam sentido."
+  - label: "A defesa do leitor"
+    works:
+      - work: miriam-joseph--the-trivium
+        why: "Gramática, lógica e retórica: as artes de usar a linguagem em vez de ser usado por ela."
+      - work: adler-van-doren--how-to-read-a-book
+        why: "Ler ativamente, perguntando e julgando, em vez de só receber."
