@@ -25,6 +25,22 @@ Greco-Romana, Sobrevivência e Autossuficiência.
 
 ---
 
+## Triagem de livros candidatos — em andamento desde 2026-12-22
+
+O Mathews pediu para avaliar, grupo por grupo, livros que ele considera
+comprar: se cabem numa coleção, por quê e com que relevância, ou se ficam
+fora. Ele decide cada um. Nada se registra antes da decisão dele, e nenhum
+registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
+
+- **Decidido em 2026-12-22:** Sobrevivência (entram Filgueira, Grossman e
+  Christensen, Wiseman; fica fora Toniolo) e Egito (entra Rosalie David;
+  ficam fora Pinch e Rodrigo Silva). Ver as revisões das duas coleções.
+- **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
+  que as receba (ciência, física, história geral, literatura, línguas,
+  filosofia moderna).
+
+---
+
 ## Esperando decisão sua
 
 A fila completa está em `review/decisions.yaml` e na tela **Decisões** da

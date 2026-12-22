@@ -28,7 +28,10 @@ missing:
 priority_library: null
 obsidian_notes: []
 
-relations: []
+relations:
+  - {type: prepares_for, target: rosalie-david--religion-and-magic-in-ancient-egypt,
+     note: "Os mitos dão os nomes e as histórias que Rosalie David supõe
+            conhecidos. Proposta de Claude, aprovada pelo Mathews em 2026-12-22."}
 
 derived_from:
   source: bootstrap-import

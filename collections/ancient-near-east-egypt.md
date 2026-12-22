@@ -66,7 +66,8 @@ scope_map:
               cuneiforme e religião."}
     - {id: egito, coverage: covered, pursuit: open,
        held_by: [van-de-mieroop--a-history-of-ancient-egypt,
-                 shaw--the-egyptian-myths],
+                 shaw--the-egyptian-myths,
+                 rosalie-david--religion-and-magic-in-ancient-egypt],
        note: "Do Estado faraônico à conquista de Alexandre."}
     - {id: levante-e-israel, coverage: covered, pursuit: open,
        held_by: [kaefer--a-biblia-a-arqueologia-e-a-historia-de-israel-e-juda,
@@ -178,6 +179,18 @@ sequence:
                pensar a ordem do mundo."
     why_here_by: claude
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
+  - work: rosalie-david--religion-and-magic-in-ancient-egypt
+    role: foundational
+    demand: moderado
+    why_here: "A religião egípcia como prática, de três mil anos: templos,
+               sacerdotes, oráculos, magia e culto dos mortos. Depois dos mitos
+               de [[obra:shaw--the-egyptian-myths|Garry J. Shaw]], mostra como
+               a crença organizava a vida."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--bertrand-brasil--religiao-e-magia-no-antigo-egito--2011
+
   - movement: "III. Israel e a passagem ao Ocidente"
     purpose: "Como Israel se formou dentro desse mundo e transmitiu parte dele
               ao Ocidente."
@@ -210,6 +223,16 @@ sequence:
     why_here_by: claude
 
 updated: 2026-10-13
+
+order_changes:
+  - work: rosalie-david--religion-and-magic-in-ancient-egypt
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento II, depois de shaw--the-egyptian-myths"
+    approved_by: voce
+    date: 2026-12-22
+    reason: "Inclusão decidida por você em 2026-12-22. Depois dos mitos, a religião como prática."
+    reversible_by: "Remover a participação e o registro da obra."
 ---
 
 ## Por que esta ordem

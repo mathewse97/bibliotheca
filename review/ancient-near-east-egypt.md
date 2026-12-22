@@ -113,3 +113,24 @@ de 9 para 12 obras, e as estrelas foram revistas como a ressalva acima previa:
   Gilgámesh.
 
 Ficam 5 de 12: Van De Mieroop ×2, Hamurábi, Gilgámesh e Finkelstein e Römer.
+
+## Triagem de livros candidatos — decisões do Mathews, 2026-12-22
+
+Três livros sobre o Egito que ainda não estavam na biblioteca foram avaliados.
+Decisões dele, sobre a proposta de Claude:
+
+- **Entra:** Rosalie David, *Religião e Magia no Antigo Egito* (Bertrand
+  Brasil, 2011, trad. Angela Machado), no movimento II, depois dos mitos de
+  Garry J. Shaw. A coleção tinha a história do Egito e os mitos, mas não a
+  religião como prática: templos, sacerdotes, oráculos, magia e culto dos
+  mortos. A tradução não tem avaliação publicada conhecida; a alternativa é
+  o original da Penguin.
+- **Não entram:**
+  - Geraldine Pinch, *Handbook of Egyptian Mythology*: referência em
+    verbetes. Shaw já cobre os mitos como leitura, em português; Pinch só
+    serviria de consulta.
+  - Rodrigo Silva, *A Bíblia e o Antigo Egito*: divulgação com viés de
+    defesa da Bíblia. A relação entre Bíblia e arqueologia já está em Kaefer
+    e em Finkelstein e Römer, com mais rigor.
+- **Já decidido antes, mantido:** *O Egito Antigo*, de Ciro Flamarion
+  Cardoso, continua fora (§1).
