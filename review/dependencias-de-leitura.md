@@ -1,3 +1,11 @@
+---
+collection: null
+kind: levantamento (dependências de leitura)
+by: claude
+date: 2026-12-22
+status: "classificação aprovada pelo Mathews em 2026-12-22; nenhum dado alterado ainda"
+---
+
 # Dependências de leitura — levantamento
 
 Levantamento de todo "leia antes" da biblioteca, feito em 2026-12-22.
