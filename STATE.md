@@ -353,7 +353,8 @@ Teatro completo VI da Editora 34.
   dependências, o resto preparação, leitura conjunta ou descarte, e 5
   registros a corrigir. Passo 2 aprovado e aplicado: a ordem vive na obra
   (dependência ou preparação), as coleções herdam o "requer" e o build
-  avisa. Próximo (espera aprovação): um jeito único de mostrar; depois as
+  avisa. Passo 3 aprovado e publicado: "Precisa ter lido" e
+  "Ajuda ter lido" em toda a interface (interface-rules §20). Falta: as
   Conversas.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
