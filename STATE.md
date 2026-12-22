@@ -361,7 +361,8 @@ Teatro completo VI da Editora 34.
   futuro: palavras, narrativas e poder", "Depois de Deus: o que mantém uma
   cultura de pé?", "Do caos ao cosmos: como os antigos explicavam a origem do
   mundo", "Como uma república morre?" e "Não são as coisas que nos perturbam,
-  mas o que pensamos delas: o estoicismo e outros caminhos". Títulos podem ser
+  mas o que pensamos delas: o estoicismo e outros caminhos" e "Por que Atenas
+  condenou Sócrates?". Títulos podem ser
   pergunta ou frase com subtítulo, e dizem o que as obras de fato discutem. As próximas serão propostas uma a uma. Junto veio a preparação para o ajuste geral do
   visual, que o Mathews fará depois: os estilos estão em
   `tools/ui.styles.css`, o mapa em `docs/interface.md`, e `tools/smoke.js`
