@@ -1,0 +1,29 @@
+id: individuo
+question: "De onde vem o indivíduo moderno, e o que o ameaça?"
+summary: "Como o Ocidente passou a pensar a partir da pessoa, e por que tantos regimes quiseram desfazer isso."
+by: claude
+approved: 2026-12-22
+groups:
+  - label: "De onde veio"
+    works:
+      - work: siedentop--inventing-the-individual
+        why: "Pelas ideias: a igualdade das almas vira direito."
+      - work: weber--die-protestantische-ethik
+        why: "Pela Reforma: trabalho e consciência individuais."
+      - work: henrich--the-weirdest-people-in-the-world
+        why: "Pela família: a Igreja desfaz os clãs, e a mente muda."
+  - label: "O que o ameaça"
+    works:
+      - work: berlin--two-concepts-of-liberty
+        why: "Coagir em nome do “verdadeiro eu” e do bem coletivo."
+      - work: voegelin--the-new-science-of-politics
+        why: "Ideologias que querem tomar o lugar da fé."
+      - work: arendt--origins-of-totalitarianism
+        why: "O regime que desmonta a pessoa."
+      - work: zamiatin--my
+        why: "Em romance: as pessoas viram números."
+  - label: "Outra leitura"
+    contrast: true
+    works:
+      - work: lobo--entre-a-honra-e-o-nada
+        why: "O indivíduo de hoje é o que sobra quando o sentido comum se desfaz."

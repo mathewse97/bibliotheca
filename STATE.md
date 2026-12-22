@@ -354,8 +354,14 @@ Teatro completo VI da Editora 34.
   registros a corrigir. Passo 2 aprovado e aplicado: a ordem vive na obra
   (dependência ou preparação), as coleções herdam o "requer" e o build
   avisa. Passo 3 aprovado e publicado: "Precisa ter lido" e
-  "Ajuda ter lido" em toda a interface (interface-rules §20). Falta: as
-  Conversas.
+  "Ajuda ter lido" em toda a interface (interface-rules §20).
+- **Conversas (2026-12-22, aprovadas pelo Mathews):** tela nova (§21),
+  dados em `conversations/`. A primeira é a do indivíduo; as próximas serão
+  propostas uma a uma. Junto veio a preparação para o ajuste geral do
+  visual, que o Mathews fará depois: os estilos estão em
+  `tools/ui.styles.css`, o mapa em `docs/interface.md`, e `tools/smoke.js`
+  percorre todas as telas (também no GitHub). Falta passar as ~100 cores
+  escritas direto para variáveis: é a primeira tarefa do ajuste geral.
 - **Pendência a lembrar (pedido do Mathews, 2026-11-02): o mapa histórico
   da biblioteca.** Um eixo do tempo com todas as obras, posicionadas pela
   época de que tratam, com filtros por coleção, tipo (fonte ou estudo), lido

@@ -527,3 +527,28 @@ Onde cada coisa aparece:
 - **Painel lateral**: mostra só "Precisa ter lido".
 - **"Nas coleções", dentro da página da obra**: não repete a ordem.
 - **Guia do ano**: não muda. As notas de "Antes de ler" e "Depois de ler" são do plano.
+
+## 21 · Conversas — decisão do Mathews, 2026-12-22
+
+Uma **conversa** junta livros de coleções diferentes que respondem à mesma pergunta. A coleção é um argumento em sequência; a conversa só junta quem responde. Os dados ficam em `conversations/*.yaml`. O modelo do arquivo está em `conversations/_TEMPLATE.yaml`.
+
+- **Forma:**
+  - uma pergunta como título;
+  - uma frase de resumo;
+  - grupos que dão o ângulo de cada parte, um deles podendo ser "outra leitura", que discorda das demais.
+  - Cada obra traz uma linha dizendo o que ela responde.
+- **Sem sequência, movimentos nem papéis.** Cada cartão mostra as coleções onde a obra mora, com link.
+- **A ordem não se escreve na conversa.** Vem das dependências das obras (§20):
+  - o cartão que depende de outro mostra "Precisa ter lido";
+  - no topo, a conversa diz por onde começar. Quando nada depende de nada, diz "Sem ordem obrigatória".
+- **Avisos do build:**
+  - menos de 3 obras;
+  - todas as obras numa só coleção;
+  - metade ou mais das obras dependendo de outra, porque aí é uma coleção.
+- **Só entra com aprovação:** o campo `approved` precisa ter a data em que o Mathews aprovou.
+- **Onde aparece:**
+  - no menu, como "Conversas", depois de Coleções;
+  - na Visão geral, depois das coleções;
+  - na página da obra ("Nas conversas");
+  - no fim da coleção ("Conversas que passam por aqui");
+  - na busca.

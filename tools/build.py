@@ -795,6 +795,52 @@ def build():
                                         "ref": "Como ler pede ordem com %s sem ligação registrada" % tg})
     idx["order_warnings"] = order_warns
 
+    # ---- conversas (conversations/*.yaml) — interface-rules §21 -------------
+    # Uma pergunta, obras de coleções diferentes, sem sequência. A ordem não
+    # se escreve aqui: vem das dependências das obras.
+    idx["conversations"] = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "conversations/*.yaml"))):
+        if os.path.basename(f).startswith("_"): continue
+        where = os.path.relpath(f, ROOT)
+        cv = load_yaml(f) or {}
+        cvid = cv.get("id") or os.path.basename(f)[:-5]
+        if cvid != os.path.basename(f)[:-5]:
+            issues.append({"kind": "conversa-id-difere-do-arquivo", "where": where, "ref": cvid})
+        if not cv.get("approved"):
+            continue                                    # sem aprovação, não entra
+        if not cv.get("question"):
+            issues.append({"kind": "conversa-sem-pergunta", "where": where, "ref": None})
+        ids, seen = [], set()
+        for g in cv.get("groups") or []:
+            for it in g.get("works") or []:
+                wid = (it or {}).get("work")
+                if wid not in idx["works"]:
+                    issues.append({"kind": "conversa-obra-inexistente", "where": where, "ref": wid})
+                elif wid in seen:
+                    issues.append({"kind": "conversa-obra-repetida", "where": where, "ref": wid})
+                else:
+                    seen.add(wid); ids.append(wid)
+        cols = set()
+        for wid in ids:
+            cols |= {m["collection"] for m in idx["works"][wid]["memberships"]}
+        dep = {wid: [a for a in deps_in.get(wid, []) if a in seen] for wid in ids}
+        n_dep = sum(1 for v in dep.values() if v)
+        if len(ids) < 3:
+            order_warns.append({"where": "conversa %s" % cvid, "ref": "tem menos de 3 obras"})
+        if len(cols) < 2:
+            order_warns.append({"where": "conversa %s" % cvid,
+                                "ref": "todas as obras estão numa só coleção: isso é a coleção"})
+        if ids and n_dep * 2 >= len(ids):
+            order_warns.append({"where": "conversa %s" % cvid,
+                                "ref": "%d de %d obras dependem de outra: parece uma coleção" % (n_dep, len(ids))})
+        bases = [a for a in ids if any(a in v for v in dep.values())]
+        cv.update({"id": cvid, "path": where, "works": ids, "requires": dep,
+                   "start": [{"work": a, "needed_by": [w for w in ids if a in dep[w]]} for a in bases],
+                   "collections": sorted(cols)})
+        idx["conversations"][cvid] = cv
+        for wid in ids:
+            idx["works"][wid].setdefault("conversations", []).append(cvid)
+
     # ---- lacunas ---------------------------------------------------------
     for f in sorted(glob.glob(os.path.join(ROOT, "review/gaps/*.yaml"))):
         d = load_yaml(f)
@@ -1100,6 +1146,7 @@ def build():
 
     idx["counts"] = {
         "works": len(idx["works"]), "collections": len(idx["collections"]),
+        "conversations": len(idx.get("conversations") or {}),
         "publications": len(idx["publications"]),
         # `authors` conta quem ASSINA obra. Tradutores e estabelecedores de
         # texto vivem no mesmo arquivo por não haver outro lugar para pessoas
@@ -1174,6 +1221,8 @@ def main():
         json.dump(idx, f, ensure_ascii=False, indent=1, default=jdefault)
 
     tpl = read(os.path.join(ROOT, "tools/ui.template.html"))
+    # O visual mora em tools/ui.styles.css (docs/interface.md).
+    tpl = tpl.replace("/*__STYLES__*/", read(os.path.join(ROOT, "tools/ui.styles.css")), 1)
     data = json.dumps(idx, ensure_ascii=False, default=jdefault).replace("</", "<\\/")
     page = tpl.replace("/*__DATA__*/null", data)
 
