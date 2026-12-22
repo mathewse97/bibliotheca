@@ -183,6 +183,9 @@ main{padding:20px 26px 80px;max-width:1000px;min-width:0}
 .panel.pers{border-color:var(--accent);background:var(--accent-soft)}
 .panel.prov{border-left:3px solid var(--flag);background:var(--flag-soft)}
 .panel h3{margin-top:0}
+.deplbl{font-family:var(--sans);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);margin:14px 0 6px}
+.deplbl.must{color:var(--ink)}
+.row.dep.must{box-shadow:inset 3px 0 0 var(--ink)}
 .lock{font-family:var(--mono);font-size:10px;color:var(--ink-faint);letter-spacing:.05em}
 .tw{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:12.5px;background:var(--surface)}
@@ -1690,6 +1693,24 @@ function volMap(memberIds){
    DERIVADA na build (display_edition): posse → preferência da coleção →
    veredito `recommended` → publicação única, atenuada. A obra não tem capa; o
    que se mostra é a capa da publicação por onde ela será lida.             */
+/* "Antes de ler" — review/dependencias-de-leitura.md. Um vocabulário só:
+   "Precisa ter lido" (dependência) e "Ajuda ter lido" (preparação). */
+const ORDER_IN = ['requires','prepared_by'];
+function antesBlock(w){
+  const ins = (w.relations_in||[]).filter(r=>ORDER_IN.includes(r.type));
+  if(!ins.length) return '';
+  const row = (r, dep) => { const t=W(r.target); if(!t) return '';
+    const lido = READ_DONE(readState('work', r.target, 'reading_status')||'');
+    return `<div class="row dep${dep?' must':''}"><div class="n">${thumbWork(t)}</div>
+      <div class="t">${lk('obra/'+r.target, wTitle(r.target))}
+        <div class="au">${E(wAuthors(r.target))}</div>
+        ${r.note?`<div class="small muted" style="margin-top:4px">${mdi(r.note)}</div>`:''}</div>
+      <div class="meta">${lido?'<span class="b ok">✓ lido</span>':''}</div></div>`; };
+  const grp = (type, lbl, dep) => { const xs=ins.filter(r=>r.type===type); return xs.length
+    ? `<div class="deplbl${dep?' must':''}">${lbl}</div><div class="rows">${xs.map(r=>row(r,dep)).join('')}</div>` : ''; };
+  return `<h2 id="s-antes">Antes de ler</h2>${grp('requires','Precisa ter lido',true)}${grp('prepared_by','Ajuda ter lido',false)}`;
+}
+
 function thumbWork(w, m){
   const de = (m && m.display_edition) || w.display_edition;
   if(!de) return '<span class="nothumb" title="sem edição decidida"></span>';
@@ -1753,7 +1774,7 @@ function vColecao(id){
         <div class="t">${lk('obra/'+s.work, wTitle(s.work))}${edMark(w)}
           <div class="au">${E(wAuthors(s.work))}</div>
           ${s.why_here?`<div class="small muted" style="margin-top:4px">${mdi(s.why_here)}${byMark(s.why_here_by)}</div>`:''}
-          ${(s.requires||[]).length?`<div class="small" style="margin-top:3px"><span class="lock">requer</span> ${s.requires.map(r=>wLink(r)).join(', ')}</div>`:''}
+          ${(s.requires||[]).length?`<div class="small" style="margin-top:3px"><span class="lock">precisa ter lido</span> ${s.requires.map(r=>wLink(r)).join(', ')}</div>`:''}
           ${s.scope?`<div class="small"><span class="lock">escopo</span> ${E(s.scope)}</div>`:''}</div>
         <div class="meta">${litBadge(w, s)}
           ${s.core?'<span class="b core" title="Obra indispensável nesta coleção">★ indispensável</span>':''}
@@ -1850,7 +1871,7 @@ const VAL_PT = {
 const LANG_PT = {pt:'Português','pt-BR':'Português','pt-PT':'Português (Portugal)',en:'Inglês',de:'Alemão',fr:'Francês',
   es:'Espanhol',it:'Italiano',grc:'Grego antigo',la:'Latim',akk:'Acádio',he:'Hebraico',pi:'Páli',sa:'Sânscrito',
   zh:'Chinês',ar:'Árabe',ru:'Russo'};
-const REL_PT = {complements:'Complementa', requires:'Pressupõe', prerequisite_for:'Prepara para',
+const REL_PT = {complements:'Complementa', requires:'Precisa ter lido', prerequisite_for:'É base para',
   prepares_for:'Ajuda a ler', prepared_by:'Ajuda ter lido',
   same_tradition_as:'Mesma tradição que', continued_by:'Continuada por', continues:'Continua',
   answered_by:'Respondida por', responds_to:'Responde a', has_part:'Contém', part_of:'Parte de',
@@ -2017,12 +2038,13 @@ function vObra(id){
     (w.title_original && w.title_original!==wTitle(id)) ? ['Título original', E(w.title_original)] : null,
     w.original_language ? ['Língua original', E(langPt(w.original_language))] : null,
     w.date_written ? ['Data', E(w.date_written)] : null].filter(Boolean);
-  const rels = [...(w.relations||[]), ...(w.relations_in||[])];
+  const rels = [...(w.relations||[]), ...(w.relations_in||[]).filter(r=>!ORDER_IN.includes(r.type))];
   return `<h1>${E(wTitle(id))}</h1>
   <p class="muted">${(w.authors||[]).map(a=>lk('autor/'+a,(A(a)||{}).name_display||a)).join(', ')||'Autoria a confirmar'}</p>
   ${facts.length?`<dl class="kv">${facts.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:''}
   <div class="withrail"><div class="maincol">
   ${sobre.length?`<h2 id="s-sobre">Sobre a obra</h2><div class="panel prose">${sobre.join('')}</div>`:''}
+  ${antesBlock(w)}
   ${ler.length?`<h2 id="s-ler">Como ler</h2><div class="panel prose">${ler.join('')}</div>`:''}
 
   ${w.memberships.length?`<h2 id="s-colecoes">Nas coleções</h2><div class="rows">${w.memberships.map(m=>`<div class="row stack">
@@ -2030,7 +2052,7 @@ function vObra(id){
     <div class="t">${lk('colecao/'+m.collection, m.collection_title)}
       ${m.movement?`<div class="au">${E(m.movement)}</div>`:''}
       ${m.why_here?`<div class="small muted" style="margin-top:3px">${mdi(m.why_here)}</div>`:''}
-      ${(m.requires||[]).length?`<div class="small" style="margin-top:3px">Leia antes: ${m.requires.map(r=>wLink(r)).join(', ')}</div>`:''}</div>
+</div>
     <div class="meta">${litBadge(w, m)}${m.core?'<span class="b core" title="Obra indispensável nesta coleção">★ indispensável</span>':''}${m.optional?'<span class="b" title="Consulta complementar: fica na coleção, mas não é passo da sequência">complementar</span>':''}${m.demand?`<span class="b">${E(m.demand)}</span>`:''}</div>
   </div>`).join('')}</div>`
   :(w.pending_assignment?`<div class="panel"><p class="small muted" style="margin:0">Ainda sem coleção.</p></div>`:'')}
@@ -2052,7 +2074,7 @@ function vObra(id){
      ${r.note?`<div class="small muted">${mdi(r.note)}</div>`:''}</div><div></div></div>`).join('')}</div>`:''}
 
   <div id="s-leitura">${personalPanel('work', id)}</div>
-  </div>${railObra(w, {sobre:sobre.length, ler:ler.length, rels:rels.length})}</div>`;
+  </div>${railObra(w, {sobre:sobre.length, antes:(w.relations_in||[]).some(r=>ORDER_IN.includes(r.type)), ler:ler.length, rels:rels.length})}</div>`;
 }
 
 
@@ -2097,13 +2119,13 @@ function railObra(w, has){
     const prev=i>0?list[i-1]:null, next=(i>=0&&i<list.length-1)?list[i+1]:null;
     return `<div><div class="lbl">${lk('colecao/'+k.id, k.title_pt||k.id)} · nº ${E(m.n)} de ${list.length}</div>
       ${m.movement?`<div class="lbl">${E(m.movement)}</div>`:''}
-      ${(m.requires||[]).length?`<div class="small" style="margin-top:4px">Leia antes: ${m.requires.map(wLink).join(', ')}</div>`:''}
+      ${(m.requires||[]).length?`<div class="small" style="margin-top:4px"><span class="muted">Precisa ter lido:</span> ${m.requires.map(wLink).join(', ')}</div>`:''}
       ${prev?`<div class="small" style="margin-top:4px"><span class="muted">Anterior:</span> ${wLink(prev.work)}</div>`:''}
       ${next?`<div class="small"><span class="muted">Próxima:</span> ${wLink(next.work)}</div>`:''}</div>`;
   }).filter(Boolean);
   if(seqs.length) out.push(`<div class="rcard"><h4>Na sequência</h4><div class="rseq">${seqs.join('')}</div></div>`);
 
-  const secs=[has.sobre&&['s-sobre','Sobre a obra'], has.ler&&['s-ler','Como ler'],
+  const secs=[has.sobre&&['s-sobre','Sobre a obra'], has.antes&&['s-antes','Antes de ler'], has.ler&&['s-ler','Como ler'],
     (w.memberships||[]).length&&['s-colecoes','Nas coleções'], ['s-edicoes','Edições'],
     has.rels&&['s-relacoes','Relações'], ['s-leitura','Sua leitura (detalhes)']].filter(Boolean);
   out.push(`<div class="rcard"><h4>Nesta página</h4><div class="rnav">${secs.map(([id,l])=>
