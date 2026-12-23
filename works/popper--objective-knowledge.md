@@ -18,7 +18,7 @@ places: []
 themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Ensaios de Popper que estendem sua teoria da ciência a uma teoria do conhecimen
 
 ## Fatos
 
-Original em inglês (1972). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em inglês (1972). Edição escolhida: a tradução de Bruno Mendes dos Santos (Vozes, 2022).
 
 ## Avaliações acadêmicas
 

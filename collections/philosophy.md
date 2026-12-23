@@ -406,60 +406,70 @@ sequence:
     demand: exigente
     why_here: "A fenomenologia apresentada pelo próprio fundador, retomando o caminho de [[pessoa:descartes|René Descartes]]."
     why_here_by: claude
+    publication_pref: pub--edipro--meditacoes-cartesianas--2019
 
   - work: heidegger--sein-und-zeit
     role: foundational
     demand: exigente
     why_here: "O ser humano no mundo e diante da morte: a obra que marca o existencialismo."
     why_here_by: claude
+    publication_pref: pub--vozes--ser-e-tempo--2012
 
   - work: sartre--lexistentialisme-est-un-humanisme
     role: primary-source
     demand: leve
     why_here: "O existencialismo resumido por Sartre: a existência precede a essência."
     why_here_by: claude
+    publication_pref: pub--vozes--o-existencialismo-e-um-humanismo--2014
 
   - work: camus--le-mythe-de-sisyphe
     role: foundational
     demand: moderado
     why_here: "O absurdo e a revolta: se a vida não tem um sentido dado, vale a pena vivê-la?"
     why_here_by: claude
+    publication_pref: pub--record--o-mito-de-sisifo--2018
 
   - work: camus--letranger
     role: literary-treatment
     demand: leve
     why_here: "Ilustração: o absurdo do Mito de Sísifo vivido por um personagem."
     why_here_by: claude
+    publication_pref: pub--record--o-estrangeiro--1979
 
   - work: wittgenstein--tractatus-logico-philosophicus
     role: foundational
     demand: exigente
     why_here: "O que a linguagem pode dizer e o que só pode ser mostrado."
     why_here_by: claude
+    publication_pref: pub--edusp--tractatus-logico-philosophicus--2017
 
   - work: wittgenstein--philosophische-untersuchungen
     role: foundational
     demand: exigente
     why_here: "O significado como uso: Wittgenstein refaz o Tractatus."
     why_here_by: claude
+    publication_pref: pub--gulbenkian--tratado-logico-filosofico-e-investigacoes-filosoficas--1995
 
   - work: popper--logik-der-forschung
     role: foundational
     demand: moderado
     why_here: "A falseabilidade como critério da ciência."
     why_here_by: claude
+    publication_pref: pub--routledge--the-logic-of-scientific-discovery--2002
 
   - work: popper--objective-knowledge
     role: primary-source
     demand: moderado
     why_here: "O conhecimento como evolução por eliminação de erros, e os três mundos."
     why_here_by: claude
+    publication_pref: pub--vozes--conhecimento-objetivo--2022
 
   - work: kuhn--the-structure-of-scientific-revolutions
     role: critical-response
     demand: moderado
     why_here: "Paradigmas e revoluções: a resposta de Kuhn a [[pessoa:popper|Karl Popper]], a partir da história da ciência."
     why_here_by: claude
+    publication_pref: pub--perspectiva--a-estrutura-das-revolucoes-cientificas--2020
 
   - work: leclerc--uma-introducao-a-filosofia-da-mente
     role: supplementary

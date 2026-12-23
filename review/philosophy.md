@@ -225,3 +225,13 @@ Jair Barboza (Unesp); *Ou-Ou* na de Elisabete M. de Sousa (Relógio d'Água,
 - John Stuart Mill, *O Utilitarismo*: Martins Fontes, volume *A Liberdade /
   Utilitarismo*, introdução de Isaiah Berlin, ISBN 978-8533613416. O
   tradutor não aparece no anúncio nem na capa.
+
+## Edições — grupo 7 (século XX), 2026-12-23
+
+Aprovadas pelo Mathews: Husserl (Nolasco, Edipro); Heidegger (Castilho,
+bilíngue, Vozes); Sartre (Kreuch, Vozes de Bolso); Camus, *O Mito de Sísifo*
+(Roitman e Wacht) e *O Estrangeiro* (Rumjanek), ambos pela Record;
+*Tractatus* (Lopes dos Santos, bilíngue, Edusp); *Investigações Filosóficas*
+(M. S. Lourenço, Gulbenkian, volume com o *Tractatus*); Popper, *The Logic of
+Scientific Discovery* (Routledge, versão inglesa do autor) e *Conhecimento
+Objetivo* (Mendes dos Santos, Vozes); Kuhn (Boeira e Boeira, Perspectiva).

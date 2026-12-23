@@ -18,7 +18,7 @@ places: []
 themes: [linguagem-logica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ A única obra filosófica que Wittgenstein publicou em vida. Em proposições nu
 
 ## Fatos
 
-Original em alemão (1921 (ed. bilíngue 1922)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1921 (ed. bilíngue 1922)). Edição escolhida: a edição bilíngue de Luiz Henrique Lopes dos Santos (Edusp).
 
 ## Avaliações acadêmicas
 
