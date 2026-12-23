@@ -3184,3 +3184,31 @@ kuhn:
   dates: "1922–1996"
   about: "Físico e historiador da ciência americano."
   note: null
+
+fleck:
+  name_display: "Ludwik Fleck"
+  name_variants: ["Ludwig Fleck"]
+  dates: "1896–1961"
+  about: "Médico e microbiologista polonês, pioneiro da sociologia do conhecimento científico."
+  note: null
+
+nogueira-fernanda:
+  name_display: "Fernanda Schiavo Nogueira"
+  name_variants: []
+  dates: null
+  about: "Pesquisadora brasileira de história e filosofia da ciência."
+  note: null
+
+sagan:
+  name_display: "Carl Sagan"
+  name_variants: ["Carl Edward Sagan"]
+  dates: "1934–1996"
+  about: "Astrônomo e divulgador científico americano."
+  note: null
+
+eco:
+  name_display: "Umberto Eco"
+  name_variants: []
+  dates: "1932–2016"
+  about: "Semiólogo, filósofo e romancista italiano."
+  note: null

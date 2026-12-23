@@ -46,6 +46,16 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   cinco temas novos (Metafísica, Linguagem e lógica, Mente, Filosofia da
   ciência, Existência) aprovados por ele. Edições ainda a escolher, em
   grupos, comparando traduções. Ver review/philosophy.md.
+- **Decidido em 2026-12-23 (Ciências e Física):** entram Ludwik Fleck e o
+  estudo de Fernanda Schiavo Nogueira em Filosofia; Carl Sagan, *O Mundo
+  Assombrado pelos Demônios*, e Umberto Eco, *Como Se Faz uma Tese*, em
+  Educação. Ele quer uma coleção de Ciências (a propor) com Feynman, Hawking
+  (*Breve História do Tempo*, *Breves Respostas*), Greene (*O Tecido do
+  Cosmo*, *O Universo Elegante*), Mlodinow, os manuais de astronomia e
+  geologia e Sagan (*Variedades*). Ficam fora *Astronomy for Dummies*,
+  *O Universo numa Casca de Noz*, *A Realidade Oculta* e *Até o Fim do
+  Tempo*. Ele quer todos os livros do Manual do Mundo, para ele e para os
+  filhos; onde ficam ainda está em aberto.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).
