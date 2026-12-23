@@ -3331,3 +3331,38 @@ mlodinow:
   dates: "1954–"
   about: "Físico e escritor americano."
   note: null
+
+gater:
+  name_display: "Will Gater"
+  name_variants: []
+  dates: null
+  about: "Astrônomo e escritor britânico de divulgação científica."
+  note: null
+
+chinsamy-turan:
+  name_display: "Anusuya Chinsamy-Turan"
+  name_variants: []
+  dates: null
+  about: "Paleontóloga sul-africana, professora da Universidade da Cidade do Cabo."
+  note: null
+
+dorling-kindersley:
+  name_display: "Dorling Kindersley"
+  name_variants: ["DK"]
+  dates: null
+  about: "Editora britânica de livros ilustrados de referência."
+  note: null
+
+ames:
+  name_display: "Lee J. Ames"
+  name_variants: []
+  dates: "1921–2011"
+  about: "Ilustrador americano, autor da série de livros Draw 50."
+  note: null
+
+fulfaro:
+  name_display: "Mari Fulfaro"
+  name_variants: ["Mariana Fulfaro"]
+  dates: null
+  about: "Jornalista brasileira, cocriadora do canal Manual do Mundo."
+  note: null

@@ -22,7 +22,7 @@ canônico, **o arquivo canônico é o fato**.
 
 Coleções: Política, Educação, Cultura, Religião, Cultura
 Greco-Romana, Sobrevivência e Autossuficiência, Oriente Próximo e Egito,
-Filosofia, Ciências.
+Filosofia, Ciências, Iniciação.
 
 ---
 
@@ -60,8 +60,11 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   sete movimentos (as bases do Manual do Mundo, física, química, cosmo,
   Terra, vida, acaso e grandes perguntas), com Darwin, Dawkins, Mukherjee,
   Kean e Primo Levi pedidos por ele para cobrir química e vida. Edições a
-  escolher. Ver review/sciences.md. **A propor:** uma coleção de iniciação
-  com todos os livros do Manual do Mundo, para ele e os filhos.
+  escolher. Ver review/sciences.md.
+- **Coleção Iniciação criada em 2026-12-23**, por decisão dele: os livros do
+  Manual do Mundo em cinco movimentos (ciências, números, história e mundo,
+  mãos à obra, curiosidades). Os cadernos para escrever dentro ficam fora
+  por enquanto. Ver review/initiation.md.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).
