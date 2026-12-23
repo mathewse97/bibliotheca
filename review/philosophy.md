@@ -135,3 +135,16 @@ registro. Nenhuma é escolhida pela lista de onde veio.
 - **Ainda a fazer:** escolher a edição de cada obra nova, comparando as
   traduções (§F); propor os temas que faltam na lista fechada (metafísica,
   linguagem e lógica, mente, filosofia da ciência, existência).
+
+## Rodada 4 — nomes dos movimentos, 2026-12-23
+
+O Mathews pediu nomes melhores que os de época. Cada movimento passou a ser
+nomeado pela ideia que o define, com a época depois dos dois-pontos.
+Escolhas dele, sobre propostas de Claude:
+
+I. Propedêutica · II. Do mito ao logos: a Antiguidade · III. A fé que busca
+entender: a Idade Média · IV. A dúvida e o método: a Modernidade · V. A
+revolução copernicana: Kant · VI. O sistema e a revolta contra ele: o
+século XIX · VII. A crise das certezas: o século XX.
+
+Recusados: "Porta de entrada", "O convite à filosofia" e "O espanto".

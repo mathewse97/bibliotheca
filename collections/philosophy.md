@@ -94,7 +94,7 @@ excluded:
 
 sequence:
 
-  - movement: "I. Porta de entrada"
+  - movement: "I. Propedêutica"
     purpose: "Um panorama antes das fontes: o que a filosofia pergunta e como os filósofos se sucedem."
     purpose_by: claude
     regions: [metafisica, conhecimento, moral]
@@ -117,7 +117,7 @@ sequence:
     why_here: "A filosofia como modo de vida, e não só como teoria: o modo de ler que os antigos esperavam."
     why_here_by: claude
 
-  - movement: "II. Antiguidade: onde as perguntas nascem"
+  - movement: "II. Do mito ao logos: a Antiguidade"
     purpose: "As perguntas que toda a filosofia posterior retoma, nos pré-socráticos, em [[pessoa:platao|Platão]], em [[pessoa:aristoteles|Aristóteles]] e em [[pessoa:plotino|Plotino]]."
     purpose_by: claude
     regions: [metafisica, conhecimento, mente, moral]
@@ -182,7 +182,7 @@ sequence:
     why_here: "[[pessoa:platao|Platão]] relido como caminho de volta ao Uno: a ponte entre a Antiguidade e a Idade Média."
     why_here_by: claude
 
-  - movement: "III. Idade Média: a razão diante da fé"
+  - movement: "III. A fé que busca entender: a Idade Média"
     purpose: "Como pensadores cristãos retomam [[pessoa:platao|Platão]] e [[pessoa:aristoteles|Aristóteles]] para pensar Deus, o ser e o homem."
     purpose_by: claude
     regions: [metafisica, conhecimento, moral, religiao]
@@ -217,7 +217,7 @@ sequence:
     why_here: "[[pessoa:aristoteles|Aristóteles]] e a fé cristã reconciliados: as cinco vias, a felicidade e as virtudes."
     why_here_by: claude
 
-  - movement: "IV. Modernidade: o que se pode conhecer"
+  - movement: "IV. A dúvida e o método: a Modernidade"
     purpose: "Do método de [[pessoa:descartes|René Descartes]] à dúvida de [[pessoa:hume|David Hume]]: racionalistas e empiristas discutem a origem e os limites do conhecimento."
     purpose_by: claude
     regions: [metafisica, conhecimento, ciencia, mente]
@@ -276,7 +276,7 @@ sequence:
     why_here: "A causalidade como hábito: o argumento que levou [[pessoa:kant|Immanuel Kant]] a escrever a Crítica."
     why_here_by: claude
 
-  - movement: "V. Kant: os limites da razão e a moral"
+  - movement: "V. A revolução copernicana: Kant"
     purpose: "A resposta de [[pessoa:kant|Immanuel Kant]] a [[pessoa:hume|David Hume]] e aos racionalistas, e a moral que ele funda sobre a razão."
     purpose_by: claude
     regions: [conhecimento, moral, estetica]
@@ -317,7 +317,7 @@ sequence:
     why_here: "O juízo do belo e do sublime, que completa o sistema das três Críticas."
     why_here_by: claude
 
-  - movement: "VI. Século XIX: sistema, vontade e existência"
+  - movement: "VI. O sistema e a revolta contra ele: o século XIX"
     purpose: "Depois de [[pessoa:kant|Immanuel Kant]]: o sistema de [[pessoa:hegel|Georg Wilhelm Friedrich Hegel]] e as reações a ele, da vontade de [[pessoa:schopenhauer|Arthur Schopenhauer]] à existência de [[pessoa:kierkegaard|Søren Kierkegaard]], e as morais rivais de [[pessoa:mill|John Stuart Mill]] e [[pessoa:nietzsche|Friedrich Nietzsche]]."
     purpose_by: claude
     regions: [metafisica, moral, religiao]
@@ -370,7 +370,7 @@ sequence:
     why_here: "A origem dos valores morais, escrita para esclarecer o [[obra:nietzsche--jenseits-von-gut-und-boese|Além do Bem e do Mal]]."
     why_here_by: claude
 
-  - movement: "VII. Século XX: existência, linguagem, mente e ciência"
+  - movement: "VII. A crise das certezas: o século XX"
     purpose: "As grandes linhas do século: a fenomenologia e o existencialismo, a virada para a linguagem, e a filosofia da mente e da ciência."
     purpose_by: claude
     regions: [metafisica, conhecimento, logica-linguagem, mente, ciencia, moral]
