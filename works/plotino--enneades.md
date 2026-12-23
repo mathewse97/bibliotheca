@@ -18,7 +18,7 @@ places: [roma]
 themes: [metafisica, filosofia-modo-de-vida]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Os tratados de Plotino, reunidos por seu discípulo Porfírio em seis grupos de 
 
 ## Fatos
 
-Original em grego antigo (c. 253–270). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em grego antigo (c. 253–270). Edição escolhida: a seleção da Penguin (1991), na tradução de Stephen MacKenna.
 
 ## Avaliações acadêmicas
 

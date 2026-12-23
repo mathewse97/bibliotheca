@@ -155,3 +155,16 @@ O Mathews confirmou a pergunta da coleção e os cinco temas novos da lista
 fechada (config/lugar-tema.yaml): Metafísica, Linguagem e lógica, Mente,
 Filosofia da ciência e Existência. Próximo passo: escolher as edições das 38
 obras novas, em grupos.
+
+## Edições — grupo 1, 2026-12-23
+
+Aprovadas pelo Mathews: *Mênon* na tradução bilíngue de Maura Iglésias
+(Loyola e PUC-Rio); *Sobre a Alma* na tradução de Ana Maria Lóio (WMF
+Martins Fontes); *Enéadas* na seleção da Penguin, tradução de Stephen
+MacKenna.
+
+**Pendente:** Bertrand Russell, *Os Problemas da Filosofia*. A edição
+aprovada é a das Edições 70 (2008, ISBN 978-9724414522), mas o tradutor não
+foi confirmado: o anúncio não o mostra, e a atribuição a Desidério Murcho,
+feita de memória por Claude, não apareceu em nenhuma fonte consultada. Fica
+sem registro até a confirmação (§F).

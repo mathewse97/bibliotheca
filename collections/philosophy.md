@@ -141,6 +141,7 @@ sequence:
     demand: leve
     why_here: "O diálogo curto sobre o que é conhecer: a porta de entrada para a pergunta do conhecimento."
     why_here_by: claude
+    publication_pref: pub--loyola--menon--2001
 
   - work: platao--phaidon
     role: primary-source
@@ -171,6 +172,7 @@ sequence:
     demand: exigente
     why_here: "A alma como forma do corpo vivo: o começo da filosofia da mente."
     why_here_by: claude
+    publication_pref: pub--wmf-martins-fontes--sobre-a-alma--2013
 
   - work: aristoteles--ethika-nikomacheia
     role: foundational
@@ -183,6 +185,7 @@ sequence:
     demand: exigente
     why_here: "[[pessoa:platao|Platão]] relido como caminho de volta ao Uno: a ponte entre a Antiguidade e a Idade Média."
     why_here_by: claude
+    publication_pref: pub--penguin--the-enneads--1991
 
   - movement: "III. A fé que busca entender: a Idade Média"
     purpose: "Como pensadores cristãos retomam [[pessoa:platao|Platão]] e [[pessoa:aristoteles|Aristóteles]] para pensar Deus, o ser e o homem."

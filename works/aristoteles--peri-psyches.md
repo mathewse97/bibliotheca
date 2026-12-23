@@ -18,7 +18,7 @@ places: [grecia]
 themes: [mente, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Tratado de Aristóteles sobre a alma, entendida como o princípio da vida: o que
 
 ## Fatos
 
-Original em grego antigo (c. 350 a.C.). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em grego antigo (c. 350 a.C.). Edição escolhida: a tradução de Ana Maria Lóio (WMF Martins Fontes, 2013).
 
 ## Avaliações acadêmicas
 
