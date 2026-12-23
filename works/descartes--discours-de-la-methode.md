@@ -18,7 +18,7 @@ places: [franca]
 themes: [conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Descartes conta como chegou ao seu método, em forma de autobiografia intelectua
 
 ## Fatos
 
-Original em francês (1637). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1637). Edição escolhida: a edição da Unesp organizada por Pablo Rubén Mariconda (2018), com os três ensaios.
 
 ## Avaliações acadêmicas
 

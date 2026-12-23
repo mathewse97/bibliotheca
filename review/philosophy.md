@@ -177,3 +177,13 @@ Aprovadas pelo Mathews: *Confissões* na tradução de Lorenzo Mammì
 Nascimento (Vozes); *Suma Teológica* na edição bilíngue da Loyola, volumes I
 (cinco vias) e III (felicidade, atos humanos e paixões). As virtudes estão
 no volume IV, fora da seleção por enquanto.
+
+## Edições — grupo 3, 2026-12-23
+
+Aprovadas pelo Mathews: *Novum Organum* na tradução de José Aluysio Reis de
+Andrade (Os Pensadores, usada); *Discurso do Método* na edição da Unesp
+organizada por Pablo Rubén Mariconda, com os três ensaios de 1637;
+*Meditações* na edição bilíngue de Fausto Castilho (Unicamp); *Pensamentos*
+na tradução de Mário Laranjeira (Martins Fontes). O tradutor do Pascal foi
+identificado pelo anúncio da edição digital da mesma editora; conferir no
+impresso.

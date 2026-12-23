@@ -18,7 +18,7 @@ places: [inglaterra]
 themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Francis Bacon propõe um novo instrumento (organon) para o conhecimento, no luga
 
 ## Fatos
 
-Original em latim (1620). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (1620). Edição escolhida: a tradução de José Aluysio Reis de Andrade (Os Pensadores, Nova Cultural).
 
 ## Avaliações acadêmicas
 

@@ -236,24 +236,28 @@ sequence:
     demand: moderado
     why_here: "O método experimental contra a lógica de [[pessoa:aristoteles|Aristóteles]], e os ídolos que enganam a mente."
     why_here_by: claude
+    publication_pref: pub--nova-cultural--bacon-os-pensadores--1997
 
   - work: descartes--discours-de-la-methode
     role: primary-source
     demand: leve
     why_here: "A porta de entrada para Descartes: o método e o 'penso, logo existo', em poucas páginas."
     why_here_by: claude
+    publication_pref: pub--unesp--discurso-do-metodo-e-ensaios--2018
 
   - work: descartes--meditationes-de-prima-philosophia
     role: foundational
     demand: moderado
     why_here: "A dúvida radical e o 'eu penso': o ponto de partida da filosofia moderna."
     why_here_by: claude
+    publication_pref: pub--unicamp--meditacoes-sobre-filosofia-primeira--2004
 
   - work: pascal--pensees
     role: primary-source
     demand: moderado
     why_here: "Os limites da razão e a condição humana, contra a confiança de [[pessoa:descartes|René Descartes]]."
     why_here_by: claude
+    publication_pref: pub--martins-fontes--pensamentos--2000
 
   - work: espinosa--ethica
     role: foundational
