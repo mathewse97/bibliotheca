@@ -1,0 +1,95 @@
+# Proposta: coleção de Filosofia
+
+Proposta de Claude, 2026-12-23. **Aguarda decisão do Mathews.** Nada aqui foi
+registrado ainda: nenhuma obra nova, nenhuma participação.
+
+## Por que
+
+O Mathews quer uma coleção de Filosofia (2026-12-23). Hoje a filosofia entra
+na biblioteca só quando serve a outra pergunta: a política, a cultura, a
+educação, a religião ou o mundo antigo. Por isso faltam as perguntas próprias
+da filosofia, como o que se pode conhecer, o que é a linguagem e que sentido
+tem a vida. E faltam os autores que tratam delas: Kant da primeira Crítica,
+Kierkegaard, Wittgenstein e Popper.
+
+## A pergunta da coleção
+
+> O que se pode conhecer, como se deve agir e que sentido tem a vida, nas
+> obras em que os filósofos fizeram essas perguntas?
+
+## Critérios
+
+1. **Por filósofo, a obra central e a porta de entrada.** As demais obras
+   entram só quando o Mathews quer lê-las. Esse critério vale para a coleção
+   inteira.
+2. **Uma obra pode estar em mais de uma coleção.** A *República* continua em
+   Política, Educação e Greco-Romana, e passa a estar também aqui. Nada sai
+   de onde está.
+3. **Literatura:** ensaios e diálogos entram como fonte, mesmo com forma
+   literária. Romances entram como ilustração, com essa função dita, e são
+   pouquíssimos: só os que discutem uma ideia filosófica por dentro e que o
+   Mathews quer ler. Hoje, só *O Estrangeiro*. *Os Irmãos Karamázov* ficam
+   para quando ele quiser (decisão dele, 2026-12-23).
+
+## Movimentos e obras
+
+Legenda: **já está** = obra que já está na biblioteca, em outra coleção ·
+**nova** = obra que o Mathews já disse que quer ler · **lacuna** = obra que
+falta para o movimento se sustentar, a decidir por ele.
+
+### I. Porta de entrada
+- Nigel Warburton, *Uma Breve História da Filosofia*. Já está, sem coleção.
+- Pierre Hadot, *O que é a Filosofia Antiga?*. Já está, em Greco-Romana: a
+  filosofia como modo de vida, não só como teoria.
+
+### II. Os gregos: onde as perguntas nascem
+- Kirk, Raven e Schofield, *Os Pré-Socráticos*. Já está.
+- Platão: *Apologia de Sócrates*, *Fédon*, *O Banquete* e *A República*.
+  Já estão.
+- Aristóteles: *Metafísica* e *Ética a Nicômaco*. Já estão.
+
+### III. O que se pode conhecer
+- **Lacuna:** René Descartes, *Meditações*. É onde começa a pergunta moderna
+  sobre o conhecimento.
+- **Lacuna:** David Hume, *Investigação sobre o Entendimento Humano*. É a
+  dúvida a que Kant responde.
+- Immanuel Kant, *Crítica da Razão Pura*. Nova: é a obra central de Kant.
+
+### IV. Como agir: a moral de Kant
+- Immanuel Kant, *Fundamentação da Metafísica dos Costumes*. Já está, em
+  Política.
+- Immanuel Kant, *Crítica da Razão Prática*. Nova.
+- Immanuel Kant, *Metafísica dos Costumes*. Nova. Fica aqui, e não em
+  Política, ao lado das outras obras de moral de Kant. A parte sobre direito
+  e Estado é citada na nota da obra.
+
+### V. Existência e sentido
+- Søren Kierkegaard, *Temor e Tremor* (porta de entrada) e *Ou-Ou* (obra
+  central). Novas.
+- Friedrich Nietzsche, *Genealogia da Moral*. Já está, em Cultura.
+- Albert Camus, *O Mito de Sísifo*. Nova.
+- Albert Camus, *O Estrangeiro*. Nova, como ilustração: o mesmo absurdo do
+  *Mito de Sísifo*, vivido por um personagem.
+
+### VI. Linguagem, mente e ciência
+- Ludwig Wittgenstein, *Tractatus Logico-Philosophicus* e *Investigações
+  Filosóficas*. Novas. São as duas fases do autor, e cada uma refaz a outra.
+- Karl Popper, *A Lógica da Pesquisa Científica* (obra central) e
+  *Conhecimento Objetivo*. Novas.
+- André Leclerc, *Uma Introdução à Filosofia da Mente*. Já está, sem coleção.
+
+## Pontos para o Mathews decidir
+
+1. A pergunta, os critérios e os seis movimentos.
+2. **Descartes e Hume** (lacunas do movimento III). Sem eles, a *Crítica da
+   Razão Pura* fica sem a pergunta a que responde.
+3. ***Estádios no Caminho da Vida***, de Kierkegaard. Pelo critério, fica
+   fora: continua o *Ou-Ou*. Entra se ele quiser ler.
+4. Os estoicos (Epicteto, Sêneca, Marco Aurélio) e Lucrécio continuam só em
+   Greco-Romana e na conversa sobre o estoicismo. A proposta não os repete
+   aqui.
+
+## Depois da decisão
+
+As edições de cada obra nova são pesquisadas e comparadas (§F) antes do
+registro. Nenhuma é escolhida pela lista de onde veio.
