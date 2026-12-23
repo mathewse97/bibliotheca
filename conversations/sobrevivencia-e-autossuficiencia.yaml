@@ -1,9 +1,9 @@
-id: viver-sem-a-civilizacao
-question: "Dá para viver sem a civilização?"
-subtitle: "A sobrevivência, nas histórias e na prática"
-summary: "Náufragos, andarilhos e um cão que volta a ser lobo contam o que acontece quando a civilização some. Os manuais mostram o que é preciso saber para não depender dela."
+id: sobrevivencia-e-autossuficiencia
+question: "Sobrevivência e autossuficiência"
+subtitle: "Viver da própria terra e das próprias mãos"
+summary: "Náufragos, andarilhos e um cão que volta a ser lobo contam o que acontece quando a civilização some. Os manuais ensinam o ofício: plantar, orientar-se, abrigar-se e cuidar da saúde."
 by: claude
-approved: null
+approved: 2026-12-23
 groups:
   - label: "As histórias"
     works:
