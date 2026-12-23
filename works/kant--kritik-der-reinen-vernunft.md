@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A obra central de Kant e uma das mais importantes da filosofia. Investiga o que 
 
 ## Fatos
 
-Original em alemão (1781 (2ª ed. 1787)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1781 (2ª ed. 1787)). Edição escolhida: a tradução de Fernando Costa Mattos (Vozes).
 
 ## Avaliações acadêmicas
 

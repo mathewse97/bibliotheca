@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [vida-boa, lei-natural]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A obra tardia em que Kant aplica a moral aos deveres concretos. Tem duas partes:
 
 ## Fatos
 
-Original em alemão (1797). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1797). Edição escolhida: a tradução de Clélia Aparecida Martins e equipe (Vozes, 2013).
 
 ## Avaliações acadêmicas
 

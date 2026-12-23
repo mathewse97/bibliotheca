@@ -202,3 +202,10 @@ anúncio nem na capa. O repositório de produção da USP liga Pedro Paulo
 Garrido Pimenta a essa edição, o que indica que é dele; falta confirmação
 direta. Se não for, a alternativa é a da Gulbenkian (Eduardo Abranches de
 Soveral).
+
+## Edições — grupo 5 (Kant), 2026-12-23
+
+Aprovadas pelo Mathews: *Prolegômenos* na tradução de Joãosinho Beckenkamp
+(Vozes, 2025); *Crítica da Razão Pura* na de Fernando Costa Mattos (Vozes);
+*Crítica da Razão Prática* na bilíngue de Valerio Rohden (Martins Fontes);
+*Metafísica dos Costumes* na de Clélia Aparecida Martins e equipe (Vozes).
