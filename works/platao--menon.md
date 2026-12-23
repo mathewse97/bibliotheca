@@ -18,7 +18,7 @@ places: [grecia]
 themes: [conhecimento-razao, vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Diálogo curto em que Mênon pergunta a [[pessoa:socrates|Sócrates]] se a virtu
 
 ## Fatos
 
-Original em grego antigo (c. 385 a.C.). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em grego antigo (c. 385 a.C.). Edição escolhida: a tradução bilíngue de Maura Iglésias (Loyola e PUC-Rio, 2001).
 
 ## Avaliações acadêmicas
 
