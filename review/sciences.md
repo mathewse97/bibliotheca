@@ -45,3 +45,17 @@ conferir no exemplar); Feynman e Kean no original inglês (Basic Books; Back
 Bay), porque as traduções brasileiras não informam o tradutor; os dois Brian
 Greene na tradução de José Viegas Filho; Primo Levi na de Maurício Santana
 Dias.
+
+## Edições — grupos 2 e 3 (cosmo, Terra, vida, grandes perguntas), 2026-12-23
+
+Aprovadas pelo Mathews: Hawking nas traduções de Cássio de Arantes Leite
+(Intrínseca); *Astronomy Today* na 9ª edição da Pearson; *Decifrando a
+Terra* na 2ª edição; Darwin na tradução de Rogério W. Galindo
+(Penguin-Companhia); Dawkins na de Rejane Rubino; Mukherjee na de Laura
+Teixeira Motta; Mlodinow na de Diego Alfaro; Sagan na de Fernanda
+Ravagnani.
+
+**Troca de obra:** o *Guia Ilustrado Zahar de Astronomia*, de Ian Ridpath,
+não informa o tradutor. Por escolha do Mathews, entra no lugar dele o *Stars
+and Planets*, de Ian Ridpath e Wil Tirion, o guia de observação clássico do
+mesmo autor, na edição da Princeton (2017).

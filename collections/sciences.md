@@ -52,7 +52,7 @@ scope_map:
        held_by: [workman--big-fat-notebook-chemistry, kean--the-disappearing-spoon, levi--il-sistema-periodico],
        note: "Os elementos e as suas transformações."}
     - {id: cosmo, coverage: covered, pursuit: open,
-       held_by: [hawking--a-brief-history-of-time, chaisson-mcmillan--astronomy-today, ridpath--guia-ilustrado-zahar-de-astronomia],
+       held_by: [hawking--a-brief-history-of-time, chaisson-mcmillan--astronomy-today, ridpath-tirion--stars-and-planets],
        note: "Astronomia e cosmologia."}
     - {id: terra, coverage: thin, pursuit: open,
        held_by: [teixeira-toledo--decifrando-a-terra],
@@ -173,18 +173,21 @@ sequence:
     demand: moderado
     why_here: "O clássico da cosmologia para leigos: do Big Bang aos buracos negros."
     why_here_by: claude
+    publication_pref: pub--intrinseca--uma-breve-historia-do-tempo--2015
 
   - work: chaisson-mcmillan--astronomy-today
     role: reference
     demand: denso
     why_here: "O manual de astronomia, para estudar a fundo."
     why_here_by: claude
+    publication_pref: pub--pearson--astronomy-today--2017
 
-  - work: ridpath--guia-ilustrado-zahar-de-astronomia
+  - work: ridpath-tirion--stars-and-planets
     role: reference
     demand: leve
     why_here: "Para olhar o céu de verdade: constelações, planetas e mapas."
     why_here_by: claude
+    publication_pref: pub--princeton--stars-and-planets--2017
 
   - movement: "V. A Terra"
     purpose: "O planeta por dentro e por fora: a sua estrutura, os seus materiais e o tempo geológico."
@@ -196,6 +199,7 @@ sequence:
     demand: moderado
     why_here: "O manual brasileiro de geologia."
     why_here_by: claude
+    publication_pref: pub--companhia-editora-nacional--decifrando-a-terra--2007
 
   - movement: "VI. A vida"
     purpose: "Como surgem as espécies e como a herança passa de geração a geração."
@@ -207,18 +211,21 @@ sequence:
     demand: denso
     why_here: "A obra central da biologia: a evolução por seleção natural."
     why_here_by: claude
+    publication_pref: pub--penguin-companhia--a-origem-das-especies--2024
 
   - work: dawkins--the-selfish-gene
     role: primary-source
     demand: moderado
     why_here: "A evolução vista a partir do gene."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-gene-egoista--2007
 
   - work: mukherjee--the-gene
     role: supplementary
     demand: leve
     why_here: "A história da genética, de Mendel à edição de genes."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-gene--2016
 
   - movement: "VII. O acaso e as grandes perguntas"
     purpose: "O acaso, que está em toda ciência, e o que a ciência tem a dizer sobre o sentido e sobre Deus."
@@ -230,18 +237,21 @@ sequence:
     demand: leve
     why_here: "O acaso e a probabilidade, que estão em toda ciência."
     why_here_by: claude
+    publication_pref: pub--zahar--o-andar-do-bebado--2018
 
   - work: hawking--brief-answers-to-the-big-questions
     role: supplementary
     demand: leve
     why_here: "O que um cientista pensa sobre Deus, o futuro e a humanidade."
     why_here_by: claude
+    publication_pref: pub--intrinseca--breves-respostas-para-grandes-questoes--2018
 
   - work: sagan--the-varieties-of-scientific-experience
     role: supplementary
     demand: moderado
     why_here: "A ciência diante da ideia de Deus: o fecho da coleção."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--variedades-da-experiencia-cientifica--2008
 
 updated: 2026-12-23
 ---

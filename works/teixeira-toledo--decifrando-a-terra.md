@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Manual de geologia organizado por professores da USP: a estrutura da Terra, as p
 
 ## Fatos
 
-Original em português (Oficina de Textos, 1ª ed., 2000; 2ª ed., 2009). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original em português (Oficina de Textos, 1ª ed., 2000; 2ª ed., 2009). Edição escolhida: a 2ª edição da Companhia Editora Nacional (2007).
 
 ## Avaliações acadêmicas
 

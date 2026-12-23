@@ -18,7 +18,7 @@ places: []
 themes: [astronomia-cosmologia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Manual universitário de astronomia de [[pessoa:chaisson|Eric Chaisson]] e [[pes
 
 ## Fatos
 
-Original inglês (1ª ed., 1993; várias edições revistas). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1ª ed., 1993; várias edições revistas). Edição escolhida: a 9ª edição da Pearson (2017), em inglês.
 
 ## Avaliações acadêmicas
 

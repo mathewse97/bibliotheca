@@ -18,7 +18,7 @@ places: []
 themes: [astronomia-cosmologia, teoria-religiao]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ As Conferências Gifford que [[pessoa:sagan|Carl Sagan]] fez em 1985, publicadas
 
 ## Fatos
 
-Original inglês (conferências de 1985, livro de 2006). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (conferências de 1985, livro de 2006). Edição escolhida: a tradução de Fernanda Ravagnani (Companhia das Letras, 2008).
 
 ## Avaliações acadêmicas
 

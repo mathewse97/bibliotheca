@@ -3366,3 +3366,10 @@ fulfaro:
   dates: null
   about: "Jornalista brasileira, cocriadora do canal Manual do Mundo."
   note: null
+
+tirion:
+  name_display: "Wil Tirion"
+  name_variants: []
+  dates: "1943–"
+  about: "Cartógrafo celeste holandês, autor de atlas e mapas do céu."
+  note: null
