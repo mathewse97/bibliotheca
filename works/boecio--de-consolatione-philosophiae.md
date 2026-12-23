@@ -18,7 +18,7 @@ places: [italia]
 themes: [vida-boa, morte-finitude]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Escrita na prisão, à espera da execução. A Filosofia aparece a Boécio como 
 
 ## Fatos
 
-Original em latim (c. 524). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (c. 524). Edição escolhida: a tradução de William Li (WMF Martins Fontes, 2023).
 
 ## Avaliações acadêmicas
 

@@ -197,12 +197,14 @@ sequence:
     demand: moderado
     why_here: "A interioridade, a memória e o tempo: [[pessoa:platao|Platão]] e [[pessoa:plotino|Plotino]] lidos por um cristão que conta a própria conversão."
     why_here_by: claude
+    publication_pref: pub--penguin-companhia--confissoes--2017
 
   - work: boecio--de-consolatione-philosophiae
     role: primary-source
     demand: moderado
     why_here: "A Filosofia consola um condenado: fortuna, felicidade e liberdade diante da presciência de Deus."
     why_here_by: claude
+    publication_pref: pub--wmf-martins-fontes--a-consolacao-da-filosofia--2023
 
   - work: anselmo--proslogion
     role: primary-source
@@ -215,12 +217,14 @@ sequence:
     demand: exigente
     why_here: "A gramática da metafísica medieval e a distinção entre essência e existência."
     why_here_by: claude
+    publication_pref: pub--vozes--o-ente-e-a-essencia--2014
 
   - work: aquino--summa-theologiae
     role: foundational
     demand: exigente
     why_here: "[[pessoa:aristoteles|Aristóteles]] e a fé cristã reconciliados: as cinco vias, a felicidade e as virtudes."
     why_here_by: claude
+    publication_pref: pub--loyola--suma-teologica-vol-1--2001
 
   - movement: "IV. A dúvida e o método: a Modernidade"
     purpose: "Do método de [[pessoa:descartes|René Descartes]] à dúvida de [[pessoa:hume|David Hume]]: racionalistas e empiristas discutem a origem e os limites do conhecimento."

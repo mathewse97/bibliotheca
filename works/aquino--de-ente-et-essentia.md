@@ -18,7 +18,7 @@ places: [europa-medieval]
 themes: [metafisica, igreja-teologia]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Opúsculo de juventude de Tomás de Aquino, escrito para os colegas de estudo em
 
 ## Fatos
 
-Original em latim (c. 1252–1256). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (c. 1252–1256). Edição escolhida: a tradução de Carlos Arthur do Nascimento (Vozes).
 
 ## Avaliações acadêmicas
 

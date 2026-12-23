@@ -18,7 +18,7 @@ places: [europa-medieval]
 themes: [igreja-teologia, vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A grande síntese de Tomás de Aquino, inacabada, escrita como manual para inici
 
 ## Fatos
 
-Original em latim (1265–1274). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (1265–1274). Edição escolhida: a edição bilíngue da Loyola, volumes I e III.
 
 ## Avaliações acadêmicas
 
