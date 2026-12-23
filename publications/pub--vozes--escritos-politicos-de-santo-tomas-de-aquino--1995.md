@@ -32,7 +32,7 @@ source_of_record: voce
 
 contains:
   - work: aquino--de-regno
-    why: "Sua escolha: tradução de Francisco Benjamin de Souza Neto sobre a edição crítica leonina, a de referência das obras de Tomás de Aquino, com introdução. No mesmo volume vêm as questões sobre a lei da Suma Teológica, que explicam o tratado. Só usada, cerca de R$ 40."
+    why: "Sua escolha: tradução de Francisco Benjamin de Souza Neto sobre a edição crítica leonina, a de referência das obras de Tomás de Aquino, com introdução. No mesmo volume vêm as questões sobre a lei da [[obra:aquino--summa-theologiae|Suma Teológica]], que explicam o tratado. Só usada, cerca de R$ 40."
     verdict: recommended
     reason: "Escolha do Mathews em 2026-10-31 (cartão d-ed-aquino, edição B), comparada com a da Edipro (2013, trad. Arlindo Veiga dos Santos, dos anos 1930). Parte do texto latino de referência, tem introdução do tradutor e junta o tratado à teoria da lei. Só usada."
     translator: [souza-neto]
@@ -41,7 +41,7 @@ contains:
     completeness: complete
     apparatus: [introducao]
   - work: aquino--de-lege
-    why: "As questões sobre a lei da Suma Teológica (I-II, q. 90–97), no mesmo volume do Do Reino, na mesma tradução de Francisco Benjamin de Souza Neto, sobre a edição leonina."
+    why: "As questões sobre a lei da [[obra:aquino--summa-theologiae|Suma Teológica]] (I-II, q. 90–97), no mesmo volume do Do Reino, na mesma tradução de Francisco Benjamin de Souza Neto, sobre a edição leonina."
     verdict: recommended
     reason: "Entrou em Política em 2026-10-31 (cartão d-pol-adler-aquino, opção B). Já estava no volume escolhido para o Do Reino; sem compra a mais. O sumário do volume dá as questões sobre a lei a partir da p. 33."
     translator: [souza-neto]

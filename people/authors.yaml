@@ -3065,3 +3065,122 @@ walton:
   dates: "1942–2020"
   about: "Filósofo canadense, um dos fundadores do estudo da lógica informal e da teoria da argumentação."
   note: null
+
+plotino:
+  name_display: "Plotino"
+  name_variants: []
+  dates: "c. 205–270"
+  about: "Filósofo grego nascido no Egito, ensinou em Roma. Fundador do neoplatonismo."
+  note: null
+
+boecio:
+  name_display: "Boécio"
+  name_variants: ["Anício Mânlio Severino Boécio", "Boethius"]
+  dates: "c. 480–524"
+  about: "Filósofo e político romano, ministro do rei ostrogodo Teodorico. Escreveu a Consolação na prisão, antes de ser executado."
+  note: null
+
+descartes:
+  name_display: "René Descartes"
+  name_variants: ["Renatus Cartesius"]
+  dates: "1596–1650"
+  about: "Filósofo e matemático francês, ponto de partida da filosofia moderna."
+  note: null
+
+bacon:
+  name_display: "Francis Bacon"
+  name_variants: []
+  dates: "1561–1626"
+  about: "Filósofo e estadista inglês, defensor do método experimental na ciência."
+  note: null
+
+espinosa:
+  name_display: "Baruch Espinosa"
+  name_variants: ["Bento de Espinosa", "Benedictus de Spinoza", "Spinoza"]
+  dates: "1632–1677"
+  about: "Filósofo holandês de família judaica portuguesa, expulso da sinagoga de Amsterdã."
+  note: null
+
+leibniz:
+  name_display: "Gottfried Wilhelm Leibniz"
+  name_variants: []
+  dates: "1646–1716"
+  about: "Filósofo e matemático alemão, inventor do cálculo junto com Newton."
+  note: null
+
+pascal:
+  name_display: "Blaise Pascal"
+  name_variants: []
+  dates: "1623–1662"
+  about: "Matemático, físico e filósofo francês, próximo do jansenismo."
+  note: null
+
+hegel:
+  name_display: "Georg Wilhelm Friedrich Hegel"
+  name_variants: ["G. W. F. Hegel"]
+  dates: "1770–1831"
+  about: "Filósofo alemão, o grande nome do idealismo alemão depois de Kant."
+  note: null
+
+schopenhauer:
+  name_display: "Arthur Schopenhauer"
+  name_variants: []
+  dates: "1788–1860"
+  about: "Filósofo alemão, herdeiro crítico de Kant e leitor do pensamento indiano."
+  note: null
+
+kierkegaard:
+  name_display: "Søren Kierkegaard"
+  name_variants: ["Soren Kierkegaard", "Søren Aabye Kierkegaard"]
+  dates: "1813–1855"
+  about: "Filósofo e teólogo dinamarquês, considerado o primeiro existencialista. Escreveu boa parte da obra sob pseudônimos."
+  note: null
+
+russell:
+  name_display: "Bertrand Russell"
+  name_variants: []
+  dates: "1872–1970"
+  about: "Filósofo, lógico e matemático britânico, um dos fundadores da filosofia analítica. Prêmio Nobel de Literatura em 1950."
+  note: null
+
+wittgenstein:
+  name_display: "Ludwig Wittgenstein"
+  name_variants: []
+  dates: "1889–1951"
+  about: "Filósofo austríaco, aluno de Russell em Cambridge. Mudou duas vezes a filosofia da linguagem."
+  note: null
+
+camus:
+  name_display: "Albert Camus"
+  name_variants: []
+  dates: "1913–1960"
+  about: "Escritor e filósofo francês nascido na Argélia. Prêmio Nobel de Literatura em 1957."
+  note: null
+
+husserl:
+  name_display: "Edmund Husserl"
+  name_variants: []
+  dates: "1859–1938"
+  about: "Filósofo alemão nascido na Morávia, fundador da fenomenologia."
+  note: null
+
+heidegger:
+  name_display: "Martin Heidegger"
+  name_variants: []
+  dates: "1889–1976"
+  about: "Filósofo alemão, aluno de Husserl. Aderiu ao nazismo em 1933, o que até hoje pesa na leitura da obra."
+  note: null
+
+sartre:
+  name_display: "Jean-Paul Sartre"
+  name_variants: []
+  dates: "1905–1980"
+  about: "Filósofo, romancista e dramaturgo francês, principal nome do existencialismo. Recusou o Nobel de Literatura em 1964."
+  note: null
+
+kuhn:
+  name_display: "Thomas S. Kuhn"
+  name_variants: ["Thomas Kuhn", "Thomas Samuel Kuhn"]
+  dates: "1922–1996"
+  about: "Físico e historiador da ciência americano."
+  note: null
