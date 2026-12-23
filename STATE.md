@@ -21,7 +21,8 @@ canônico, **o arquivo canônico é o fato**.
 ```
 
 Coleções: Política, Educação, Cultura, Religião, Cultura
-Greco-Romana, Sobrevivência e Autossuficiência.
+Greco-Romana, Sobrevivência e Autossuficiência, Oriente Próximo e Egito,
+Filosofia.
 
 ---
 
@@ -39,9 +40,12 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   Informal*, em Educação; fica fora *Zen Flesh, Zen Bones*. Ele quer ler a
   *Metafísica dos Costumes* de Kant, *O Mito de Sísifo* de Albert Camus,
   Søren Kierkegaard, Ludwig Wittgenstein e a filosofia da ciência de Karl
-  Popper, e quer uma coleção de Filosofia: proposta de coleção aguardando
-  decisão dele, antes de registrar essas obras. Também quer ler a *Crítica da
-  Razão Prática* de Kant (decisão de 2026-12-23), que entra com a coleção.
+  Popper, e quer uma coleção de Filosofia.
+- **Coleção Filosofia criada em 2026-12-23**, por decisão dele: 52 obras em
+  sete movimentos por época, 38 delas novas. Edições ainda a escolher, obra
+  por obra, comparando traduções. A pergunta da coleção está como proposta;
+  os temas novos (metafísica, linguagem, mente, ciência, existência) também
+  aguardam decisão. Ver review/philosophy.md.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).

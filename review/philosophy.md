@@ -1,7 +1,16 @@
+---
+collection: philosophy
+kind: criação + avaliação curatorial
+by: claude
+date: 2026-12-23
+status: "criada por decisão do Mathews em 2026-12-23, com 38 obras novas e
+         14 participações de obras já na biblioteca."
+---
+
 # Proposta: coleção de Filosofia
 
-Proposta de Claude, 2026-12-23. **Aguarda decisão do Mathews.** Nada aqui foi
-registrado ainda: nenhuma obra nova, nenhuma participação.
+Proposta de Claude, 2026-12-23. **Criada por decisão do Mathews no mesmo
+dia** (ver a rodada 3, no fim). Edições ainda a escolher.
 
 ## Por que
 
@@ -106,3 +115,23 @@ registro. Nenhuma é escolhida pela lista de onde veio.
 - **Ele quer a coleção bem completa,** com a Idade Média e os filósofos
   que conversam entre si. Claude propõe uma lista por época, e ele escolhe o
   que entra.
+
+## Rodada 3 — decisão do Mathews, 2026-12-23
+
+- **Entram todas as obras sugeridas, exceto as opcionais.** As opcionais
+  (Sexto Empírico, Maimônides, Averróis, Guilherme de Ockham, Berkeley,
+  Montaigne, Gilbert Ryle, Thomas Nagel e Simone Weil) ficam de fora por
+  enquanto; estão no bloco `excluded` da coleção.
+- **A pergunta:** ele notou que as duas opções eram quase a mesma. Claude
+  recomendou a curta, "O que a filosofia pergunta, e como os filósofos, de
+  época em época, responderam uns aos outros?", com os ramos no mapa da
+  coleção: uma lista de ramos na pergunta nunca fica completa. Fica como
+  proposta até ele confirmar.
+- **A coleção ficou com sete movimentos**, por época: Porta de entrada,
+  Antiguidade, Idade Média, Modernidade, Kant, Século XIX e Século XX. São
+  38 obras novas e 14 que já estavam na biblioteca, num total de 52.
+- **Metafísica dos Costumes:** fica em Filosofia, ao lado das outras obras
+  de Kant, e não em Política.
+- **Ainda a fazer:** escolher a edição de cada obra nova, comparando as
+  traduções (§F); propor os temas que faltam na lista fechada (metafísica,
+  linguagem e lógica, mente, filosofia da ciência, existência).

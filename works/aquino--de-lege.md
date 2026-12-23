@@ -34,7 +34,7 @@ updated: 2026-10-31
 
 ## Sobre a obra
 
-Trecho da *Suma Teológica* de Tomás de Aquino, as questões 90 a 97 da primeira parte da segunda parte, escritas por volta de 1271. Define a lei como ordenação da razão para o bem comum, feita por quem cuida da comunidade. Distingue quatro leis: eterna, natural, humana e divina. E mostra que a lei humana obriga porque deriva da lei natural, e que uma lei injusta não é verdadeira lei.
+Trecho da [[obra:aquino--summa-theologiae|Suma Teológica]] de Tomás de Aquino, as questões 90 a 97 da primeira parte da segunda parte, escritas por volta de 1271. Define a lei como ordenação da razão para o bem comum, feita por quem cuida da comunidade. Distingue quatro leis: eterna, natural, humana e divina. E mostra que a lei humana obriga porque deriva da lei natural, e que uma lei injusta não é verdadeira lei.
 
 ## Como ler
 

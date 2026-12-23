@@ -74,11 +74,6 @@ netchaiev:
   dates: "1847–1882"
   about: "Revolucionário russo, autor do *Catecismo do revolucionário*, que pregava que tudo é permitido em nome da revolução. Em 1869 seu grupo matou um estudante que queria deixá-lo, o crime que Dostoiévski transformou em *Os Demônios*. Morreu preso."
 
-hegel:
-  name: "Georg Wilhelm Friedrich Hegel"
-  dates: "1770–1831"
-  about: "Filósofo alemão para quem a história é o desenvolvimento racional do espírito rumo à liberdade, avançando por contradições. Marx inverteu o esquema, pondo a vida material no lugar do espírito, e Popper o acusa de abrir caminho ao totalitarismo."
-  known_for: {title: "Fenomenologia do espírito", year: "1807"}
 
 lenin:
   name: "Vladimir Lênin"
@@ -175,11 +170,6 @@ foucault:
   about: "Filósofo e historiador francês. Estudou como as instituições modernas, a prisão, o hospital, a escola e o quartel, produzem indivíduos dóceis pela vigilância e pela disciplina, o que ele chamou de sociedade disciplinar."
   known_for: {title: "Vigiar e punir", year: "1975"}
 
-descartes:
-  name: "René Descartes"
-  dates: "1596–1650"
-  about: "Filósofo e matemático francês. Separou o mundo em duas substâncias, a mente, que pensa, e o corpo, que ocupa espaço, e fez da dúvida metódica o ponto de partida do conhecimento (\"penso, logo existo\")."
-  known_for: {title: "Meditações sobre a filosofia primeira", year: "1641"}
 
 paulo:
   name: "Paulo de Tarso"

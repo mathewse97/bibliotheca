@@ -30,6 +30,8 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - {type: prepares_for, target: kant--kritik-der-praktischen-vernunft,
+     note: "A Fundamentação é a porta de entrada da moral que a segunda Crítica aprofunda. Proposta de Claude, 2026-12-23."}
   - {type: prepares_for, target: rawls--a-theory-of-justice,
      note: "Rawls constrói o procedimento da posição original sobre uma base
             declaradamente kantiana: agentes livres e iguais escolhendo
