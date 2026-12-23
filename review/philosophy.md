@@ -187,3 +187,18 @@ organizada por Pablo Rubén Mariconda, com os três ensaios de 1637;
 na tradução de Mário Laranjeira (Martins Fontes). O tradutor do Pascal foi
 identificado pelo anúncio da edição digital da mesma editora; conferir no
 impresso.
+
+## Edições — grupo 4, 2026-12-23
+
+Aprovadas pelo Mathews: *Ética* na edição bilíngue do Grupo de Estudos
+Espinosanos (Edusp); *Discurso de Metafísica* na tradução de Sacha Zilber
+Kontic, com a correspondência com Arnauld (WMF Martins Fontes);
+*Monadologia* na tradução de Álvaro Mendonça Pimentel (Vozes); *Investigação*
+de Hume na tradução de José Oscar de Almeida Marques (Unesp).
+
+**Pendente:** John Locke, *Ensaio sobre o Entendimento Humano*. A edição
+aprovada é a da Martins Fontes (2ª ed., 2024), mas o tradutor não aparece no
+anúncio nem na capa. O repositório de produção da USP liga Pedro Paulo
+Garrido Pimenta a essa edição, o que indica que é dele; falta confirmação
+direta. Se não for, a alternativa é a da Gulbenkian (Eduardo Abranches de
+Soveral).

@@ -264,18 +264,21 @@ sequence:
     demand: exigente
     why_here: "Deus ou a Natureza, os afetos e a liberdade, demonstrados à maneira dos geômetras."
     why_here_by: claude
+    publication_pref: pub--edusp--etica--2015
 
   - work: leibniz--discours-de-metaphysique
     role: primary-source
     demand: moderado
     why_here: "A metafísica de Leibniz explicada por ele mesmo: a porta de entrada para a Monadologia."
     why_here_by: claude
+    publication_pref: pub--wmf-martins-fontes--discurso-de-metafisica-e-correspondencia-com-arnauld--2026
 
   - work: leibniz--monadologie
     role: foundational
     demand: exigente
     why_here: "O mundo feito de mônadas em harmonia preestabelecida, e o princípio de razão suficiente."
     why_here_by: claude
+    publication_pref: pub--vozes--a-monadologia--2026
 
   - work: locke--essay-concerning-human-understanding
     role: foundational
@@ -288,6 +291,7 @@ sequence:
     demand: moderado
     why_here: "A causalidade como hábito: o argumento que levou [[pessoa:kant|Immanuel Kant]] a escrever a Crítica."
     why_here_by: claude
+    publication_pref: pub--unesp--investigacoes-sobre-o-entendimento-humano--2004
 
   - movement: "V. A revolução copernicana: Kant"
     purpose: "A resposta de [[pessoa:kant|Immanuel Kant]] a [[pessoa:hume|David Hume]] e aos racionalistas, e a moral que ele funda sobre a razão."
