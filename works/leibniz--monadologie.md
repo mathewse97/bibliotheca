@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [monada, harmonia-preestabelecida, razao-suficiente, melhor-dos-mundos]
 places: [alemanha]
-themes: [conhecimento-razao]
+themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

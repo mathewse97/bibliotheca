@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [ser, dasein, ser-para-a-morte, autenticidade, tempo]
 places: [alemanha]
-themes: [morte-finitude]
+themes: [existencia, metafisica, morte-finitude]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

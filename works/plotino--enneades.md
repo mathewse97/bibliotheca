@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [uno, emanacao, alma, neoplatonismo, contemplacao]
 places: [roma]
-themes: [filosofia-modo-de-vida]
+themes: [metafisica, filosofia-modo-de-vida]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

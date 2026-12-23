@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [estadios, estetico, etico, religioso, amor]
 places: []
-themes: [vida-boa, igreja-teologia]
+themes: [existencia, vida-boa, igreja-teologia]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

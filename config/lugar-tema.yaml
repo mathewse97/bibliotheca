@@ -77,6 +77,11 @@ themes:
   conhecimento-razao: {label: "Conhecimento e razão", group: filosofia}
   estetica: {label: "Estética e gosto", group: filosofia}
   morte-finitude: {label: "Morte e finitude", group: filosofia}
+  metafisica: {label: "Metafísica", group: filosofia}            # decisão do Mathews, 2026-12-23
+  linguagem-logica: {label: "Linguagem e lógica", group: filosofia}  # decisão do Mathews, 2026-12-23
+  mente: {label: "Mente", group: filosofia}                       # decisão do Mathews, 2026-12-23
+  filosofia-da-ciencia: {label: "Filosofia da ciência", group: filosofia}  # decisão do Mathews, 2026-12-23
+  existencia: {label: "Existência", group: filosofia}             # decisão do Mathews, 2026-12-23
   imperios-ascensao-queda: {label: "Ascensão e queda de impérios", group: historia}
   guerra-de-troia: {label: "Guerra de Troia", group: historia}   # decisão do Mathews, 2026-11-23
   vida-cotidiana: {label: "Vida cotidiana", group: historia}

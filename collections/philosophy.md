@@ -6,7 +6,9 @@ title_approved_by: voce
 question: "O que a filosofia pergunta, e como os filósofos, de época em época,
            responderam uns aos outros?"
 question_by: claude
-question_status: proposta
+question_status: aprovada
+question_approved_by: voce
+question_approved_on: 2026-12-23
 source:
   origin: pedido-seu
   created: 2026-12-23
@@ -17,11 +19,11 @@ source:
 sequence_kind: chronological
 
 provisional:
-  inferred_by_claude: [question, inclusion_criteria, scope_map, sequence,
-                       movement.titles, movement.purpose, role, demand,
+  inferred_by_claude: [inclusion_criteria, scope_map, sequence,
+                       movement.purpose, role, demand,
                        why_here]
   authored_by_you: []
-  approved_by_you: [title_pt, membership]
+  approved_by_you: [title_pt, question, membership, movement.titles]
   pending_confirmation: true
   see: review/philosophy.md
 

@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [condicao-humana, aposta, coracao, razao-e-fe]
 places: [franca]
-themes: [igreja-teologia, morte-finitude]
+themes: [existencia, igreja-teologia, morte-finitude]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

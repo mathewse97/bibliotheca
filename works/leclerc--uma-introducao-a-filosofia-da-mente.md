@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [filosofia-da-mente, intencionalidade, consciencia, problema-mente-corpo]
 places: []
-themes: [conhecimento-razao]
+themes: [mente, conhecimento-razao]
 
 research_status: partially_researched
 missing: [work_type]

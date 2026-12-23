@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [paradigma, ciencia-normal, revolucao-cientifica, incomensurabilidade]
 places: [estados-unidos]
-themes: [conhecimento-razao]
+themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

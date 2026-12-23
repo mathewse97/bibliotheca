@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [existencia-precede-essencia, liberdade, responsabilidade, angustia]
 places: [franca]
-themes: [vida-boa]
+themes: [existencia, vida-boa]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]
