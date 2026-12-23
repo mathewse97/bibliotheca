@@ -229,7 +229,7 @@ sequence:
                mato daqui."
     why_here_by: claude
     inserted_by: claude          # ver order_changes
-    publication_pref: pub--bonilaure--bushcraft-habilidades-na-natureza--2022   # seu exemplar
+    publication_pref: pub--adams-media--bushcraft-101--2014   # decisão sua, 2026-12-23: o original, feito para os EUA; a adaptação brasileira fica em Iniciação
 
   # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
   - work: wiseman--sas-survival-handbook

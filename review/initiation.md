@@ -40,3 +40,10 @@ Registradas a pedido do Mathews: as edições da Sextante, únicas em
 português. Tradutores identificados em quatro (Fernanda Abreu, Ângelo Lessa,
 Bruno Fiuza em duas); nos demais traduzidos, os créditos ficam a conferir
 no exemplar. *Dúvida Cruel* e o *Almanaque Mini* são originais em português.
+
+## Dave Canterbury, 2026-12-23
+
+Decisão do Mathews: ele quer as duas edições do *Bushcraft 101*. O original
+inglês (Adams Media, 2014), escrito para os biomas e o clima dos Estados
+Unidos, é a edição de Sobrevivência. A adaptação do Manual do Mundo
+(Sextante, 2022), feita para o Brasil, é a edição de Iniciação.
