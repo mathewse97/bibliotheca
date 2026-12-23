@@ -18,7 +18,7 @@ places: []
 themes: [matematica]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-23
 
 ## Fatos
 
-Original inglês (2008). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2008). Edição escolhida: a tradução de Diego Alfaro (Zahar, edição de bolso, 2018).
 
 ## Avaliações acadêmicas
 

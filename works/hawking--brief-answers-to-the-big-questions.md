@@ -18,7 +18,7 @@ places: []
 themes: [astronomia-cosmologia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Os últimos ensaios de [[pessoa:hawking|Stephen Hawking]], publicados depois da 
 
 ## Fatos
 
-Original inglês (2018). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2018). Edição escolhida: a tradução de Cássio de Arantes Leite (Intrínseca, 2018).
 
 ## Avaliações acadêmicas
 
