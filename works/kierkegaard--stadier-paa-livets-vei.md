@@ -18,7 +18,7 @@ places: []
 themes: [existencia, vida-boa, igreja-teologia]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Continuação do Ou-Ou, também com autores fictícios. Acrescenta à vida esté
 
 ## Fatos
 
-Original em dinamarquês (1845). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em dinamarquês (1845). Edição escolhida: a tradução inglesa de Howard V. Hong e Edna H. Hong (Princeton).
 
 ## Avaliações acadêmicas
 

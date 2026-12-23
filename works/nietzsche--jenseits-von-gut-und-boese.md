@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [vida-boa, cultura-decadencia]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Nietzsche ataca os 'preconceitos dos filósofos': a crença na verdade, no sujei
 
 ## Fatos
 
-Original em alemão (1886). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1886). Edição escolhida: a tradução de Paulo César de Souza (Companhia de Bolso).
 
 ## Avaliações acadêmicas
 

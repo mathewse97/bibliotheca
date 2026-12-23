@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Hegel descreve o caminho da consciência desde a certeza mais simples dos sentid
 
 ## Fatos
 
-Original em alemão (1807). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1807). Edição escolhida: a tradução de Paulo Meneses (Vozes).
 
 ## Avaliações acadêmicas
 

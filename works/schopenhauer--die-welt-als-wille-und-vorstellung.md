@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [estetica, morte-finitude]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Schopenhauer parte de [[pessoa:kant|Immanuel Kant]]: o mundo que conhecemos é r
 
 ## Fatos
 
-Original em alemão (1818 (2ª ed. ampliada 1844)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1818 (2ª ed. ampliada 1844)). Edição escolhida: o tomo I na tradução de Jair Barboza (Unesp, 2015).
 
 ## Avaliações acadêmicas
 
