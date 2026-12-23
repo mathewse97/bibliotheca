@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Cinquenta experimentos de física e química que se fazem com materiais de casa,
 
 ## Fatos
 
-Original em português (Sextante, 2014). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original em português (Sextante, 2014). Edição escolhida: a 2ª edição da Sextante (2021).
 
 ## Avaliações acadêmicas
 

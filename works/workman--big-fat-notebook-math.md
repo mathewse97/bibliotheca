@@ -18,7 +18,7 @@ places: []
 themes: [matematica]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Caderno de anotações escolares com a matemática do ensino fundamental: númer
 
 ## Fatos
 
-Original inglês (Workman, 2016), da série Big Fat Notebooks. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (Workman, 2016), da série Big Fat Notebooks. Edição escolhida: a edição brasileira da Sextante (2022).
 
 ## Avaliações acadêmicas
 

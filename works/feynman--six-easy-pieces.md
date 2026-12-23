@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Seis aulas introdutórias que [[pessoa:feynman|Richard Feynman]] deu em Caltech 
 
 ## Fatos
 
-Original inglês (aulas de 1961–1963, livro de 1994). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (aulas de 1961–1963, livro de 1994). Edição escolhida: o original em inglês (Basic Books, 4ª edição, 2011).
 
 ## Avaliações acadêmicas
 

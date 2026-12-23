@@ -78,18 +78,21 @@ sequence:
     demand: leve
     why_here: "O essencial das ciências num só caderno."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-ciencias--2019
 
   - work: workman--big-fat-notebook-chemistry
     role: supplementary
     demand: leve
     why_here: "Átomos, tabela periódica e reações."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-quimica--2023
 
   - work: workman--big-fat-notebook-biology
     role: supplementary
     demand: leve
     why_here: "Célula, genética, evolução e corpo humano."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-biologia--2025
 
   - work: gater--os-misterios-do-universo
     role: supplementary
@@ -119,6 +122,7 @@ sequence:
     demand: leve
     why_here: "Números, álgebra, geometria e probabilidade num só caderno."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-matematica--2022
 
   - movement: "III. A história e o mundo"
     purpose: "Os grandes acontecimentos da história e o mapa do mundo."
@@ -147,6 +151,7 @@ sequence:
     demand: leve
     why_here: "Experimentos de física e química com materiais de casa."
     why_here_by: claude
+    publication_pref: pub--sextante--manual-do-mundo-50-experimentos--2021
 
   - work: dorling-kindersley--experimentos-ao-ar-livre
     role: supplementary
