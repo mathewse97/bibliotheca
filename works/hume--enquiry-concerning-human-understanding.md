@@ -18,7 +18,7 @@ places: [inglaterra]
 themes: [conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ A versão clara e curta que Hume fez da primeira parte do Tratado da Natureza Hu
 
 ## Fatos
 
-Original em inglês (1748). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em inglês (1748). Edição escolhida: a tradução de José Oscar de Almeida Marques (Unesp, 2004).
 
 ## Avaliações acadêmicas
 

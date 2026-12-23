@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Em 90 parágrafos, Leibniz resume a metafísica do fim da vida: o mundo é feito
 
 ## Fatos
 
-Original em francês (1714). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1714). Edição escolhida: a tradução de Álvaro Mendonça Pimentel (Vozes, 2026).
 
 ## Avaliações acadêmicas
 

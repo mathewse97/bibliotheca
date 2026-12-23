@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ O primeiro resumo maduro da filosofia de Leibniz, em 37 artigos: Deus escolhe o 
 
 ## Fatos
 
-Original em francês (1686). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1686). Edição escolhida: a tradução de Sacha Zilber Kontic (WMF Martins Fontes, 2026), com a correspondência com Arnauld.
 
 ## Avaliações acadêmicas
 

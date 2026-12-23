@@ -18,7 +18,7 @@ places: []
 themes: [metafisica, vida-boa, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A obra principal de Espinosa, publicada depois da morte dele e demonstrada 'à m
 
 ## Fatos
 
-Original em latim (1661–1675 (publ. 1677)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (1661–1675 (publ. 1677)). Edição escolhida: a edição bilíngue do Grupo de Estudos Espinosanos da USP (Edusp, 2015).
 
 ## Avaliações acadêmicas
 
