@@ -63,7 +63,7 @@ scope_map:
        held_by: [aristoteles--peri-psyches, descartes--meditationes-de-prima-philosophia, leclerc--uma-introducao-a-filosofia-da-mente],
        note: "O que é a mente e como se relaciona com o corpo."}
     - {id: ciencia, coverage: covered, pursuit: open,
-       held_by: [bacon--novum-organum, popper--logik-der-forschung, popper--objective-knowledge, kuhn--the-structure-of-scientific-revolutions],
+       held_by: [bacon--novum-organum, popper--logik-der-forschung, popper--objective-knowledge, fleck--entstehung-und-entwicklung-einer-wissenschaftlichen-tatsache, nogueira--ludwik-fleck-e-o-circulo-de-viena, kuhn--the-structure-of-scientific-revolutions],
        note: "O que é a ciência e como ela muda."}
     - {id: moral, coverage: covered, pursuit: open,
        held_by: [aristoteles--ethika-nikomacheia, boecio--de-consolatione-philosophiae, kant--grundlegung-zur-metaphysik-der-sitten, kant--kritik-der-praktischen-vernunft, kant--metaphysik-der-sitten, kierkegaard--enten-eller, mill--utilitarianism, nietzsche--jenseits-von-gut-und-boese, camus--le-mythe-de-sisyphe, sartre--lexistentialisme-est-un-humanisme],
@@ -463,6 +463,20 @@ sequence:
     why_here: "O conhecimento como evolução por eliminação de erros, e os três mundos."
     why_here_by: claude
     publication_pref: pub--vozes--conhecimento-objetivo--2022
+
+  - work: fleck--entstehung-und-entwicklung-einer-wissenschaftlichen-tatsache
+    role: supplementary
+    demand: moderado
+    why_here: "O fato científico como produto de um coletivo de pensamento: a ideia que [[pessoa:kuhn|Thomas S. Kuhn]] reconheceu como precursora da dele."
+    why_here_by: claude
+    publication_pref: pub--fabrefactum--genese-e-desenvolvimento-de-um-fato-cientifico--2010
+
+  - work: nogueira--ludwik-fleck-e-o-circulo-de-viena
+    role: supplementary
+    demand: leve
+    why_here: "Situa [[pessoa:fleck|Ludwik Fleck]] diante do Círculo de Viena, o ambiente contra o qual [[pessoa:popper|Karl Popper]] também escreve."
+    why_here_by: claude
+    publication_pref: pub--appris--ludwik-fleck-e-o-circulo-de-viena--2021
 
   - work: kuhn--the-structure-of-scientific-revolutions
     role: critical-response

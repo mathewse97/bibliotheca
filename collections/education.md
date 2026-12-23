@@ -201,7 +201,7 @@ scope_map:
               `thin` não é uma fila de compras."}
     - {id: educacao-classica-moderna, coverage: covered, pursuit: open,
        held_by: [adler--the-paideia-proposal, mcluhan--the-classical-trivium,
-                 miriam-joseph--the-trivium, walton--informal-logic,
+                 miriam-joseph--the-trivium, walton--informal-logic, sagan--the-demon-haunted-world, eco--come-si-fa-una-tesi-di-laurea,
                  bauer-wise--the-well-trained-mind],
        note: "As recuperações contemporâneas do ideal clássico e das artes
               liberais como programa educativo."}
@@ -499,6 +499,14 @@ sequence:
     inserted_by: claude          # ver order_changes
     publication_pref: pub--wmf-martins-fontes--logica-informal--2012
 
+  - work: sagan--the-demon-haunted-world
+    role: supplementary
+    demand: leve
+    why_here: "O método da ciência como disciplina do pensamento: como distinguir conhecimento de crendice. Completa o trabalho do [[termo:trivium|trivium]]."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--companhia-de-bolso--o-mundo-assombrado-pelos-demonios--2006
+
   - movement: "V. A prática"
     purpose: "O último passo da sua cadeia, e o único operacional: o que fazer
               na segunda de manhã. Prática de UM modelo, não da educação."
@@ -526,6 +534,14 @@ sequence:
     why_here_by: claude
     inserted_by: claude
     publication_pref: pub--kirion--como-ler-livros--2025
+
+  - work: eco--come-si-fa-una-tesi-di-laurea
+    role: supplementary
+    demand: moderado
+    why_here: "Depois de ler, pesquisar e escrever: como transformar leituras em um trabalho próprio, com método."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--perspectiva--como-se-faz-uma-tese--2010
 
   # MOVIMENTO E REGIÃO NOVOS — decisão sua de 2026-09-10, pós-importação. A
   # região `critica-da-escola` já estava declarada `absent` desde a
@@ -717,6 +733,24 @@ order_changes:
     approved_by: voce
     date: 2026-12-23
     reason: "Inclusão decidida por você em 2026-12-23. Depois da lógica como arte do trivium, a lógica aplicada aos argumentos comuns."
+    reversible_by: "Remover a participação e o registro da obra."
+
+  - work: sagan--the-demon-haunted-world
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento IV, depois de walton--informal-logic"
+    approved_by: voce
+    date: 2026-12-23
+    reason: "Inclusão decidida por você em 2026-12-23. Depois da lógica aplicada, o método da ciência como disciplina do pensamento."
+    reversible_by: "Remover a participação e o registro da obra."
+
+  - work: eco--come-si-fa-una-tesi-di-laurea
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento V, depois de adler-van-doren--how-to-read-a-book"
+    approved_by: voce
+    date: 2026-12-23
+    reason: "Inclusão decidida por você em 2026-12-23. Depois do método de ler, o de pesquisar e escrever."
     reversible_by: "Remover a participação e o registro da obra."
 
 structural_changes:
