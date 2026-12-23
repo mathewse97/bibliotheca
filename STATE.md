@@ -35,6 +35,12 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
 - **Decidido em 2026-12-22:** Sobrevivência (entram Filgueira, Grossman e
   Christensen, Wiseman; fica fora Toniolo) e Egito (entra Rosalie David;
   ficam fora Pinch e Rodrigo Silva). Ver as revisões das duas coleções.
+- **Decidido em 2026-12-23 (Filosofia):** entra Douglas N. Walton, *Lógica
+  Informal*, em Educação; fica fora *Zen Flesh, Zen Bones*. Ele quer ler a
+  *Metafísica dos Costumes* de Kant, *O Mito de Sísifo* de Albert Camus,
+  Søren Kierkegaard, Ludwig Wittgenstein e a filosofia da ciência de Karl
+  Popper, e quer uma coleção de Filosofia: proposta de coleção aguardando
+  decisão dele, antes de registrar essas obras.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).

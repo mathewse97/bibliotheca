@@ -3058,3 +3058,10 @@ rosalie-david:
   dates: null
   about: "Egiptóloga britânica, professora da Universidade de Manchester."
   note: null
+
+walton:
+  name_display: "Douglas N. Walton"
+  name_variants: ["Douglas Walton"]
+  dates: "1942–2020"
+  about: "Filósofo canadense, um dos fundadores do estudo da lógica informal e da teoria da argumentação."
+  note: null
