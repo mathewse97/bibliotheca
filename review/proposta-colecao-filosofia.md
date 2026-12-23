@@ -93,3 +93,16 @@ falta para o movimento se sustentar, a decidir por ele.
 
 As edições de cada obra nova são pesquisadas e comparadas (§F) antes do
 registro. Nenhuma é escolhida pela lista de onde veio.
+
+## Rodada 2 — respostas do Mathews, 2026-12-23
+
+- **A pergunta da coleção não basta:** deixa de fora a filosofia da
+  linguagem (Wittgenstein), da ciência, da mente, a estética, a da religião e
+  a política. Claude propõe uma pergunta nova e organiza a coleção pela
+  conversa entre os filósofos, época por época, com um mapa dos ramos.
+- **Entram, por decisão dele:** René Descartes, David Hume, Gottfried
+  Wilhelm Leibniz e os três livros de Kierkegaard, inclusive *Estádios no
+  Caminho da Vida*.
+- **Ele quer a coleção bem completa,** com a Idade Média e os filósofos
+  que conversam entre si. Claude propõe uma lista por época, e ele escolhe o
+  que entra.
