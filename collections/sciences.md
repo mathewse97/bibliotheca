@@ -88,30 +88,35 @@ sequence:
     demand: leve
     why_here: "O essencial das ciências num só caderno: método, matéria, energia, Terra, espaço e vida."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-ciencias--2019
 
   - work: workman--big-fat-notebook-math
     role: supplementary
     demand: leve
     why_here: "A matemática é a linguagem das outras ciências; aqui, o que é preciso dominar dela."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-matematica--2022
 
   - work: workman--big-fat-notebook-chemistry
     role: supplementary
     demand: leve
     why_here: "Átomos, tabela periódica e reações: a base do movimento III."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-quimica--2023
 
   - work: workman--big-fat-notebook-biology
     role: supplementary
     demand: leve
     why_here: "Célula, genética e evolução: a base do movimento VI."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-biologia--2025
 
   - work: thenorio-mateus--manual-do-mundo-50-experimentos
     role: supplementary
     demand: leve
     why_here: "A ciência feita com as mãos: experimentos de casa, cada um com a explicação."
     why_here_by: claude
+    publication_pref: pub--sextante--manual-do-mundo-50-experimentos--2021
 
   - movement: "II. A matéria, o espaço e o tempo"
     purpose: "O que a física sabe de mais fundamental: os átomos, a energia, o espaço, o tempo, e a fronteira onde a física ainda procura."
@@ -123,18 +128,21 @@ sequence:
     demand: moderado
     why_here: "A porta de entrada da física, pelo maior professor de física do século XX."
     why_here_by: claude
+    publication_pref: pub--basic-books--six-easy-pieces--2011
 
   - work: greene--the-fabric-of-the-cosmos
     role: primary-source
     demand: moderado
     why_here: "O que a física descobriu sobre o espaço e o tempo, da relatividade à mecânica quântica."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-tecido-do-cosmo--2005
 
   - work: greene--the-elegant-universe
     role: supplementary
     demand: moderado
     why_here: "A fronteira: a teoria das cordas como tentativa de unir toda a física."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-universo-elegante--2001
 
   - movement: "III. Os elementos"
     purpose: "Como a matéria se organiza: a tabela periódica, a sua história e a vida de quem trabalha com ela."
@@ -146,12 +154,14 @@ sequence:
     demand: leve
     why_here: "A história da tabela periódica, elemento por elemento."
     why_here_by: claude
+    publication_pref: pub--back-bay--the-disappearing-spoon--2011
 
   - work: levi--il-sistema-periodico
     role: literary-treatment
     demand: leve
     why_here: "Literatura que ilumina a ciência: a vida de um químico contada pelos elementos."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--a-tabela-periodica--2025
 
   - movement: "IV. O cosmo"
     purpose: "O universo: como começou, como é, e como observá-lo."

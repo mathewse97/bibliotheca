@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Vinte e um contos de [[pessoa:levi-primo|Primo Levi]], cada um com o nome de um 
 
 ## Fatos
 
-Original italiano (Einaudi, 1975). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original italiano (Einaudi, 1975). Edição escolhida: a tradução de Maurício Santana Dias (Companhia das Letras, 2025).
 
 ## Avaliações acadêmicas
 

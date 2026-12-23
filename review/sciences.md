@@ -36,3 +36,12 @@ como base.
 - Edições a escolher, em grupos, comparando traduções (§F).
 - Temas: o lugar-tema não tem física, química, biologia nem geologia. Novos
   temas só entram por decisão do Mathews.
+
+## Edições — grupo 1 (bases, física, química), 2026-12-23
+
+Aprovadas pelo Mathews: os quatro grandes livros do Manual do Mundo e os *50
+Experimentos* na Sextante (únicas edições; créditos de tradução e adaptação a
+conferir no exemplar); Feynman e Kean no original inglês (Basic Books; Back
+Bay), porque as traduções brasileiras não informam o tradutor; os dois Brian
+Greene na tradução de José Viegas Filho; Primo Levi na de Maurício Santana
+Dias.

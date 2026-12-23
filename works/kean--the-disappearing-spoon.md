@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-23
 
 ## Fatos
 
-Original inglês (2010). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2010). Edição escolhida: o original em inglês (Back Bay Books, 2011).
 
 ## Avaliações acadêmicas
 
