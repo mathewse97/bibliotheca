@@ -201,7 +201,8 @@ scope_map:
               `thin` não é uma fila de compras."}
     - {id: educacao-classica-moderna, coverage: covered, pursuit: open,
        held_by: [adler--the-paideia-proposal, mcluhan--the-classical-trivium,
-                 miriam-joseph--the-trivium, bauer-wise--the-well-trained-mind],
+                 miriam-joseph--the-trivium, walton--informal-logic,
+                 bauer-wise--the-well-trained-mind],
        note: "As recuperações contemporâneas do ideal clássico e das artes
               liberais como programa educativo."}
 
@@ -487,6 +488,17 @@ sequence:
     subjects_stated: [gramatica, logica, dialetica, retorica, argumentacao,
                       composicao, comunicacao]
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-23.
+  - work: walton--informal-logic
+    role: supplementary
+    demand: moderado
+    why_here: "A lógica do [[termo:trivium|trivium]] aplicada aos argumentos do dia a dia:
+               como reconhecer um bom argumento numa discussão real e
+               perceber onde ele falha."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--wmf-martins-fontes--logica-informal--2012
+
   - movement: "V. A prática"
     purpose: "O último passo da sua cadeia, e o único operacional: o que fazer
               na segunda de manhã. Prática de UM modelo, não da educação."
@@ -696,6 +708,15 @@ order_changes:
     approved_by: voce
     date: 2026-10-10
     reason: "Exemplar seu; inclusão decidida por você na curadoria das fotos."
+    reversible_by: "Remover a participação e o registro da obra."
+
+  - work: walton--informal-logic
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento IV, depois de miriam-joseph--the-trivium"
+    approved_by: voce
+    date: 2026-12-23
+    reason: "Inclusão decidida por você em 2026-12-23. Depois da lógica como arte do trivium, a lógica aplicada aos argumentos comuns."
     reversible_by: "Remover a participação e o registro da obra."
 
 structural_changes:
