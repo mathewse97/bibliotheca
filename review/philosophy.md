@@ -209,3 +209,19 @@ Aprovadas pelo Mathews: *Prolegômenos* na tradução de Joãosinho Beckenkamp
 (Vozes, 2025); *Crítica da Razão Pura* na de Fernando Costa Mattos (Vozes);
 *Crítica da Razão Prática* na bilíngue de Valerio Rohden (Martins Fontes);
 *Metafísica dos Costumes* na de Clélia Aparecida Martins e equipe (Vozes).
+
+## Edições — grupo 6 (século XIX), 2026-12-23
+
+Aprovadas pelo Mathews: *Fenomenologia do Espírito* na tradução de Paulo
+Meneses (Vozes); *O Mundo como Vontade e como Representação*, tomo I, na de
+Jair Barboza (Unesp); *Ou-Ou* na de Elisabete M. de Sousa (Relógio d'Água,
+2 volumes); *Estádios no Caminho da Vida* na inglesa de Howard e Edna Hong
+(Princeton); *Além do Bem e do Mal* na de Paulo César de Souza.
+
+**Pendentes (tradutor não confirmado):**
+- Søren Kierkegaard, *Temor e Tremor*: Relógio d'Água, 2009, ISBN
+  978-9896411596. Se não se confirmar, a alternativa aprovada é a de
+  Alastair Hannay (Penguin, em inglês).
+- John Stuart Mill, *O Utilitarismo*: Martins Fontes, volume *A Liberdade /
+  Utilitarismo*, introdução de Isaiah Berlin, ISBN 978-8533613416. O
+  tradutor não aparece no anúncio nem na capa.

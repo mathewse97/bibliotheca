@@ -18,7 +18,7 @@ places: []
 themes: [existencia, vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Dois volumes atribuídos a autores fictícios. O primeiro traz os papéis de um 
 
 ## Fatos
 
-Original em dinamarquês (1843). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em dinamarquês (1843). Edição escolhida: a tradução de Elisabete M. de Sousa (Relógio d'Água, 2 volumes: 2013 e 2017).
 
 ## Avaliações acadêmicas
 

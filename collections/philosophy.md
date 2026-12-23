@@ -348,12 +348,14 @@ sequence:
     demand: exigente
     why_here: "O caminho da consciência até o saber absoluto: o sistema contra o qual [[pessoa:kierkegaard|Søren Kierkegaard]] e [[pessoa:marx|Karl Marx]] escrevem."
     why_here_by: claude
+    publication_pref: pub--vozes--fenomenologia-do-espirito--2014
 
   - work: schopenhauer--die-welt-als-wille-und-vorstellung
     role: foundational
     demand: moderado
     why_here: "[[pessoa:kant|Immanuel Kant]] relido: por trás da representação, uma vontade cega que gera sofrimento."
     why_here_by: claude
+    publication_pref: pub--unesp--o-mundo-como-vontade-e-como-representacao-tomo-i--2015
 
   - work: kierkegaard--frygt-og-baeven
     role: primary-source
@@ -366,12 +368,14 @@ sequence:
     demand: exigente
     why_here: "A escolha entre a vida estética e a ética, deixada ao leitor."
     why_here_by: claude
+    publication_pref: pub--relogio-dagua--ou-ou-primeira-parte--2013
 
   - work: kierkegaard--stadier-paa-livets-vei
     role: primary-source
     demand: exigente
     why_here: "O terceiro estádio, o religioso, depois do estético e do ético."
     why_here_by: claude
+    publication_pref: pub--princeton--stages-on-lifes-way--1988
 
   - work: mill--utilitarianism
     role: primary-source
@@ -384,6 +388,7 @@ sequence:
     demand: moderado
     why_here: "Os preconceitos dos filósofos e da moral, e a criação de novos valores."
     why_here_by: claude
+    publication_pref: pub--companhia-de-bolso--alem-do-bem-e-do-mal--2005
 
   - work: nietzsche--zur-genealogie-der-moral
     role: primary-source
