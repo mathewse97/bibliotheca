@@ -33,3 +33,10 @@ também numa coleção própria de iniciação, com os demais.
 
 - Edições a confirmar (edições brasileiras da Sextante).
 - Títulos originais e anos de seis obras traduzidas, a confirmar.
+
+## Edições, 2026-12-23
+
+Registradas a pedido do Mathews: as edições da Sextante, únicas em
+português. Tradutores identificados em quatro (Fernanda Abreu, Ângelo Lessa,
+Bruno Fiuza em duas); nos demais traduzidos, os créditos ficam a conferir
+no exemplar. *Dúvida Cruel* e o *Almanaque Mini* são originais em português.

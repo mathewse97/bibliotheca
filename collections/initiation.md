@@ -99,18 +99,21 @@ sequence:
     demand: leve
     why_here: "O universo objeto por objeto, ilustrado."
     why_here_by: claude
+    publication_pref: pub--sextante--os-misterios-do-universo--2024
 
   - work: chinsamy-turan--o-livro-dos-dinossauros
     role: supplementary
     demand: leve
     why_here: "Os dinossauros e a vida pré-histórica, por uma paleontóloga."
     why_here_by: claude
+    publication_pref: pub--sextante--o-livro-dos-dinossauros--2026
 
   - work: dorling-kindersley--o-que-tem-dentro
     role: supplementary
     demand: leve
     why_here: "Do que são feitas as coisas do dia a dia."
     why_here_by: claude
+    publication_pref: pub--sextante--o-que-tem-dentro--2026
 
   - movement: "II. Os números"
     purpose: "A matemática que é preciso dominar."
@@ -134,12 +137,14 @@ sequence:
     demand: leve
     why_here: "A história do mundo, da pré-história ao século XX."
     why_here_by: claude
+    publication_pref: pub--sextante--o-grande-livro-de-historia--2020
 
   - work: dorling-kindersley--atlas-do-manual-do-mundo
     role: reference
     demand: leve
     why_here: "O mundo, continente por continente."
     why_here_by: claude
+    publication_pref: pub--sextante--atlas-do-manual-do-mundo--2025
 
   - movement: "IV. Mãos à obra"
     purpose: "Aprender fazendo: experimentos, desenho e vida ao ar livre."
@@ -158,18 +163,21 @@ sequence:
     demand: leve
     why_here: "Experimentos de ciência na natureza."
     why_here_by: claude
+    publication_pref: pub--sextante--experimentos-ao-ar-livre--2021
 
   - work: ames--desenhe-50-animais
     role: supplementary
     demand: leve
     why_here: "Desenhar a partir de formas simples, passo a passo."
     why_here_by: claude
+    publication_pref: pub--sextante--desenhe-50-animais--2026
 
   - work: canterbury--bushcraft-101
     role: supplementary
     demand: moderado
     why_here: "As habilidades básicas para a vida ao ar livre; está também em Sobrevivência."
     why_here_by: claude
+    publication_pref: pub--sextante--guia-de-sobrevivencia-na-natureza--2022
 
   - movement: "V. Curiosidades"
     purpose: "Perguntas do dia a dia respondidas com ciência, e passatempos."
@@ -181,12 +189,14 @@ sequence:
     demand: leve
     why_here: "Oitenta perguntas curiosas respondidas com ciência."
     why_here_by: claude
+    publication_pref: pub--sextante--duvida-cruel--2018
 
   - work: fulfaro-thenorio--almanaque-do-manual-do-mundo-mini
     role: supplementary
     demand: leve
     why_here: "Passatempos, experiências e desafios para as crianças."
     why_here_by: claude
+    publication_pref: pub--sextante--almanaque-do-manual-do-mundo-mini--2020
 
 updated: 2026-12-23
 ---
