@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edição brasileira a confirmar", "título original em inglês e ano: a confirmar"]
+missing: ["título original em inglês e ano: a confirmar"]
 priority_library: null
 obsidian_notes: []
 
@@ -44,7 +44,7 @@ Livro ilustrado, de uma paleontóloga, sobre os dinossauros e a vida pré-histó
 
 ## Fatos
 
-Original inglês; título original e ano a confirmar na edição escolhida. Edição: a escolher.
+Original inglês; título original e ano a confirmar na edição escolhida. Edição escolhida: a edição da Sextante (2026).
 
 ## Avaliações acadêmicas
 

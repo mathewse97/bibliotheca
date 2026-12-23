@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edição brasileira a confirmar"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,7 +44,7 @@ Oitenta perguntas curiosas do dia a dia respondidas com ciência por [[pessoa:fu
 
 ## Fatos
 
-Original em português (Sextante, 2018). Edição: a escolher.
+Original em português (Sextante, 2018). Edição escolhida: a edição da Sextante (2018).
 
 ## Avaliações acadêmicas
 

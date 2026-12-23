@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edição brasileira a confirmar"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,7 +44,7 @@ Almanaque infantil de passatempos, experiências, receitas e desafios.
 
 ## Fatos
 
-Original em português (Sextante, 2020). Edição: a escolher.
+Original em português (Sextante, 2020). Edição escolhida: a edição da Sextante (2020).
 
 ## Avaliações acadêmicas
 

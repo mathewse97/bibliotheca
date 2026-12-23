@@ -18,7 +18,7 @@ places: []
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edição brasileira a confirmar"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,7 +44,7 @@ Método de [[pessoa:ames|Lee J. Ames]] para desenhar 50 animais, passo a passo, 
 
 ## Fatos
 
-Original inglês (Draw 50 Animals, 1974); edição brasileira ampliada, do Manual do Mundo. Edição: a escolher.
+Original inglês (Draw 50 Animals, 1974); edição brasileira ampliada, do Manual do Mundo. Edição escolhida: a edição da Sextante (2026).
 
 ## Avaliações acadêmicas
 
