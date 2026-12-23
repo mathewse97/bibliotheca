@@ -168,3 +168,12 @@ aprovada é a das Edições 70 (2008, ISBN 978-9724414522), mas o tradutor não
 foi confirmado: o anúncio não o mostra, e a atribuição a Desidério Murcho,
 feita de memória por Claude, não apareceu em nenhuma fonte consultada. Fica
 sem registro até a confirmação (§F).
+
+## Edições — grupo 2, 2026-12-23
+
+Aprovadas pelo Mathews: *Confissões* na tradução de Lorenzo Mammì
+(Penguin-Companhia); *A Consolação da Filosofia* na tradução de William Li
+(WMF Martins Fontes); *O Ente e a Essência* na tradução de Carlos Arthur do
+Nascimento (Vozes); *Suma Teológica* na edição bilíngue da Loyola, volumes I
+(cinco vias) e III (felicidade, atos humanos e paixões). As virtudes estão
+no volume IV, fora da seleção por enquanto.

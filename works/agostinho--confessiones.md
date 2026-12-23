@@ -18,7 +18,7 @@ places: [roma]
 themes: [igreja-teologia, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Agostinho conta a própria vida até a conversão, em forma de oração dirigida
 
 ## Fatos
 
-Original em latim (c. 397–400). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (c. 397–400). Edição escolhida: a tradução de Lorenzo Mammì (Penguin-Companhia, 2017).
 
 ## Avaliações acadêmicas
 
