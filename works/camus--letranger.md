@@ -18,7 +18,7 @@ places: [franca]
 themes: [existencia, romance, morte-finitude]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Romance curto de Camus. Meursault, um funcionário de Argel, enterra a mãe sem 
 
 ## Fatos
 
-Original em francês (1942). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1942). Edição escolhida: a tradução de Valerie Rumjanek (Record).
 
 ## Avaliações acadêmicas
 

@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [existencia, metafisica, morte-finitude]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Heidegger retoma a pergunta pelo sentido do ser a partir do ser humano, o Dasein
 
 ## Fatos
 
-Original em alemão (1927). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1927). Edição escolhida: a edição bilíngue de Fausto Castilho (Vozes, 2012).
 
 ## Avaliações acadêmicas
 

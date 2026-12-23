@@ -18,7 +18,7 @@ places: [franca]
 themes: [existencia, morte-finitude, vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Ensaio de Camus que começa com a frase 'só existe um problema filosófico real
 
 ## Fatos
 
-Original em francês (1942). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1942). Edição escolhida: a tradução de Ari Roitman e Paulina Wacht (Record).
 
 ## Avaliações acadêmicas
 

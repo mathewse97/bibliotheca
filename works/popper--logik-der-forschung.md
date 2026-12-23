@@ -18,7 +18,7 @@ places: []
 themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -48,8 +48,7 @@ A obra central de Karl Popper na filosofia da ciência. Contra a indução, sust
 
 ## Fatos
 
-Original em alemão (1934 (ed. inglesa ampliada 1959)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1934 (ed. inglesa ampliada 1959)). Edição escolhida: a versão inglesa preparada pelo próprio Popper (Routledge Classics).
 
 ## Avaliações acadêmicas
 

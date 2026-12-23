@@ -18,7 +18,7 @@ places: [alemanha, franca]
 themes: [conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Conferências feitas por Husserl em Paris, em 1929, que retomam o caminho de [[p
 
 ## Fatos
 
-Original em alemão (1929 (publ. 1931)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1929 (publ. 1931)). Edição escolhida: a tradução de Fábio Mascarenhas Nolasco (Edipro, 2019).
 
 ## Avaliações acadêmicas
 

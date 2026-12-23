@@ -18,7 +18,7 @@ places: [franca]
 themes: [existencia, vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Conferência de Sartre em Paris, em 1945, que resume o existencialismo para o gr
 
 ## Fatos
 
-Original em francês (1945 (publ. 1946)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1945 (publ. 1946)). Edição escolhida: a tradução de João Batista Kreuch (Vozes de Bolso).
 
 ## Avaliações acadêmicas
 

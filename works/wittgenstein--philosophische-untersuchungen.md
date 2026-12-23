@@ -18,7 +18,7 @@ places: []
 themes: [linguagem-logica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Publicado depois da morte de Wittgenstein, refaz o Tractatus: o significado de u
 
 ## Fatos
 
-Original em alemão (1936–1949 (publ. 1953)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1936–1949 (publ. 1953)). Edição escolhida: a tradução de M. S. Lourenço (Gulbenkian), no volume que traz também o Tractatus.
 
 ## Avaliações acadêmicas
 

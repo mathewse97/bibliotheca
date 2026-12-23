@@ -18,7 +18,7 @@ places: [estados-unidos]
 themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Kuhn, a partir da história da ciência, sustenta que ela não avança por acúm
 
 ## Fatos
 
-Original em inglês (1962). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em inglês (1962). Edição escolhida: a tradução de Beatriz Vianna Boeira e Nelson Boeira (Perspectiva).
 
 ## Avaliações acadêmicas
 
