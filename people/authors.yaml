@@ -3373,3 +3373,10 @@ tirion:
   dates: "1943–"
   about: "Cartógrafo celeste holandês, autor de atlas e mapas do céu."
   note: null
+
+larkin:
+  name_display: "Tim Larkin"
+  name_variants: []
+  dates: null
+  about: "Instrutor americano de autodefesa."
+  note: null

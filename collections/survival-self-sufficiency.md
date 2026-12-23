@@ -220,6 +220,7 @@ sequence:
     demand: leve
     why_here: "Bushcraft: abrigo, fogo, água e ferramenta com o que a mata dá."
     why_here_by: claude
+    publication_pref: pub--adams-media--bushcraft-101--2014   # decisão sua, 2026-12-23: o original, feito para os EUA; a adaptação brasileira fica em Iniciação
 
   # PARTICIPAÇÃO NOVA — decisão sua de 2026-10-10 (curadoria das fotos).
   - work: costa--bushcraft-habilidades-na-natureza
@@ -229,7 +230,7 @@ sequence:
                mato daqui."
     why_here_by: claude
     inserted_by: claude          # ver order_changes
-    publication_pref: pub--adams-media--bushcraft-101--2014   # decisão sua, 2026-12-23: o original, feito para os EUA; a adaptação brasileira fica em Iniciação
+    publication_pref: pub--bonilaure--bushcraft-habilidades-na-natureza--2022   # seu exemplar
 
   # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-22.
   - work: wiseman--sas-survival-handbook
@@ -371,6 +372,16 @@ sequence:
     inserted_by: claude          # ver order_changes
     publication_pref: pub--warrior-science--on-combat--2008
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-23.
+  - work: larkin--when-violence-is-the-answer
+    demand: moderado
+    why_here: "Quando a vida está em risco: como reconhecer o momento em que a
+               força é a única resposta e agir sem hesitar. Depois do lado
+               humano do confronto, a decisão."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+    publication_pref: pub--back-bay--when-violence-is-the-answer--2018
+
   - movement: "Construção"
     purpose: "Abrigo: construir e reparar com meios locais."
     purpose_by: claude
@@ -458,6 +469,16 @@ original_order: [seymour--guia-pratico-da-autossuficiencia,
 # `excluded`. Não entra aqui porque nunca teve id.
 
 order_changes:
+  - work: larkin--when-violence-is-the-answer
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento Defesa, depois de grossman-christensen--on-combat"
+    approved_by: voce
+    date: 2026-12-23
+    reason: "Inclusão decidida por você em 2026-12-23. Depois do lado humano
+             do confronto, a decisão de usar a força."
+    reversible_by: "Remover a participação e o registro da obra."
+
   - work: costa--bushcraft-habilidades-na-natureza
     kind: insert
     from: "não estava na biblioteca"
