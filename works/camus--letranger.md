@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [absurdo, indiferenca, justica, condenacao]
 places: [franca]
-themes: [romance, morte-finitude]
+themes: [existencia, romance, morte-finitude]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

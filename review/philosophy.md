@@ -148,3 +148,10 @@ revolução copernicana: Kant · VI. O sistema e a revolta contra ele: o
 século XIX · VII. A crise das certezas: o século XX.
 
 Recusados: "Porta de entrada", "O convite à filosofia" e "O espanto".
+
+## Rodada 5 — 2026-12-23
+
+O Mathews confirmou a pergunta da coleção e os cinco temas novos da lista
+fechada (config/lugar-tema.yaml): Metafísica, Linguagem e lógica, Mente,
+Filosofia da ciência e Existência. Próximo passo: escolher as edições das 38
+obras novas, em grupos.

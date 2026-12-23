@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [deus-ou-natureza, substancia, afetos, liberdade, beatitude]
 places: []
-themes: [vida-boa, conhecimento-razao]
+themes: [metafisica, vida-boa, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

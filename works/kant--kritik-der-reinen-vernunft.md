@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [idealismo-transcendental, espaco-e-tempo, categorias, antinomias, limites-da-razao]
 places: [alemanha]
-themes: [conhecimento-razao]
+themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

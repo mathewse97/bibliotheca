@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [absurdo, suicidio, revolta, sentido-da-vida]
 places: [franca]
-themes: [morte-finitude, vida-boa]
+themes: [existencia, morte-finitude, vida-boa]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

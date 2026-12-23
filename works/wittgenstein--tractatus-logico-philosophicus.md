@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [linguagem, logica, proposicao, figuracao, o-indizivel]
 places: []
-themes: [conhecimento-razao]
+themes: [linguagem-logica, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

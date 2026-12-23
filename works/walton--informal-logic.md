@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [logica, argumentacao, falacias, pensamento-critico]
 places: []
-themes: []
+themes: [linguagem-logica]
 
 research_status: partially_researched
 missing: ["de qual edição inglesa (1989 ou 2008) foi feita a 2ª edição brasileira"]

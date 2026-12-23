@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [tres-mundos, epistemologia-evolutiva, conhecimento-sem-sujeito, verdade]
 places: []
-themes: [conhecimento-razao]
+themes: [filosofia-da-ciencia, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

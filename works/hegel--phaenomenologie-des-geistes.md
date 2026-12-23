@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [dialetica, consciencia, senhor-e-escravo, espirito, saber-absoluto]
 places: [alemanha]
-themes: [conhecimento-razao]
+themes: [metafisica, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

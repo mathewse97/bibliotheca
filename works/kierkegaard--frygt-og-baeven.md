@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [fe, abraao, suspensao-teleologica-da-etica, absurdo]
 places: []
-themes: [igreja-teologia]
+themes: [existencia, igreja-teologia]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

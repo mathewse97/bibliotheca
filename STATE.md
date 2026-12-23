@@ -42,10 +42,10 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   Søren Kierkegaard, Ludwig Wittgenstein e a filosofia da ciência de Karl
   Popper, e quer uma coleção de Filosofia.
 - **Coleção Filosofia criada em 2026-12-23**, por decisão dele: 52 obras em
-  sete movimentos por época, 38 delas novas. Edições ainda a escolher, obra
-  por obra, comparando traduções. A pergunta da coleção está como proposta;
-  os temas novos (metafísica, linguagem, mente, ciência, existência) também
-  aguardam decisão. Ver review/philosophy.md.
+  sete movimentos por época, 38 delas novas. Pergunta, nomes dos movimentos e
+  cinco temas novos (Metafísica, Linguagem e lógica, Mente, Filosofia da
+  ciência, Existência) aprovados por ele. Edições ainda a escolher, em
+  grupos, comparando traduções. Ver review/philosophy.md.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).

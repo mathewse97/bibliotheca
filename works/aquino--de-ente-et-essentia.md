@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [ser, essencia, existencia, metafisica]
 places: [europa-medieval]
-themes: [igreja-teologia]
+themes: [metafisica, igreja-teologia]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]

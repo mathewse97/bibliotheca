@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [jogos-de-linguagem, significado-como-uso, seguir-regras, linguagem-privada]
 places: []
-themes: [conhecimento-razao]
+themes: [linguagem-logica, conhecimento-razao]
 
 research_status: partially_researched
 missing: ["edição a escolher: traduções em português a comparar (§F)"]
