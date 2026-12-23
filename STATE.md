@@ -40,7 +40,8 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   *Metafísica dos Costumes* de Kant, *O Mito de Sísifo* de Albert Camus,
   Søren Kierkegaard, Ludwig Wittgenstein e a filosofia da ciência de Karl
   Popper, e quer uma coleção de Filosofia: proposta de coleção aguardando
-  decisão dele, antes de registrar essas obras.
+  decisão dele, antes de registrar essas obras. Também quer ler a *Crítica da
+  Razão Prática* de Kant (decisão de 2026-12-23), que entra com a coleção.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).
@@ -385,7 +386,9 @@ Teatro completo VI da Editora 34.
   mundo", "Como uma república morre?" e "Não são as coisas que nos perturbam,
   mas o que pensamos delas: o estoicismo e outros caminhos" , "Por que Atenas
   condenou Sócrates?" , "Gosto se discute? A estética, dos gregos ao Brasil" e "Para que serve a
-  educação? A filosofia da educação, dos gregos aos dias de hoje". O título e a
+  educação? A filosofia da educação, dos gregos aos dias de hoje" e
+  "Sobrevivência e autossuficiência: viver da própria terra e das próprias
+  mãos". O título e a
   frase de apoio ficam em campos separados (question e subtitle); o visual
   disso fica para o ajuste geral da interface. Títulos podem ser
   pergunta ou frase com subtítulo, e dizem o que as obras de fato discutem. As próximas serão propostas uma a uma. Junto veio a preparação para o ajuste geral do
