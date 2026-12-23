@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [vida-boa]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A segunda Crítica retoma a moral da Fundamentação e vai além: a lei moral pr
 
 ## Fatos
 
-Original em alemão (1788). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1788). Edição escolhida: a edição bilíngue de Valerio Rohden (Martins Fontes, 2015).
 
 ## Avaliações acadêmicas
 

@@ -303,12 +303,14 @@ sequence:
     demand: moderado
     why_here: "A porta de entrada que o próprio Kant escreveu para a [[obra:kant--kritik-der-reinen-vernunft|Crítica da Razão Pura]]."
     why_here_by: claude
+    publication_pref: pub--vozes--prolegomenos--2025
 
   - work: kant--kritik-der-reinen-vernunft
     role: foundational
     demand: exigente
     why_here: "O que a razão pode conhecer e onde ela ultrapassa os seus limites: a obra central de Kant."
     why_here_by: claude
+    publication_pref: pub--vozes--critica-da-razao-pura--2015
 
   - work: kant--grundlegung-zur-metaphysik-der-sitten
     role: foundational
@@ -321,12 +323,14 @@ sequence:
     demand: exigente
     why_here: "A moral aprofundada: liberdade, bem supremo, Deus e imortalidade como postulados."
     why_here_by: claude
+    publication_pref: pub--martins-fontes--critica-da-razao-pratica--2015
 
   - work: kant--metaphysik-der-sitten
     role: primary-source
     demand: exigente
     why_here: "A moral aplicada ao direito, ao Estado e às virtudes."
     why_here_by: claude
+    publication_pref: pub--vozes--metafisica-dos-costumes--2013
 
   - work: kant--kritik-der-urteilskraft
     role: primary-source

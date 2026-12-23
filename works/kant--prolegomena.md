@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Kant escreveu os Prolegômenos para explicar a [[obra:kant--kritik-der-reinen-ve
 
 ## Fatos
 
-Original em alemão (1783). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em alemão (1783). Edição escolhida: a tradução de Joãosinho Beckenkamp (Vozes, 2025).
 
 ## Avaliações acadêmicas
 
