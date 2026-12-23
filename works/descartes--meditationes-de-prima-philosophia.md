@@ -18,7 +18,7 @@ places: [franca]
 themes: [mente, metafisica, conhecimento-razao]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Em seis meditações, Descartes duvida de tudo o que pode ser posto em dúvida (
 
 ## Fatos
 
-Original em latim (1641). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em latim (1641). Edição escolhida: a edição bilíngue de Fausto Castilho (Unicamp, 2004).
 
 ## Avaliações acadêmicas
 

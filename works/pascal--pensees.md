@@ -18,7 +18,7 @@ places: [franca]
 themes: [existencia, igreja-teologia, morte-finitude]
 
 research_status: partially_researched
-missing: ["edição a escolher: traduções em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Fragmentos de uma defesa do cristianismo que Pascal não chegou a terminar. Fala
 
 ## Fatos
 
-Original em francês (1657–1662 (publ. 1670)). Edição: a escolher, depois de comparar as
-traduções disponíveis.
+Original em francês (1657–1662 (publ. 1670)). Edição escolhida: a tradução de Mário Laranjeira (Martins Fontes).
 
 ## Avaliações acadêmicas
 
