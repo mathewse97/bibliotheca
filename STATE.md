@@ -65,6 +65,11 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   Manual do Mundo em cinco movimentos (ciências, números, história e mundo,
   mãos à obra, curiosidades). Os cadernos para escrever dentro ficam fora
   por enquanto. Ver review/initiation.md.
+- **Decidido em 2026-12-23 (Civilizações):** entra Tim Larkin em
+  Sobrevivência (Defesa); fica fora a edição bilíngue de *1984*, já na
+  biblioteca. Diamond (*Armas, Germes e Aço*, *Colapso*, *Reviravolta*),
+  Acemoglu e Robinson, Dan Carlin e Toby Ord esperam a triagem de História e
+  Grandes Navegações, para uma possível coleção de História.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).

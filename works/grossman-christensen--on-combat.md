@@ -23,6 +23,8 @@ priority_library: null
 obsidian_notes: []
 
 relations:
+  - {type: prepares_for, target: larkin--when-violence-is-the-answer,
+     note: "Depois do lado humano do confronto, a decisão de usar a força. Decisão do Mathews em 2026-12-23."}
   - {type: complements, target: pellegrini-moraes--tiro-de-combate-pistola,
      note: "Pellegrini e Moraes ensinam a técnica; Grossman e Christensen, o
             que o medo e o estresse fazem com quem precisa usá-la. Proposta de
