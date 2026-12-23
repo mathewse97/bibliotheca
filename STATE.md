@@ -22,7 +22,7 @@ canônico, **o arquivo canônico é o fato**.
 
 Coleções: Política, Educação, Cultura, Religião, Cultura
 Greco-Romana, Sobrevivência e Autossuficiência, Oriente Próximo e Egito,
-Filosofia.
+Filosofia, Ciências.
 
 ---
 
@@ -56,6 +56,12 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   *O Universo numa Casca de Noz*, *A Realidade Oculta* e *Até o Fim do
   Tempo*. Ele quer todos os livros do Manual do Mundo, para ele e para os
   filhos; onde ficam ainda está em aberto.
+- **Coleção Ciências criada em 2026-12-23**, por decisão dele: 20 obras em
+  sete movimentos (as bases do Manual do Mundo, física, química, cosmo,
+  Terra, vida, acaso e grandes perguntas), com Darwin, Dawkins, Mukherjee,
+  Kean e Primo Levi pedidos por ele para cobrir química e vida. Edições a
+  escolher. Ver review/sciences.md. **A propor:** uma coleção de iniciação
+  com todos os livros do Manual do Mundo, para ele e os filhos.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).

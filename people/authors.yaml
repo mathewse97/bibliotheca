@@ -3212,3 +3212,122 @@ eco:
   dates: "1932–2016"
   about: "Semiólogo, filósofo e romancista italiano."
   note: null
+
+workman:
+  name_display: "Workman Publishing"
+  name_variants: []
+  dates: null
+  about: "Editora americana da série de cadernos escolares 'Big Fat Notebooks', publicada no Brasil como os grandes livros do Manual do Mundo."
+  note: null
+
+thenorio:
+  name_display: "Iberê Thenório"
+  name_variants: []
+  dates: "1980–"
+  about: "Jornalista brasileiro, criador do canal Manual do Mundo."
+  note: null
+
+mateus-alfredo:
+  name_display: "Alfredo Luis Mateus"
+  name_variants: ["Alfredo Luis Martins Lameirão Mateus"]
+  dates: null
+  about: "Químico e professor brasileiro, coautor dos experimentos do Manual do Mundo."
+  note: null
+
+feynman:
+  name_display: "Richard Feynman"
+  name_variants: ["Richard P. Feynman", "Richard Phillips Feynman"]
+  dates: "1918–1988"
+  about: "Físico americano, Prêmio Nobel de Física de 1965, célebre professor."
+  note: null
+
+greene:
+  name_display: "Brian Greene"
+  name_variants: []
+  dates: "1963–"
+  about: "Físico teórico americano, professor da Universidade Columbia."
+  note: null
+
+kean:
+  name_display: "Sam Kean"
+  name_variants: []
+  dates: "1980–"
+  about: "Jornalista científico americano."
+  note: null
+
+levi-primo:
+  name_display: "Primo Levi"
+  name_variants: []
+  dates: "1919–1987"
+  about: "Químico e escritor italiano, sobrevivente de Auschwitz."
+  note: null
+
+hawking:
+  name_display: "Stephen Hawking"
+  name_variants: ["Stephen W. Hawking"]
+  dates: "1942–2018"
+  about: "Físico teórico e cosmólogo britânico."
+  note: null
+
+chaisson:
+  name_display: "Eric Chaisson"
+  name_variants: ["Eric J. Chaisson"]
+  dates: "1946–"
+  about: "Astrofísico americano, professor em Harvard."
+  note: null
+
+mcmillan:
+  name_display: "Steve McMillan"
+  name_variants: ["Stephen McMillan"]
+  dates: null
+  about: "Astrofísico americano, professor na Universidade Drexel."
+  note: null
+
+ridpath:
+  name_display: "Ian Ridpath"
+  name_variants: []
+  dates: "1947–"
+  about: "Escritor britânico de astronomia."
+  note: null
+
+teixeira-wilson:
+  name_display: "Wilson Teixeira"
+  name_variants: []
+  dates: null
+  about: "Geólogo brasileiro, professor da USP."
+  note: null
+
+toledo-cristina:
+  name_display: "Maria Cristina Motta de Toledo"
+  name_variants: ["M. Cristina Motta de Toledo"]
+  dates: null
+  about: "Geóloga brasileira, professora da USP."
+  note: null
+
+darwin:
+  name_display: "Charles Darwin"
+  name_variants: ["Charles Robert Darwin"]
+  dates: "1809–1882"
+  about: "Naturalista inglês, autor da teoria da evolução por seleção natural."
+  note: null
+
+dawkins:
+  name_display: "Richard Dawkins"
+  name_variants: []
+  dates: "1941–"
+  about: "Biólogo evolucionista britânico."
+  note: null
+
+mukherjee:
+  name_display: "Siddhartha Mukherjee"
+  name_variants: []
+  dates: "1970–"
+  about: "Médico oncologista e escritor indiano-americano."
+  note: null
+
+mlodinow:
+  name_display: "Leonard Mlodinow"
+  name_variants: []
+  dates: "1954–"
+  about: "Físico e escritor americano."
+  note: null
