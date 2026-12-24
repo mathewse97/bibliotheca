@@ -1373,6 +1373,16 @@ sequence:
     inserted_by: claude
     publication_pref: pub--oxford-up--classical-art--2001
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-24.
+  - work: vallejo--el-infinito-en-un-junco
+    role: supplementary
+    demand: leve
+    why_here: "Como o livro e a biblioteca foram inventados no mundo antigo:
+               a escrita, o papiro, Alexandria, os copistas e os leitores. O
+               legado greco-romano visto pelo próprio objeto que o transmitiu."
+    why_here_by: claude
+    inserted_by: claude
+
 
 paths:
   - id: cronologico
@@ -1521,6 +1531,13 @@ original_order: [guarinello--historia-antiga, osborne--greece-in-the-making,
   campbell--the-hero-with-a-thousand-faces]
 
 order_changes:
+  - work: vallejo--el-infinito-en-un-junco
+    from: "não estava na biblioteca"
+    to: "seção XII, fechando a coleção"
+    reason: "Inclusão decidida por você em 2026-12-24; posição minha."
+    by: claude
+    approved_by: voce
+    approved_on: 2026-12-24
   - work: rhodes--a-history-of-the-classical-greek-world
     from: "não estava na biblioteca"
     to: "seção VII, abrindo o movimento"

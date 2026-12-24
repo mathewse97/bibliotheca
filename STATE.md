@@ -22,7 +22,7 @@ canônico, **o arquivo canônico é o fato**.
 
 Coleções: Política, Educação, Cultura, Religião, Cultura
 Greco-Romana, Sobrevivência e Autossuficiência, Oriente Próximo e Egito,
-Filosofia, Ciências, Iniciação.
+Filosofia, Ciências, Iniciação, História.
 
 ---
 
@@ -70,6 +70,16 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   biblioteca. Diamond (*Armas, Germes e Aço*, *Colapso*, *Reviravolta*),
   Acemoglu e Robinson, Dan Carlin e Toby Ord esperam a triagem de História e
   Grandes Navegações, para uma possível coleção de História.
+- **Coleção História criada em 2026-12-24**, por decisão dele: 34 obras em
+  dez movimentos por época, do panorama ao futuro, com as navegações no
+  centro e a pirataria reduzida a dois livros. 30 obras novas; Peter Brown,
+  Peter Frankopan, Edmund Burke e Hannah Arendt participam. Entram também
+  Edmund Wilson em Política e Irene Vallejo em Greco-Romana. Edições a
+  escolher. Ver review/history.md.
+- **Ordem combinada em 2026-12-24:** depois da História, decidir sobre uma
+  coleção de formação escolar (da infância ao ensino médio); triar dentro
+  dela a lista de física e matemática; triar Idiomas junto com a
+  bibliografia sobre criar filhos bilíngues.
 - **A seguir:** os demais grupos, cerca de 80 obras, a maioria sem coleção
   que as receba (ciência, física, história geral, literatura, línguas,
   filosofia moderna).
