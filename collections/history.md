@@ -350,12 +350,14 @@ sequence:
     demand: leve
     why_here: "A Guerra Fria em um volume curto e claro."
     why_here_by: claude
+    publication_pref: pub--penguin--the-cold-war--2007
 
   - work: judt--postwar
     role: supplementary
     demand: moderado
     why_here: "A Europa de 1945 a 2005: reconstrução, divisão e reunificação."
     why_here_by: claude
+    publication_pref: pub--objetiva--pos-guerra--2008
 
   - movement: "X. O futuro"
     purpose: "Depois da história, o que ela ensina sobre os riscos à frente."
@@ -367,12 +369,14 @@ sequence:
     demand: leve
     why_here: "Os momentos em que a civilização esteve perto do fim, e o que eles dizem sobre o presente."
     why_here_by: claude
+    publication_pref: pub--harper--the-end-is-always-near--2020
 
   - work: ord--the-precipice
     role: supplementary
     demand: moderado
     why_here: "Os riscos que ameaçam o futuro da humanidade, e o que devemos a ele."
     why_here_by: claude
+    publication_pref: pub--grand-central--the-precipice--2021
 
 updated: 2026-12-24
 ---

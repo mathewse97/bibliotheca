@@ -74,8 +74,8 @@ registro diz de onde a sugestão veio (bibliographic-rules.md §F.6).
   dez movimentos por época, do panorama ao futuro, com as navegações no
   centro e a pirataria reduzida a dois livros. 30 obras novas; Peter Brown,
   Peter Frankopan, Edmund Burke e Hannah Arendt participam. Entram também
-  Edmund Wilson em Política e Irene Vallejo em Greco-Romana. Edições a
-  escolher. Ver review/history.md.
+  Edmund Wilson em Política e Irene Vallejo em Greco-Romana. Edições
+  escolhidas em quatro grupos, aprovados por ele. Ver review/history.md.
 - **Ordem combinada em 2026-12-24:** depois da História, decidir sobre uma
   coleção de formação escolar (da infância ao ensino médio); triar dentro
   dela a lista de física e matemática; triar Idiomas junto com a

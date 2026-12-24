@@ -18,7 +18,7 @@ places: [estados-unidos, russia-urss]
 themes: [guerra-estrategia, totalitarismo]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (2005). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2005). Edição escolhida: o original inglês (Penguin, 2007).
 
 ## Avaliações acadêmicas
 
