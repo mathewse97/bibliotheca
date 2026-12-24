@@ -52,3 +52,24 @@ douradas, dados em órbita em volta do busto).
 - Fileira de bustos para navegar entre pessoas (os filósofos estoicos).
 - Índice numerado e discreto na lateral (01, 02, 03).
 - Movimento lento ao rolar: a imagem gira e o texto entra por partes.
+
+## Esboço escuro e dourado (2026-12-24)
+
+Esboço feito num canvas de design, só para ver; nada aplicado ao sistema.
+Reações dele até aqui:
+
+- Gostou da direção geral.
+- Cabeçalho sem fundo, com a foto do topo passando por trás dele.
+- Título em grego: gostou de **βιβλιοθήκη** em minúsculas; não quer frase
+  explicativa ao lado. A palavra em maiúsculas (ΒΙΒΛΙΟΘΗΚΗ) ficou de lado.
+- Foto do topo: biblioteca, de preferência com cara de Grécia ou Roma.
+  A Long Room (Trinity College) foi vista; em teste, a gravura da Biblioteca
+  de Alexandria.
+- Coleção: quer ver todas as obras de todos os movimentos numa página só.
+  As prateleiras empilhadas, uma por movimento, foram reprovadas; em teste,
+  um mosaico de capas com o numeral de cada movimento no meio.
+- Capas das coleções: gostou da ideia de bustos de quem representa cada
+  coleção (Homero, Sócrates ou Aristóteles, Heródoto). Proposta em aberto:
+  uma escultura antiga ou clássica por coleção, todas com o mesmo tratamento.
+- Guia do ano: a primeira versão ficou parecida demais com a atual; quer
+  algo novo no estilo novo. Em teste, os meses numa roda, como um astrolábio.
