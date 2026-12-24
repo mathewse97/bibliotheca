@@ -61,7 +61,7 @@ Indicações de relevância média, não registradas como obras:
 ## Pendências
 
 - Edições a escolher, em grupos, comparando traduções (§F).
-- Título original do atlas de Christian Grataloup a confirmar.
+
 
 ## Edições — grupo 1 (panorama e origens), 2026-12-24
 
@@ -75,3 +75,7 @@ Correia de Freitas); John Keegan na Companhia de Bolso (Pedro Maia Soares);
 Companhia das Letras (Claudio Marcondes e Denise Bottmann); *The Penguin
 History of the World* no original (6ª edição, 2014). O atlas de Christian
 Grataloup espera a escolha da língua: ele prefere não ler em francês.
+
+**Atlas, 2026-12-24:** escolha do Mathews pela edição ampliada em espanhol
+(Península, 2025), tradução de Sergi Ramírez Casas. Título original
+confirmado: *Atlas historique mondial*.

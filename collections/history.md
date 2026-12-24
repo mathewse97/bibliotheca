@@ -107,6 +107,7 @@ sequence:
     demand: leve
     why_here: "A história em mapas: para abrir ao lado de qualquer livro da coleção."
     why_here_by: claude
+    publication_pref: pub--ediciones-peninsula--la-historia-del-mundo-un-atlas--2025
 
   - work: diamond--guns-germs-and-steel
     role: foundational

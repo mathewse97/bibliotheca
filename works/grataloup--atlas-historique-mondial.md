@@ -18,7 +18,7 @@ places: [mundo]
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)", "título original: a confirmar"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Atlas histórico de [[pessoa:grataloup|Christian Grataloup]]: a história do mun
 
 ## Fatos
 
-Original francês (2019); título original a confirmar na edição escolhida. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original francês (Les Arènes, 2019; nova edição ampliada, 2023). Edição escolhida: a edição ampliada em espanhol (Península, 2025), tradução de Sergi Ramírez Casas.
 
 ## Avaliações acadêmicas
 
