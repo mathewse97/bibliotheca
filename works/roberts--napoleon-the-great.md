@@ -18,7 +18,7 @@ places: [franca]
 themes: [imperio, guerra-estrategia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ Biografia de Napoleão Bonaparte por [[pessoa:roberts-andrew|Andrew Roberts]], e
 
 ## Fatos
 
-Original inglês (2014). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2014). Edição escolhida: o original inglês (Penguin, 2015).
 
 ## Avaliações acadêmicas
 

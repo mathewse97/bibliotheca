@@ -18,7 +18,7 @@ places: [inglaterra, alemanha]
 themes: [guerra-estrategia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (1998). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1998). Edição escolhida: o original inglês (Basic Books, edição revista, 2000).
 
 ## Avaliações acadêmicas
 

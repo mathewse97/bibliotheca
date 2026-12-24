@@ -18,7 +18,7 @@ places: []
 themes: [guerra-estrategia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ O diário de [[pessoa:kulski|Julian Kulski]], escrito entre os 10 e os 16 anos n
 
 ## Fatos
 
-Original inglês (2014), a partir do diário escrito de 1939 a 1945. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2014), a partir do diário escrito de 1939 a 1945. Edição escolhida: o original inglês (Aquila Polonica, 2014).
 
 ## Avaliações acadêmicas
 

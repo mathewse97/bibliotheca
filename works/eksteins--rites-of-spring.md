@@ -18,7 +18,7 @@ places: [alemanha]
 themes: [cultura-decadencia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (1989). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1989). Edição escolhida: a edição da Vide Editorial (2021), tradução de Igor Barbosa.
 
 ## Avaliações acadêmicas
 

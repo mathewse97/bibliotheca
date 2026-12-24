@@ -89,3 +89,14 @@ não haver tradução com tradutor conhecido: Chris Wickham (Yale), J. H. Parry
 (University of California Press), David Cordingly (Random House) e a
 *General History of the Pyrates* completa (Dover, organizada por Manuel
 Schonhorn).
+
+## Edições — grupo 3 (revoluções, século XIX, guerras mundiais), 2026-12-24
+
+Aprovadas pelo Mathews: as três eras de Eric Hobsbawm na Paz & Terra
+(edições revistas de 2012); Modris Eksteins na Vide Editorial (Igor
+Barbosa); Antony Beevor na Record (Cristina Cavalcanti). No original
+inglês, porque as traduções não informam o tradutor: Simon Schama
+(Vintage), Andrew Roberts (Penguin), David Stevenson (Penguin), Niall
+Ferguson (Basic Books) e Julian Kulski (Aquila Polonica). Se o Mathews
+tiver uma das edições brasileiras e o crédito estiver no exemplar, a troca
+é imediata.

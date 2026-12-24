@@ -251,12 +251,14 @@ sequence:
     demand: moderado
     why_here: "A Revolução Francesa e a Industrial num só livro, de uma perspectiva marxista."
     why_here_by: claude
+    publication_pref: pub--paz-e-terra--a-era-das-revolucoes--2012
 
   - work: schama--citizens
     role: critical-response
     demand: moderado
     why_here: "A Revolução Francesa narrada de perto, por um historiador de outra linha."
     why_here_by: claude
+    publication_pref: pub--vintage--citizens--1990
 
   - work: burke--reflections-france
     role: primary-source
@@ -270,6 +272,7 @@ sequence:
     demand: moderado
     why_here: "Napoleão, o general, o legislador e o imperador que refez a Europa."
     why_here_by: claude
+    publication_pref: pub--penguin--napoleon-a-life--2015
 
   - movement: "VII. O século XIX e os impérios"
     purpose: "O triunfo do capitalismo e dos impérios europeus, até a guerra que encerrou a época."
@@ -281,12 +284,14 @@ sequence:
     demand: moderado
     why_here: "O triunfo do capitalismo e da burguesia, de 1848 a 1875."
     why_here_by: claude
+    publication_pref: pub--paz-e-terra--a-era-do-capital--2012
 
   - work: hobsbawm--the-age-of-empire
     role: foundational
     demand: moderado
     why_here: "O mundo dos impérios, de 1875 a 1914, e o caminho para a Grande Guerra."
     why_here_by: claude
+    publication_pref: pub--paz-e-terra--a-era-dos-imperios--2012
 
   - movement: "VIII. As guerras mundiais"
     purpose: "As duas guerras mundiais e o totalitarismo entre elas."
@@ -298,18 +303,21 @@ sequence:
     demand: moderado
     why_here: "A Primeira Guerra Mundial em um volume: causas, escalada, fim e legado."
     why_here_by: claude
+    publication_pref: pub--penguin--1914-1918--2005
 
   - work: ferguson--the-pity-of-war
     role: critical-response
     demand: moderado
     why_here: "Uma leitura polêmica da mesma guerra: ela não era inevitável."
     why_here_by: claude
+    publication_pref: pub--basic-books--the-pity-of-war--2000
 
   - work: eksteins--rites-of-spring
     role: supplementary
     demand: moderado
     why_here: "A Grande Guerra como acontecimento cultural e o nascimento da sensibilidade moderna."
     why_here_by: claude
+    publication_pref: pub--vide--a-sagracao-da-primavera--2021
 
   - work: arendt--origins-of-totalitarianism
     role: supplementary
@@ -323,12 +331,14 @@ sequence:
     demand: moderado
     why_here: "A Segunda Guerra Mundial em um volume, da Europa ao Pacífico."
     why_here_by: claude
+    publication_pref: pub--record--a-segunda-guerra-mundial--2015
 
   - work: kulski--the-color-of-courage
     role: primary-source
     demand: leve
     why_here: "A guerra vista por um menino na Varsóvia ocupada."
     why_here_by: claude
+    publication_pref: pub--aquila-polonica--the-color-of-courage--2014
 
   - movement: "IX. A Guerra Fria e o mundo atual"
     purpose: "O mundo dividido depois de 1945 e a Europa que se refez."
