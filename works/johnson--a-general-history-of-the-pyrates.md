@@ -18,7 +18,7 @@ places: [mundo]
 themes: [vida-cotidiana]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ Fonte de época publicada em 1724 sob o nome do [[pessoa:johnson-charles|capitã
 
 ## Fatos
 
-Original inglês (1724; edição ampliada, 1726). A autoria é discutida. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1724; edição ampliada, 1726). A autoria é discutida. Edição escolhida: o original inglês completo (Dover, 1999).
 
 ## Avaliações acadêmicas
 

@@ -79,3 +79,13 @@ Grataloup espera a escolha da língua: ele prefere não ler em francês.
 **Atlas, 2026-12-24:** escolha do Mathews pela edição ampliada em espanhol
 (Península, 2025), tradução de Sergi Ramírez Casas. Título original
 confirmado: *Atlas historique mondial*.
+
+## Edições — grupo 2 (Antiguidade, Idade Média, Renascimento e navegações), 2026-12-24
+
+Aprovadas pelo Mathews: Marc Bloch na Edipro (Laurent de Saes); Jacob
+Burckhardt na Companhia de Bolso (Sergio Tellaroli); Charles R. Boxer na
+Companhia das Letras (Anna Olga de Barros Barreto); no original inglês, por
+não haver tradução com tradutor conhecido: Chris Wickham (Yale), J. H. Parry
+(University of California Press), David Cordingly (Random House) e a
+*General History of the Pyrates* completa (Dover, organizada por Manuel
+Schonhorn).

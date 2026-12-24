@@ -18,7 +18,7 @@ places: [italia]
 themes: [historiografia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original alemão (1860). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original alemão (1860). Edição escolhida: a edição da Companhia de Bolso (2009), tradução de Sergio Tellaroli.
 
 ## Avaliações acadêmicas
 

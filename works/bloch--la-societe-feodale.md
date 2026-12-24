@@ -18,7 +18,7 @@ places: [europa-medieval]
 themes: [vida-cotidiana, historiografia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original francês (2 volumes, 1939–1940). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original francês (2 volumes, 1939–1940). Edição escolhida: a edição da Edipro (2016), tradução de Laurent de Saes.
 
 ## Avaliações acadêmicas
 
