@@ -497,6 +497,7 @@ sequence:
                Michelet a [[pessoa:marx|Karl Marx]] e à chegada de Lenin a Petrogrado: como a
                tradição desta seção passou dos livros à revolução."
     why_here_by: claude
+    publication_pref: pub--companhia-de-bolso--rumo-a-estacao-finlandia--2006
     inserted_by: claude          # ver order_changes
 
   - movement: "VII. Poder, partidos, massas e ideologia"

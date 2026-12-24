@@ -60,7 +60,7 @@ Indicações de relevância média, não registradas como obras:
 
 ## Pendências
 
-- Edições a escolher, em grupos, comparando traduções (§F).
+- Edições: todas escolhidas em 2026-12-24 (grupos 1 a 4).
 
 
 ## Edições — grupo 1 (panorama e origens), 2026-12-24
@@ -100,3 +100,12 @@ inglês, porque as traduções não informam o tradutor: Simon Schama
 Ferguson (Basic Books) e Julian Kulski (Aquila Polonica). Se o Mathews
 tiver uma das edições brasileiras e o crédito estiver no exemplar, a troca
 é imediata.
+
+## Edições — grupo 4 (Guerra Fria, o futuro, Wilson e Vallejo), 2026-12-24
+
+Aprovadas pelo Mathews: Tony Judt na Objetiva (José Roberto O'Shea); Edmund
+Wilson na Companhia de Bolso (Paulo Henriques Britto), em Política; Irene
+Vallejo na Intrínseca (Ari Roitman e Paulina Wacht), em Greco-Romana; no
+original inglês: John Lewis Gaddis (Penguin), porque as traduções não
+informam o tradutor, e Dan Carlin (Harper) e Toby Ord (Grand Central), sem
+tradução. Com este grupo, todas as obras da coleção têm edição.

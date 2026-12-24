@@ -1381,6 +1381,7 @@ sequence:
                a escrita, o papiro, Alexandria, os copistas e os leitores. O
                legado greco-romano visto pelo próprio objeto que o transmitiu."
     why_here_by: claude
+    publication_pref: pub--intrinseca--o-infinito-em-um-junco--2022
     inserted_by: claude
 
 
