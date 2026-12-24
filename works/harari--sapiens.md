@@ -18,7 +18,7 @@ places: [mundo]
 themes: []
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original hebraico (2011); a edição inglesa (2014), revista pelo autor, é a base das traduções. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original hebraico (2011); a edição inglesa (2014), revista pelo autor, é a base das traduções. Edição escolhida: a edição comemorativa da Companhia das Letras (2021), tradução de Jorio Dauster.
 
 ## Avaliações acadêmicas
 
