@@ -33,3 +33,22 @@ Tudo o que ele não comentou: as estantes de lombadas, Obys, Loeb, Folio
 Society, Standard Ebooks, The Public Domain Review, Cooper Hewitt, o
 Metropolitan, ORBIS, Cormorant Garamond, The Museum of the World,
 Persepolis Reimagined e o Mausoleu de Augusto.
+
+## O que as referências dele têm em comum (análise de 2026-12-24)
+
+Cinco imagens e dois vídeos enviados por ele: Demascus (Grécia, fundo
+claro), Stoicism (escuro e dourado), Museum of Ancient Art (escuro, aro de
+luz, dois vídeos), e um aplicativo de recursos históricos (escuro, linhas
+douradas, dados em órbita em volta do busto).
+
+- Uma imagem grande e recortada como protagonista (escultura), com o título
+  em letra serifada grande cruzando ou atrás dela.
+- Fundo escuro em quatro de cinco, com um único destaque (dourado, laranja
+  ou um aro de luz branca); a exceção é clara e cinza.
+- Pouco texto: títulos grandes e blocos curtos em letra sem serifa pequena.
+- Linhas finas geométricas (órbitas, aros, ângulos) que ligam informações
+  e substituem tabelas: no aplicativo, época, escultor e altura ficam como
+  pontos numa órbita em volta da peça.
+- Fileira de bustos para navegar entre pessoas (os filósofos estoicos).
+- Índice numerado e discreto na lateral (01, 02, 03).
+- Movimento lento ao rolar: a imagem gira e o texto entra por partes.
