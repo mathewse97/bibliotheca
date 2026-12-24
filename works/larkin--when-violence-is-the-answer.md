@@ -15,7 +15,7 @@ period: null
 traditions: []
 subjects: [autodefesa, violencia, confronto, decisao]
 places: []
-themes: []
+themes: [defesa]
 
 research_status: partially_researched
 missing: []

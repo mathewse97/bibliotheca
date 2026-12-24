@@ -3380,3 +3380,220 @@ larkin:
   dates: null
   about: "Instrutor americano de autodefesa."
   note: null
+
+roberts-jm:
+  name_display: "J. M. Roberts"
+  name_variants: ["John Morris Roberts"]
+  dates: "1928–2003"
+  about: "Historiador britânico, professor em Oxford."
+  note: null
+
+westad:
+  name_display: "Odd Arne Westad"
+  name_variants: []
+  dates: "1960–"
+  about: "Historiador norueguês, professor em Yale, especialista na Guerra Fria."
+  note: null
+
+grataloup:
+  name_display: "Christian Grataloup"
+  name_variants: []
+  dates: "1951–"
+  about: "Geógrafo e historiador francês."
+  note: null
+
+diamond:
+  name_display: "Jared Diamond"
+  name_variants: []
+  dates: "1937–"
+  about: "Geógrafo, biólogo e escritor americano, professor na Universidade da Califórnia."
+  note: null
+
+acemoglu:
+  name_display: "Daron Acemoglu"
+  name_variants: []
+  dates: "1967–"
+  about: "Economista turco-americano, professor no MIT, Prêmio Nobel de Economia de 2024."
+  note: null
+
+robinson-james:
+  name_display: "James A. Robinson"
+  name_variants: ["James Robinson"]
+  dates: "1960–"
+  about: "Economista e cientista político britânico, professor em Chicago, Prêmio Nobel de Economia de 2024."
+  note: null
+
+keegan:
+  name_display: "John Keegan"
+  name_variants: []
+  dates: "1934–2012"
+  about: "Historiador militar britânico."
+  note: null
+
+harari:
+  name_display: "Yuval Noah Harari"
+  name_variants: []
+  dates: "1976–"
+  about: "Historiador israelense, professor na Universidade Hebraica de Jerusalém."
+  note: null
+
+graeber:
+  name_display: "David Graeber"
+  name_variants: []
+  dates: "1961–2020"
+  about: "Antropólogo americano."
+  note: null
+
+wengrow:
+  name_display: "David Wengrow"
+  name_variants: []
+  dates: "1972–"
+  about: "Arqueólogo britânico, professor na University College London."
+  note: null
+
+bloch-marc:
+  name_display: "Marc Bloch"
+  name_variants: []
+  dates: "1886–1944"
+  about: "Historiador francês, cofundador da revista Annales, fuzilado pela Gestapo."
+  note: null
+
+wickham:
+  name_display: "Chris Wickham"
+  name_variants: []
+  dates: "1950–"
+  about: "Historiador britânico da Idade Média, professor em Oxford."
+  note: null
+
+burckhardt:
+  name_display: "Jacob Burckhardt"
+  name_variants: []
+  dates: "1818–1897"
+  about: "Historiador suíço da arte e da cultura."
+  note: null
+
+boxer:
+  name_display: "Charles R. Boxer"
+  name_variants: ["C. R. Boxer", "Charles Ralph Boxer"]
+  dates: "1904–2000"
+  about: "Historiador britânico da expansão portuguesa e holandesa."
+  note: null
+
+parry:
+  name_display: "J. H. Parry"
+  name_variants: ["John Horace Parry"]
+  dates: "1914–1982"
+  about: "Historiador britânico da expansão marítima europeia, professor em Harvard."
+  note: null
+
+cordingly:
+  name_display: "David Cordingly"
+  name_variants: []
+  dates: "1938–"
+  about: "Historiador britânico, curador do National Maritime Museum."
+  note: null
+
+johnson-charles:
+  name_display: "Charles Johnson"
+  name_variants: ["Captain Charles Johnson", "Capitão Charles Johnson"]
+  dates: null
+  about: "Pseudônimo do autor da História Geral dos Piratas (1724); a identidade é discutida."
+  note: null
+
+hobsbawm:
+  name_display: "Eric Hobsbawm"
+  name_variants: ["E. J. Hobsbawm", "Eric J. Hobsbawm"]
+  dates: "1917–2012"
+  about: "Historiador britânico marxista."
+  note: null
+
+schama:
+  name_display: "Simon Schama"
+  name_variants: []
+  dates: "1945–"
+  about: "Historiador britânico, professor na Universidade Columbia."
+  note: null
+
+roberts-andrew:
+  name_display: "Andrew Roberts"
+  name_variants: []
+  dates: "1963–"
+  about: "Historiador e biógrafo britânico."
+  note: null
+
+stevenson-david:
+  name_display: "David Stevenson"
+  name_variants: []
+  dates: "1954–"
+  about: "Historiador britânico da Primeira Guerra Mundial, professor na London School of Economics."
+  note: null
+
+ferguson:
+  name_display: "Niall Ferguson"
+  name_variants: []
+  dates: "1964–"
+  about: "Historiador britânico de economia e de impérios."
+  note: null
+
+eksteins:
+  name_display: "Modris Eksteins"
+  name_variants: []
+  dates: "1943–"
+  about: "Historiador canadense nascido na Letônia, professor na Universidade de Toronto."
+  note: null
+
+kulski:
+  name_display: "Julian Kulski"
+  name_variants: ["Julian E. Kulski", "Julian Eugeniusz Kulski"]
+  dates: "1929–2021"
+  about: "Arquiteto polonês-americano; adolescente, lutou na resistência de Varsóvia."
+  note: null
+
+beevor:
+  name_display: "Antony Beevor"
+  name_variants: []
+  dates: "1946–"
+  about: "Historiador militar britânico."
+  note: null
+
+gaddis:
+  name_display: "John Lewis Gaddis"
+  name_variants: []
+  dates: "1941–"
+  about: "Historiador americano da Guerra Fria, professor em Yale."
+  note: null
+
+judt:
+  name_display: "Tony Judt"
+  name_variants: []
+  dates: "1948–2010"
+  about: "Historiador britânico da Europa moderna."
+  note: null
+
+carlin:
+  name_display: "Dan Carlin"
+  name_variants: []
+  dates: "1965–"
+  about: "Comentarista e divulgador de história americano."
+  note: null
+
+ord:
+  name_display: "Toby Ord"
+  name_variants: []
+  dates: "1979–"
+  about: "Filósofo australiano, pesquisador em Oxford."
+  note: null
+
+wilson-edmund:
+  name_display: "Edmund Wilson"
+  name_variants: []
+  dates: "1895–1972"
+  about: "Crítico literário e ensaísta americano."
+  note: null
+
+vallejo:
+  name_display: "Irene Vallejo"
+  name_variants: []
+  dates: "1979–"
+  about: "Filóloga e escritora espanhola."
+  note: null

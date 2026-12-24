@@ -489,6 +489,16 @@ sequence:
     inserted_by: claude          # ver order_changes
     publication_pref: pub--wmf-martins-fontes--historia-e-consciencia-de-classe--2018   # escolha minha em 2026-10-09 (Etapa 1): única integral em catálogo; pesquisa na obra
 
+  # PARTICIPAÇÃO NOVA — decisão sua de 2026-12-24.
+  - work: wilson--to-the-finland-station
+    role: supplementary
+    demand: moderado
+    why_here: "A história da ideia socialista contada como narrativa, de
+               Michelet a [[pessoa:marx|Karl Marx]] e à chegada de Lenin a Petrogrado: como a
+               tradição desta seção passou dos livros à revolução."
+    why_here_by: claude
+    inserted_by: claude          # ver order_changes
+
   - movement: "VII. Poder, partidos, massas e ideologia"
     purpose: "O século XX olhando para trás: o que a política moderna produziu
               quando aplicada, e o que na sua estrutura permitiu isso."
@@ -986,6 +996,16 @@ original_order: [platao--politeia, aristoteles--politika, tucidides--historiai,
 # ---------------------------------------------------------------------------
 
 order_changes:
+  - work: wilson--to-the-finland-station
+    kind: insert
+    from: "não estava na biblioteca"
+    to: "movimento VI, fechando o movimento"
+    approved_by: voce
+    date: 2026-12-24
+    reason: "Inclusão decidida por você em 2026-12-24. Fecha a seção
+             socialista com a passagem da ideia à revolução de 1917."
+    reversible_by: "Remover a participação e o registro da obra."
+
   - work: voegelin--the-new-science-of-politics
     kind: insert
     from: "não estava na biblioteca"
