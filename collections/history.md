@@ -107,6 +107,7 @@ sequence:
     demand: leve
     why_here: "A história em mapas: para abrir ao lado de qualquer livro da coleção."
     why_here_by: claude
+    publication_pref: pub--ediciones-peninsula--la-historia-del-mundo-un-atlas--2025
 
   - work: diamond--guns-germs-and-steel
     role: foundational
@@ -184,12 +185,14 @@ sequence:
     demand: denso
     why_here: "O clássico sobre como a sociedade feudal funcionava, pelos laços entre os homens."
     why_here_by: claude
+    publication_pref: pub--edipro--a-sociedade-feudal--2016
 
   - work: wickham--medieval-europe
     role: supplementary
     demand: moderado
     why_here: "A Idade Média inteira, de 500 a 1500, pelos momentos de mudança."
     why_here_by: claude
+    publication_pref: pub--yale-up--medieval-europe--2017
 
   - movement: "V. O Renascimento e as navegações"
     purpose: "O Renascimento e a expansão marítima dos reinos europeus, com Portugal no centro; a pirataria como capítulo lateral."
@@ -201,6 +204,7 @@ sequence:
     demand: denso
     why_here: "O livro que definiu o que entendemos por Renascimento."
     why_here_by: claude
+    publication_pref: pub--companhia-de-bolso--a-cultura-do-renascimento-na-italia--2009
 
   - work: frankopan--the-silk-roads
     role: supplementary
@@ -214,24 +218,28 @@ sequence:
     demand: moderado
     why_here: "A expansão marítima europeia vista em conjunto: os navios, a navegação e as viagens."
     why_here_by: claude
+    publication_pref: pub--university-of-california-press--the-age-of-reconnaissance--1982
 
   - work: boxer--the-portuguese-seaborne-empire
     role: foundational
     demand: moderado
     why_here: "O império marítimo português, de Ceuta à independência do Brasil: as navegações vistas de Portugal."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-imperio-maritimo-portugues--2002
 
   - work: cordingly--under-the-black-flag
     role: supplementary
     demand: leve
     why_here: "A pirataria entre o mito e a realidade."
     why_here_by: claude
+    publication_pref: pub--random-house--under-the-black-flag--2006
 
   - work: johnson--a-general-history-of-the-pyrates
     role: primary-source
     demand: leve
     why_here: "A fonte de época que criou a imagem dos piratas."
     why_here_by: claude
+    publication_pref: pub--dover--a-general-history-of-the-pyrates--1999
 
   - movement: "VI. A era das revoluções"
     purpose: "A Revolução Francesa, a Industrial e Napoleão: como nasceu o mundo moderno."
