@@ -18,7 +18,7 @@ places: [mundo]
 themes: [imperio, economia-trabalho]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (1987). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1987). Edição escolhida: a edição revista da Paz & Terra (2012), tradução de Sieni Maria Campos e Yolanda Steidel de Toledo.
 
 ## Avaliações acadêmicas
 

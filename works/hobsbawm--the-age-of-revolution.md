@@ -18,7 +18,7 @@ places: [franca, inglaterra]
 themes: [economia-trabalho, socialismo-marxismo]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (1962), primeiro volume da série das eras. Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1962), primeiro volume da série das eras. Edição escolhida: a edição revista da Paz & Terra (2012), tradução de Maria L. Teixeira e Marcos Penchel.
 
 ## Avaliações acadêmicas
 
