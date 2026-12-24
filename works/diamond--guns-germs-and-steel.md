@@ -18,7 +18,7 @@ places: [mundo]
 themes: [imperios-ascensao-queda, colonizacao-conquista]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (1997). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1997). Edição escolhida: a edição da Record (2017), tradução de Sílvia de Souza Costa, Cynthia Cortes e Paulo Soares.
 
 ## Avaliações acadêmicas
 

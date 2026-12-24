@@ -18,7 +18,7 @@ places: [mundo]
 themes: [imperios-ascensao-queda]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -44,8 +44,7 @@ A história da humanidade em um volume, da pré-história ao século XXI, escrit
 
 ## Fatos
 
-Original inglês (1976, como The Hutchinson History of the World; 6ª edição revista por Westad, 2013). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (1976, como The Hutchinson History of the World; 6ª edição revista por Westad, 2013). Edição escolhida: o original inglês (Penguin, 6ª edição, 2014).
 
 ## Avaliações acadêmicas
 

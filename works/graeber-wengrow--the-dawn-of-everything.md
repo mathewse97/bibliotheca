@@ -18,7 +18,7 @@ places: [mundo]
 themes: [arte-arqueologia]
 
 research_status: partially_researched
-missing: ["edição a escolher: edições em português a comparar (§F)"]
+missing: []
 priority_library: null
 obsidian_notes: []
 
@@ -46,8 +46,7 @@ updated: 2026-12-24
 
 ## Fatos
 
-Original inglês (2021). Edição: a escolher, depois de comparar as
-edições disponíveis.
+Original inglês (2021). Edição escolhida: a edição da Companhia das Letras (2022), tradução de Claudio Marcondes e Denise Bottmann.
 
 ## Avaliações acadêmicas
 

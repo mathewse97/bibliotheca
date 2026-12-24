@@ -62,3 +62,16 @@ Indicações de relevância média, não registradas como obras:
 
 - Edições a escolher, em grupos, comparando traduções (§F).
 - Título original do atlas de Christian Grataloup a confirmar.
+
+## Edições — grupo 1 (panorama e origens), 2026-12-24
+
+Aprovadas pelo Mathews: Jared Diamond na Record (*Armas, Germes e Aço*,
+tradução de Sílvia de Souza Costa, Cynthia Cortes e Paulo Soares;
+*Reviravolta*, de Alessandra Bonrruquer) e *Colapso* no original inglês
+(Penguin, 2011), porque a edição da Record não informa o tradutor; Daron
+Acemoglu e James A. Robinson na Intrínseca (Rogério W. Galindo e Rosiane
+Correia de Freitas); John Keegan na Companhia de Bolso (Pedro Maia Soares);
+*Sapiens* na edição comemorativa (Jorio Dauster); *O Despertar de Tudo* na
+Companhia das Letras (Claudio Marcondes e Denise Bottmann); *The Penguin
+History of the World* no original (6ª edição, 2014). O atlas de Christian
+Grataloup espera a escolha da língua: ele prefere não ler em francês.

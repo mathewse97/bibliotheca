@@ -100,6 +100,7 @@ sequence:
     demand: moderado
     why_here: "A história do mundo em um volume: a espinha da coleção, para voltar a ela a cada época."
     why_here_by: claude
+    publication_pref: pub--penguin--the-penguin-history-of-the-world--2014
 
   - work: grataloup--atlas-historique-mondial
     role: reference
@@ -112,30 +113,35 @@ sequence:
     demand: moderado
     why_here: "Por que algumas sociedades dominaram outras: a resposta pela geografia."
     why_here_by: claude
+    publication_pref: pub--record--armas-germes-e-aco--2017
 
   - work: acemoglu-robinson--why-nations-fail
     role: critical-response
     demand: moderado
     why_here: "A resposta oposta à de [[pessoa:diamond|Jared Diamond]]: as nações prosperam ou fracassam pelas instituições."
     why_here_by: claude
+    publication_pref: pub--intrinseca--por-que-as-nacoes-fracassam--2022
 
   - work: diamond--collapse
     role: supplementary
     demand: moderado
     why_here: "Por que sociedades desapareceram, e por que outras sobreviveram."
     why_here_by: claude
+    publication_pref: pub--penguin--collapse--2011
 
   - work: diamond--upheaval
     role: supplementary
     demand: moderado
     why_here: "Como nações saíram de crises graves."
     why_here_by: claude
+    publication_pref: pub--record--reviravolta--2019
 
   - work: keegan--a-history-of-warfare
     role: foundational
     demand: moderado
     why_here: "A guerra ao longo de toda a história, como expressão da cultura: o pano de fundo de vários movimentos."
     why_here_by: claude
+    publication_pref: pub--companhia-de-bolso--uma-historia-da-guerra--2006
 
   - movement: "II. As origens"
     purpose: "De onde viemos: a pré-história e as primeiras sociedades, e o debate sobre como elas se organizaram."
@@ -147,12 +153,14 @@ sequence:
     demand: leve
     why_here: "A grande síntese da história humana em três revoluções."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--sapiens-edicao-comemorativa--2021
 
   - work: graeber-wengrow--the-dawn-of-everything
     role: critical-response
     demand: moderado
     why_here: "A arqueologia recente contra a narrativa linear: as primeiras sociedades experimentaram muitas formas de vida."
     why_here_by: claude
+    publication_pref: pub--companhia-das-letras--o-despertar-de-tudo--2022
 
   - movement: "III. A Antiguidade"
     purpose: "A passagem do mundo antigo para a Idade Média. A Grécia, Roma e o Oriente Próximo têm coleções próprias; aqui entra o que falta delas."
