@@ -96,6 +96,6 @@ Reações dele até aqui:
 - **Esculturas das coleções (aprovadas):** História, Heródoto; Filosofia,
   Sócrates; Greco-Romana, Homero; Política, Marco Aurélio; Religião, Moisés
   de Michelangelo; Educação, Aristóteles; Sobrevivência, Ulisses de
-  Sperlonga; Cultura, Apolo do Belvedere; Ciências, Arquimedes; Iniciação,
+  Sperlonga; Cultura, Apolo do Belvedere; Ciências, o busto tradicional de Arquimedes (retrato idealizado, identificação incerta, escolha dele em 2026-12-25); Iniciação,
   Hermes de Praxíteles com o menino Dioniso; Oriente Próximo e Egito, busto
   de Nefertiti. Todas no mesmo tratamento escuro e dourado, em cartões iguais.
