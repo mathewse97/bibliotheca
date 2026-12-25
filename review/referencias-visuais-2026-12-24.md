@@ -93,3 +93,9 @@ Reações dele até aqui:
 - **Regra geral (pedido dele):** nada de texto que explique como ler a tela
   ("passe o cursor", "a linha mostra as páginas", legendas de leitura). A
   própria interface deve se explicar.
+- **Esculturas das coleções (aprovadas):** História, Heródoto; Filosofia,
+  Sócrates; Greco-Romana, Homero; Política, Marco Aurélio; Religião, Moisés
+  de Michelangelo; Educação, Aristóteles; Sobrevivência, Ulisses de
+  Sperlonga; Cultura, Apolo do Belvedere; Ciências, Arquimedes; Iniciação,
+  Hermes de Praxíteles com o menino Dioniso; Oriente Próximo e Egito, busto
+  de Nefertiti. Todas no mesmo tratamento escuro e dourado, em cartões iguais.
