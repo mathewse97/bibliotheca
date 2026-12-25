@@ -99,3 +99,13 @@ Reações dele até aqui:
   Sperlonga; Cultura, Apolo do Belvedere; Ciências, o busto tradicional de Arquimedes (retrato idealizado, identificação incerta, escolha dele em 2026-12-25); Iniciação,
   Hermes de Praxíteles com o menino Dioniso; Oriente Próximo e Egito, busto
   de Nefertiti. Todas no mesmo tratamento escuro e dourado, em cartões iguais.
+- **Imagens sem corte seco:** busto recortado do fundo, dissolvendo nas
+  laterais e na base; nunca uma borda reta de foto visível.
+- **Textos pequenos com identidade (pedido dele):** números em Cinzel,
+  rótulos em versalete espaçado, separadores em losango dourado, trilha de
+  navegação no mesmo padrão; ícones genéricos de sistema substituídos por
+  desenhos próprios (rosa dos ventos, numerais em losango).
+- **Imagens bloqueadas:** quando um site impedir o download, enviar o link
+  para ele baixar e mandar a imagem.
+- **Cartão do mapa:** o contorno do Mediterrâneo foi reprovado; proposta em
+  aberto: Atlas Farnese.
