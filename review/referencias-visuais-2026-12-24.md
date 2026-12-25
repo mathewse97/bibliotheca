@@ -73,3 +73,23 @@ Reações dele até aqui:
   uma escultura antiga ou clássica por coleção, todas com o mesmo tratamento.
 - Guia do ano: a primeira versão ficou parecida demais com a atual; quer
   algo novo no estilo novo. Em teste, os meses numa roda, como um astrolábio.
+
+## Decisões de 2026-12-25
+
+- **Coleção:** aprovadas as **vitrines por movimento** (uma moldura por
+  movimento, com numeral, nome, contagem e capas; dez vitrines em duas
+  fileiras de cinco). O mosaico corrido foi reprovado: não se via onde cada
+  movimento começava e terminava.
+- **Guia do ano:** aprovada a **proposta C**. No topo, o nome do mês em latim
+  atrás da capa, com coleção, páginas, época e marco do dia em órbita; abaixo,
+  a pergunta entre "Antes de ler" e "Depois de ler". Embaixo, a **coluna do
+  ano**: eixo vertical dourado, um losango com o numeral para cada mês, meses
+  alternando de lado, linha do outro lado do eixo com o tamanho do mês em
+  páginas; os fios acendem os meses, sem linhas entre eles.
+  Reprovados: as faixas verticais (proposta B), as capas em círculo (moedas)
+  e o mapa (não mostra a ordem e não serve para todas as obras). Fios
+  desenhados como linhas também foram reprovados, porque passam por obras
+  que não fazem parte do fio.
+- **Regra geral (pedido dele):** nada de texto que explique como ler a tela
+  ("passe o cursor", "a linha mostra as páginas", legendas de leitura). A
+  própria interface deve se explicar.
