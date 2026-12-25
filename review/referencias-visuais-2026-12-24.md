@@ -109,3 +109,12 @@ Reações dele até aqui:
   para ele baixar e mandar a imagem.
 - **Cartão do mapa:** o contorno do Mediterrâneo foi reprovado; proposta em
   aberto: Atlas Farnese.
+- **Equilíbrio das linhas:** títulos, rótulos e textos curtos com linhas
+  equilibradas; parágrafos justificados, com a última linha à esquerda e
+  hifenização.
+- **Imagens das coleções:** preferir a foto original só com a vinheta dos
+  cartões a recortes feitos à mão (o recorte do Arquimedes foi reprovado).
+- **Nome da coleção atrás do busto:** aprovado (o mesclado por cima saiu).
+- **Cartão do mapa:** o Atlas Farnese foi descartado, porque ficaria igual
+  aos cartões de coleção; nova proposta: desenho dourado de uma esfera
+  armilar, sem foto.
