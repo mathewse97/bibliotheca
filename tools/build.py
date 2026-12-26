@@ -427,6 +427,42 @@ def _collection_image(d, cid, issues):
     mime = mimetypes.guess_type(path)[0] or "image/webp"
     with open(path, "rb") as fh:
         img["data_uri"] = "data:%s;base64,%s" % (mime, base64.b64encode(fh.read()).decode())
+    # Máscara da escultura para o alto da página da coleção: o nome fica atrás
+    # do busto (decisão do Mathews, 2026-12-25). Sai do brilho da própria
+    # foto, com borda suave: o fundo escuro some, o busto fica. Sem Pillow, a
+    # página mostra o nome por cima, e nada quebra.
+    if _pillow_available():
+        m = _bust_mask(path)
+        if m:
+            img["mask_uri"] = m
+
+
+def _bust_mask(path):
+    from PIL import Image, ImageFilter
+    im = Image.open(path).convert("L")
+    w = 360
+    im = im.resize((w, max(1, round(im.height * w / im.width))), Image.LANCZOS)
+    px = sorted(im.getdata())
+    bg = px[len(px) // 20]
+    t0, t1 = bg + 6, bg + 26
+    a = im.point(lambda v: 0 if v <= t0 else 255 if v >= t1 else round(255 * (v - t0) / (t1 - t0)))
+    # fecha as sombras de dentro do busto (olhos, barba, dobras), depois
+    # devolve a borda ao lugar e a suaviza
+    a = a.filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.MinFilter(11))
+    a = a.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(1.8))
+    # Foto com fundo claro ou halo em volta do busto: o brilho não separa o
+    # busto do fundo, e a máscara viraria um disco. Mede-se a borda da elipse;
+    # se ela sai quase toda opaca, não há máscara (o nome fica na frente).
+    W, H = a.size
+    ring = [a.getpixel((x, y)) for y in range(0, H, 3) for x in range(0, W, 3)
+            if 0.78 <= ((x - W / 2) / (W / 2)) ** 2 + ((y - H * .46) / (H / 2)) ** 2 <= 0.98]
+    if ring and sum(ring) / len(ring) > 255 * 0.34:
+        return None
+    out = Image.new("RGBA", im.size, (255, 255, 255, 0))
+    out.putalpha(a)
+    buf = io.BytesIO()
+    out.save(buf, "WEBP", quality=70)
+    return "data:image/webp;base64,%s" % base64.b64encode(buf.getvalue()).decode()
 
 
 # --------------------------------------------------------------------------

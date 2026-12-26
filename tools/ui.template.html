@@ -633,9 +633,10 @@ function vColecao(id){
     body = out.join('');
   }
 
-  return `<div class="ph"><div class="eyebrow">Coleção</div><h1>${E(k.title_pt)}</h1>
-  <p class="sub">${E(k.question||'')}</p></div>
+  return `${collHero(k)}
   <div class="withrail"><div class="maincol">
+  ${collNichos(k)}
+  <div class="hsec"><h2 id="s-lista">A lista completa</h2><span>${k.member_count} ${wordObras(k.member_count)}</span></div>
   <div class="filters" style="margin-top:4px">
     ${paths.length?`<select onchange="setSub('coll','path',this.value)">
       <option value="">Todas as obras</option>
@@ -651,6 +652,209 @@ function vColecao(id){
     return cs.length?`<h2 id="s-conversas">Conversas que passam por aqui</h2>${convRows(cs)}`:'';})()}
   </div>${railColecao(k, inPath)}</div>`;
 }
+
+
+/* =====================================================================
+   Coleção no visual escuro e dourado — etapa 2, aprovada pelo Mathews em
+   2026-12-26 (review/referencias-visuais-2026-12-24.md).
+   · No alto, o nome da coleção atrás da escultura.
+   · Os movimentos como nichos, cada um com até três capas em leque.
+   · Clicar num nicho abre a galeria: as salas dos movimentos lado a lado,
+     percorridas arrastando (mouse ou dedo) ou pelas setas do teclado.
+     Dois modos: "A sala" (o movimento inteiro) e "Obra a obra".
+     Uma régua no pé mostra todas as obras, agrupadas por movimento.
+   A lista completa continua abaixo dos nichos.
+   ===================================================================== */
+function collMoves(k){
+  const out=[]; let cur=null;
+  for(const s of (k.sequence||[])){
+    if(s.kind==='movement'){
+      const m=/^\s*([IVXLCDM]+)\s*[.—-]\s*(.+)$/.exec(s.movement||'');
+      cur={num:m?m[1]:'', name:m?m[2]:(s.movement||''), purpose:s.purpose||'', works:[]}; out.push(cur); continue; }
+    if(!s.work || !W(s.work)) continue;
+    if(!cur){ cur={num:'', name:'Obras', purpose:'', works:[]}; out.push(cur); }
+    cur.works.push(s);
+  }
+  return out.filter(m=>m.works.length);
+}
+function covSrc(wid, cid){
+  const w=W(wid); if(!w) return '';
+  const m=(w.memberships||[]).find(m=>m.collection===cid);
+  const de=(m&&m.display_edition)||w.display_edition; const p=de&&P(de.publication);
+  return (p&&p.cover&&(p.cover.data_uri||p.cover.relative_path))||'';
+}
+const plainTxt = s => E(plainRefs(s||'')).replace(/\*([^*]+)\*/g,'<i>$1</i>');
+const wordObras = n => n===1?'obra':'obras';
+function collHero(k){
+  const t=k.title_pt||k.id, img=k.image&&k.image.data_uri, mvs=collMoves(k);
+  const long=t.length>16;
+  return `<section class="chero${img?'':' noimg'}">
+    <h1 class="${long?'long':''}">${E(t).replace(/\//g,'/<wbr>')}</h1>
+    ${img?`<div class="cbust${k.image.mask_uri?' masked':''}" style="background-image:url('${img}');background-position:center ${E(k.image.position||'30%')};${k.image.mask_uri?`--mask:url('${k.image.mask_uri}');--mpos:center ${E(k.image.position||'30%')}`:''}" role="img" aria-label="${E(k.image.subject||'')}"></div>`:''}
+  </section>
+  <div class="cinfo"><span class="meta2"><b>${k.member_count}</b>${wordObras(k.member_count)}${mvs.length>1?`<i class="sep"></i><b>${mvs.length}</b>movimentos`:''}</span>
+    ${k.question?`<p class="cq">${E(k.question)}</p>`:''}</div>`;
+}
+function collNichos(k){
+  const mvs=collMoves(k); if(!mvs.length) return '';
+  return `<div class="hsec"><h2>Os movimentos</h2><span>${mvs[0].num||''}${mvs.length>1&&mvs[mvs.length-1].num?' — '+mvs[mvs.length-1].num:''}</span></div>
+  <div class="nichos">${mvs.map((m,i)=>{
+    const cv=m.works.slice(0,3).map(s=>covSrc(s.work,k.id));
+    const n=cv.length, more=m.works.length-3;
+    const leaves=cv.map((c,j)=>{const off=j-(n-1)/2;
+      return `<span class="leaf" style="--dx:${off*34}px;--rot:${off*8}deg;z-index:${j+1}">${c?`<img src="${c}" alt="" loading="lazy">`:`<span class="nocov"></span>`}</span>`;}).join('');
+    return `<button type="button" class="nicho reveal" onclick="galOpen(${E(JSQ(k.id))},'sala',${i})" aria-label="Movimento ${E(m.num)}: ${E(m.name)}, ${m.works.length} ${wordObras(m.works.length)}">
+      <span class="arch"><span class="anum">${E(m.num)}</span><span class="fan2">${leaves}</span>${more>0?`<span class="more">+${more}</span>`:''}</span>
+      <span class="shelf"></span>
+      <span class="nn">${E(m.num)}</span><span class="nt">${E(m.name)}</span>
+      <span class="meta2"><b>${m.works.length}</b>${wordObras(m.works.length)}</span></button>`;}).join('')}</div>`;
+}
+
+/* ---- a galeria ---- */
+const GAL={open:false, cid:'', mode:'sala', mi:0, gi:0, ret:null, inPath:null};
+function galData(){
+  const k=C(GAL.cid), mvs=collMoves(k), flat=[];
+  mvs.forEach((m,mi)=>m.works.forEach((s,wi)=>flat.push({mi,wi,s})));
+  return {k,mvs,flat};
+}
+function galOpen(cid, mode, i){
+  GAL.cid=cid; GAL.mode=mode; GAL.open=true; GAL.ret=document.activeElement;
+  const st=state.coll||{}, k=C(cid), path=(k.paths||[]).find(p=>p.id===st.path);
+  GAL.inPath = path ? new Set(path.works) : null;
+  const {flat}=galData();
+  if(mode==='sala'){ GAL.mi=i; GAL.gi=Math.max(0,flat.findIndex(f=>f.mi===i)); }
+  else { GAL.gi=i; GAL.mi=flat[i].mi; }
+  let g=document.getElementById('gal');
+  if(!g){ g=document.createElement('div'); g.id='gal'; document.body.appendChild(g); }
+  document.body.classList.add('gal-open');
+  galRender(); g.querySelector('.gal').focus();
+}
+function galClose(silent){
+  if(!GAL.open) return; GAL.open=false;
+  const g=document.getElementById('gal'); if(g) g.innerHTML='';
+  document.body.classList.remove('gal-open');
+  if(!silent && GAL.ret && GAL.ret.focus) GAL.ret.focus();
+}
+function galMode(m){ const {flat}=galData();
+  if(m==='obra'){ GAL.gi=Math.max(0,flat.findIndex(f=>f.mi===GAL.mi)); }
+  GAL.mode=m; galRender(); }
+function galCount(){ const {mvs,flat}=galData(); return GAL.mode==='sala'?mvs.length:flat.length; }
+function galIdx(){ return GAL.mode==='sala'?GAL.mi:GAL.gi; }
+function galSet(i){ const {flat}=galData();
+  if(GAL.mode==='sala'){ GAL.mi=i; GAL.gi=Math.max(0,flat.findIndex(f=>f.mi===i)); }
+  else { GAL.gi=i; GAL.mi=flat[i].mi; } }
+function galGo(i){ if(i<0||i>=galCount()) return; galSet(i); galRender(); }
+function galZoom(gi){ if(GAL.drag&&GAL.drag.moved) return; GAL.mode='obra'; galSet(gi); galRender(); }
+function galCover(wid, cls){
+  const c=covSrc(wid, GAL.cid);
+  return `<span class="${cls}">${c?`<img src="${c}" alt="" draggable="false">`:`<span class="nocov">${E(wTitle(wid))}</span>`}</span>`;
+}
+function galBadges(s){
+  const w=W(s.work), rs=readState('work',s.work,'reading_status');
+  const b=[];
+  if(s.core) b.push('<span class="gb">★ indispensável</span>');
+  if(s.optional) b.push('<span class="gb">complementar</span>');
+  if(w && s.role==='literary-treatment') b.push('<span class="gb">literatura</span>');
+  if(rs && rs!=='nao-lido') b.push(`<span class="gb on">${E(VAL_PT[rs]||rs)}</span>`);
+  return b.join('');
+}
+function galSlide(i){
+  const {k,mvs,flat}=galData();
+  if(i<0||i>=galCount()) return '<div class="gslide"></div>';
+  const dim = wid => GAL.inPath && !GAL.inPath.has(wid) ? ' dim' : '';
+  if(GAL.mode==='sala'){
+    const m=mvs[i];
+    return `<section class="gslide gsala" aria-label="Movimento ${E(m.num)}: ${E(m.name)}">
+      <div class="gside"><span class="gnum">${E(m.num)}</span><h2>${E(m.name)}</h2><span class="grule"></span>
+        <span class="meta2"><b>${m.works.length}</b>${wordObras(m.works.length)}</span>
+        ${m.purpose?`<p class="gpp">${plainTxt(m.purpose)}</p>`:''}</div>
+      <div class="gwall">${m.works.map((s,wi)=>{const gi=flat.findIndex(f=>f.mi===i&&f.wi===wi);
+        return `<button type="button" class="gcard${dim(s.work)}" onclick="galZoom(${gi})">
+          ${galCover(s.work,'gcov')}<span class="gshelf"></span>
+          <span class="groman">${ROMAN(wi+1)}</span><span class="gt">${E(wTitle(s.work))}</span>
+          <span class="ga">${E(wAuthors(s.work))}</span></button>`;}).join('')}</div></section>`;
+  }
+  const f=flat[i], m=mvs[f.mi], s=f.s, w=W(s.work);
+  return `<article class="gslide gobra${dim(s.work)}" aria-label="${E(wTitle(s.work))}">
+    ${galCover(s.work,'gbig')}
+    <div class="ginfo">
+      <span class="meta2 gfrom"><span>Movimento ${E(m.num)}</span><i class="sep"></i>${E(m.name)}</span>
+      <span class="gpos">${ROMAN(f.wi+1)} <span>/ ${ROMAN(m.works.length)}</span></span>
+      <h3>${E(wTitle(s.work))}</h3>
+      <span class="gauth">${E(wAuthors(s.work))}</span>
+      ${galBadges(s)?`<span class="gbadges">${galBadges(s)}</span>`:''}
+      ${s.why_here?`<span class="grule"></span><span class="glbl">Por que está aqui</span><p class="gwhy">${plainTxt(s.why_here)}</p>`:''}
+      ${(s.requires||[]).length?`<span class="greq"><span class="glbl">Precisa ter lido</span> ${s.requires.map(r=>`<a href="#/obra/${E(r)}">${E(wTitle(r))}</a>`).join(', ')}</span>`:''}
+      <a class="gopen" href="#/obra/${encodeURIComponent(s.work)}">Abrir a obra<svg viewBox="0 0 22 8" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M0 4h20M16 1l4 3-4 3"/></svg></a>
+    </div></article>`;
+}
+function galRuler(){
+  const {mvs,flat}=galData(), N=mvs.length, total=flat.length, gap=N>1?1.4:0, span=100-gap*(N-1);
+  let acc=0; const seg=mvs.map(m=>{const w=m.works.length/total*span, x=acc; acc+=w+gap; return {x,w};});
+  const curMi=GAL.mi;
+  const ticks=flat.map((f,t)=>{const sg=seg[f.mi], n=mvs[f.mi].works.length, x=sg.x+(n===1?sg.w/2:f.wi/(n-1)*sg.w);
+    const on=GAL.mode==='obra'&&t===GAL.gi, ins=f.mi===curMi;
+    return `<button type="button" class="tick${on?' on':ins?' in':''}" style="left:${x}%" onclick="GAL.mode='obra';galGo(${t})" aria-label="${E(wTitle(f.s.work))}"><i></i></button>`;}).join('');
+  const marks=mvs.map((m,mi)=>`<button type="button" class="mark${mi===curMi?' on':''}" style="left:${seg[mi].x+seg[mi].w/2}%" onclick="${GAL.mode==='sala'?`galGo(${mi})`:`galGo(${flat.findIndex(f=>f.mi===mi)})`}" aria-label="Movimento ${E(m.num)}: ${E(m.name)}">${E(m.num||'·')}</button>`).join('');
+  return `<div class="gruler"><span class="gline"></span><span class="gband" style="left:${seg[curMi].x-.3}%;width:${seg[curMi].w+.6}%"></span>${ticks}${marks}</div>`;
+}
+function galRender(){
+  const g=document.getElementById('gal'); if(!g||!GAL.open) return;
+  const {k,mvs}=galData(), i=galIdx(), sala=GAL.mode==='sala';
+  g.innerHTML=`<div class="gal" role="dialog" aria-modal="true" aria-label="Galeria da coleção ${E(k.title_pt||k.id)}" tabindex="-1">
+    <div class="gtop">
+      <span class="crumb2"><span>${E(k.title_pt||k.id)}</span><i class="sep"></i><span class="on">Movimento ${E(mvs[GAL.mi].num)}</span></span>
+      <span class="gmode" role="group" aria-label="Modo de ver">
+        <button type="button" class="${sala?'on':''}" aria-pressed="${sala}" onclick="galMode('sala')">A sala</button>
+        <button type="button" class="${sala?'':'on'}" aria-pressed="${!sala}" onclick="galMode('obra')">Obra a obra</button></span>
+      <button type="button" class="gclose" onclick="galClose()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Sair</button>
+    </div>
+    <div class="gview" aria-roledescription="galeria" aria-live="polite">
+      <div class="gtrack">${galSlide(i-1)}${galSlide(i)}${galSlide(i+1)}</div>
+    </div>
+    ${galRuler()}
+  </div>`;
+  galBind();
+}
+function galBind(){
+  const v=document.querySelector('#gal .gview'), tr=v&&v.querySelector('.gtrack'); if(!tr) return;
+  const W0=()=>v.clientWidth;
+  const place=(dx,anim)=>{ tr.style.transition=anim?'transform .45s cubic-bezier(.2,.7,.2,1)':'none'; tr.style.transform=`translateX(${-W0()+dx}px)`; };
+  place(0,false);
+  v.onpointerdown=e=>{ if(e.button) return; GAL.drag={x:e.clientX,y:e.clientY,dx:0,moved:false,id:e.pointerId}; };
+  v.onpointermove=e=>{ const d=GAL.drag; if(!d) return; const dx=e.clientX-d.x, dy=e.clientY-d.y;
+    if(!d.moved){ if(Math.abs(dx)<8 || Math.abs(dy)>Math.abs(dx)) return; d.moved=true; try{v.setPointerCapture(d.id);}catch(_){} v.classList.add('dragging'); }
+    const i=galIdx(), n=galCount(), edge=(i===0&&dx>0)||(i===n-1&&dx<0);
+    d.dx=edge?dx*.3:dx; place(d.dx,false); };
+  const up=()=>{ const d=GAL.drag; if(!d) return; v.classList.remove('dragging');
+    if(!d.moved){ GAL.drag=null; return; }
+    const i=galIdx(), n=galCount(), thr=Math.min(120,W0()*.18);
+    let to=0; if(d.dx<-thr && i<n-1) to=1; else if(d.dx>thr && i>0) to=-1;
+    galSlideTo(to); setTimeout(()=>{GAL.drag=null;},0); };
+  v.onpointerup=up; v.onpointercancel=up;
+}
+function galSlideTo(to){
+  const v=document.querySelector('#gal .gview'), tr=v&&v.querySelector('.gtrack'); if(!tr) return;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){ if(to) galGo(galIdx()+to); else tr.style.transform=`translateX(${-v.clientWidth}px)`; return; }
+  tr.style.transition='transform .45s cubic-bezier(.2,.7,.2,1)';
+  tr.style.transform=`translateX(${-v.clientWidth*(1+to)}px)`;
+  if(!to) return;
+  let done=false; const fin=()=>{ if(done) return; done=true; galGo(galIdx()+to); };
+  tr.addEventListener('transitionend', fin, {once:true}); setTimeout(fin, 520);
+}
+document.addEventListener('keydown', e=>{
+  if(!GAL.open) return;
+  if(e.key==='Escape'){ e.preventDefault(); galClose(); }
+  else if(e.key==='ArrowRight'){ e.preventDefault(); if(galIdx()<galCount()-1) galSlideTo(1); }
+  else if(e.key==='ArrowLeft'){ e.preventDefault(); if(galIdx()>0) galSlideTo(-1); }
+  else if(e.key==='Tab'){ const g=document.querySelector('#gal .gal'); const f=[...g.querySelectorAll('button,a[href]')].filter(x=>x.offsetParent);
+    if(!f.length) return; const a=f[0], z=f[f.length-1];
+    if(e.shiftKey && document.activeElement===a){ e.preventDefault(); z.focus(); }
+    else if(!e.shiftKey && document.activeElement===z){ e.preventDefault(); a.focus(); } }
+});
+window.addEventListener('hashchange', ()=>galClose(true));
+window.addEventListener('resize', ()=>{ if(GAL.open) galRender(); });
 
 /* ---------- rótulos em português (tela) — interface-rules.md §6 ---------- */
 const VAL_PT = {

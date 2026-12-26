@@ -579,3 +579,19 @@ e pelo Início.
   coleções como cartões com a escultura de cada uma, numeradas em algarismos
   romanos. A ordem das coleções é a do esboço; coleção nova entra no fim.
 
+- **Coleção** (etapa 2, 2026-12-26):
+  - **No alto,** o nome da coleção atrás da escultura. A build tira do brilho
+    da foto uma máscara de borda suave. Quando a foto tem fundo claro ou halo,
+    não há máscara e o nome fica na frente.
+  - **Os movimentos são nichos:** arco dourado, até três capas em leque estreito
+    que nunca sai do arco, e um selo com o número das demais.
+  - **Clicar num nicho abre a galeria.** As salas dos movimentos ficam lado a
+    lado e se passa de uma a outra arrastando (mouse ou dedo) ou com as setas
+    do teclado; Esc fecha.
+    - Há dois modos: "A sala" (o movimento inteiro) e "Obra a obra" (capa
+      grande, porquê, "precisa ter lido" e "Abrir a obra").
+    - Uma régua no pé mostra todas as obras, agrupadas por movimento.
+    - O caminho escolhido esmaece, também na galeria, as obras que ficam fora
+      dele.
+  - **A lista completa continua abaixo dos nichos,** com os boxes, os selos e o
+    estado de leitura.

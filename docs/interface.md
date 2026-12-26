@@ -67,6 +67,11 @@ Cada componente é uma função no template mais as classes no arquivo de estilo
 | Trilha e Voltar | `ctxBar` | `.ctx`, `.back`, `.crumb` |
 | Menu e barra do celular | `nav`, `tabbar` | `.side`, `.tabbar` |
 | Guia do ano | `vPlano`, `gp*` | `.gp*` |
+| Início (visual escuro e dourado) | `vHome`, `bustCard` | `.hhero`, `.bgrid`, `.bcard` |
+| Alto da coleção e nichos | `collHero`, `collNichos` | `.chero`, `.cinfo`, `.nichos`, `.nicho` |
+| Galeria dos movimentos | `galOpen`, `galRender`, `galSlide`, `galRuler` | `.gal`, `.gsala`, `.gobra`, `.gruler` |
+
+**Visual escuro e dourado (2026-12-26):** a última camada de `tools/ui.styles.css` redefine as variáveis e acrescenta o Início, o alto da coleção, os nichos e a galeria (`config/interface-rules.md` §22).
 
 **Cores e fontes** são variáveis CSS (`--ink`, `--surface`, `--accent`, `--serif` e as outras). Elas estão definidas no bloco `:root` do arquivo de estilos, com uma versão para o tema escuro e outra para o claro.
 
