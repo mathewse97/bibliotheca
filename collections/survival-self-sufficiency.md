@@ -1,10 +1,12 @@
 ---
 id: survival-self-sufficiency
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/survival-self-sufficiency.webp"
-  subject: "Cabanas do Lost Creek Ranch, Jackson Hole, Wyoming"
-  supplied_by: mathews
-  added: 2026-09-25
+  subject: "Cabeça de Ulisses do grupo de Sperlonga"
+  position: "30%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Sobrevivência/Autossuficiência"
 title_by: voce
 question: "Como um ser humano se sustenta, se cura, se abriga, se defende e se

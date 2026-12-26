@@ -1,10 +1,12 @@
 ---
 id: political-thought
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/political-thought.webp"
-  subject: "Frontispício do Leviatã de Thomas Hobbes (1651), gravura atribuída a Abraham Bosse"
-  supplied_by: mathews
-  added: 2026-09-25
+  subject: "Busto de Marco Aurélio"
+  position: "30%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Política"
 title_by: voce               # decisão do Mathews, 2026-10-09: antes "Política — Formação Geral"
 question: "Com que direito alguns homens governam outros, e sob que

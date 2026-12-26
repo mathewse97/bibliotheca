@@ -110,20 +110,25 @@ apresentada a ele traz, sempre:
 
 ## 5 · Fundo dos cartões de coleção
 
-Decisão do Mathews, 2026-09-24.
+Decisão do Mathews, 2026-09-24; atualizada em 2026-12-26, com o visual escuro e
+dourado.
 
-- **Com foto:** a coleção pode ter uma foto ligada ao tema, **fornecida por ele**.
+- **Com imagem:** cada coleção tem uma escultura ligada ao tema, **escolhida por
+  ele** (a lista aprovada está em `review/referencias-visuais-2026-12-24.md`).
   Fica em `images/collections/<id-da-coleção>.webp` e é registrada no bloco
-  `image:` da coleção (`file`, `subject`, `supplied_by`, `added`). O agente
-  nunca escolhe nem busca uma foto por conta própria.
-- **Sem foto:** o fundo é um mosaico das capas das edições da própria coleção.
-- **Sem foto e sem capas:** cartão liso, com o ícone.
-- Nos dois fundos a imagem fica esmaecida sob um degradê azul-escuro forte; o
-  texto precisa ficar sempre legível. O leque de capas só aparece no cartão liso.
-- A foto é apresentação, não curadoria: não muda sequência, papel nem
+  `image:` da coleção (`file`, `subject`, `position`, `supplied_by`,
+  `chosen_by`, `added`). `position` é a altura do enquadramento (ex.: `"30%"`).
+  O agente pode buscar candidatas quando ele pede, mas a escolha é sempre dele.
+- **Tratamento:** a imagem é monocromática, no tom marfim e sépia, com vinheta.
+  **Nunca há corte seco**: as bordas se dissolvem no fundo.
+- **Sem imagem:** o cartão mostra só o arco dourado com o ícone.
+- O texto fica sobre um degradê para o fundo escuro e precisa ficar sempre
+  legível.
+- A imagem é apresentação, não curadoria: não muda sequência, papel nem
   estrutura da coleção, e trocá-la não exige proposta estrutural.
 - Guardar em WebP, no máximo ~1600 px de largura: a build embute a imagem no
-  artefato, que tem limite de 16 MB.
+  artefato, que tem limite de 16 MB. A gravura do alto do Início fica em
+  `images/home.webp`.
 
 ## 6 · Só o que ele consulta — decisão do Mathews, 2026-09-25
 
@@ -552,3 +557,25 @@ Uma **conversa** junta livros de coleções diferentes que respondem à mesma pe
   - na página da obra ("Nas conversas");
   - no fim da coleção ("Conversas que passam por aqui");
   - na busca.
+
+## 22 · Visual escuro e dourado — decisão do Mathews, 2026-12-26
+
+Aprovado no esboço de 2026-12-25/26 e aplicado por etapas, a começar pela base
+e pelo Início.
+
+- **Cores:** fundo quase preto (#0C0D10), texto marfim (#ECE4D4), dourado
+  (#D9B86C) como único acento. O tema claro mantém o dourado, mais escuro.
+- **Fontes:** Cinzel nos títulos e rótulos, Inter no texto, GFS Didot só no nome
+  grego do Início. As três vão embutidas: o aplicativo funciona sem internet.
+- **Texto:** títulos, rótulos e textos curtos com linhas equilibradas. Parágrafos
+  de prosa justificados, com a última linha à esquerda e hifenização. Texto
+  curto nunca é justificado.
+- **Sem texto que explica a interface** ("passe o cursor", "a linha mostra…"): a
+  interface se explica sozinha.
+- **Rótulos e ícones** têm desenho próprio, nunca com cara de padrão de sistema.
+- **Animações** discretas, ao rolar a página; desligadas quando o sistema pede
+  menos movimento.
+- **Início:** a gravura da Biblioteca de Alexandria, o nome grego, a busca e as
+  coleções como cartões com a escultura de cada uma, numeradas em algarismos
+  romanos. A ordem das coleções é a do esboço; coleção nova entra no fim.
+

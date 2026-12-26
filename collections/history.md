@@ -1,5 +1,12 @@
 ---
 id: history
+image:                      # escultura do cartão — interface-rules.md §5
+  file: "images/collections/history.webp"
+  subject: "Busto de Heródoto (cópia romana de original grego), Nova York"
+  position: "30%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "História"
 title_by: claude
 title_approved_by: voce
