@@ -10,11 +10,13 @@ question_by: claude
 question_status: estabelecida
 question_approved_by: voce
 question_approved_on: 2026-10-12
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/ancient-near-east-egypt.webp"
-  subject: "Busto de estátua de faraó em granito, com o toucado nemes"
-  supplied_by: mathews
-  added: 2026-10-13
+  subject: "Busto de Nefertiti, Neues Museum, Berlim"
+  position: "25%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 
 source:
   origin: pedido-seu

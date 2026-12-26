@@ -1223,6 +1223,12 @@ def main():
     tpl = read(os.path.join(ROOT, "tools/ui.template.html"))
     # O visual mora em tools/ui.styles.css (docs/interface.md).
     tpl = tpl.replace("/*__STYLES__*/", read(os.path.join(ROOT, "tools/ui.styles.css")), 1)
+    # Gravura do alto do Início (a Biblioteca de Alexandria), embutida como as
+    # fotos das coleções. Fica fora do index.json para não pesá-lo.
+    home_path = os.path.join(ROOT, "images/home.webp")
+    if os.path.exists(home_path):
+        with open(home_path, "rb") as fh:
+            idx["home_image"] = "data:image/webp;base64,%s" % base64.b64encode(fh.read()).decode()
     data = json.dumps(idx, ensure_ascii=False, default=jdefault).replace("</", "<\\/")
     page = tpl.replace("/*__DATA__*/null", data)
 
@@ -1244,7 +1250,7 @@ def main():
                 # Abrindo o arquivo solto, os links só não acham nada.
                 "<link rel=\"manifest\" href=\"manifest.webmanifest\">\n"
                 "<link rel=\"apple-touch-icon\" href=\"icon-maskable-512.png\">\n"
-                "<meta name=\"theme-color\" content=\"#0F1512\">\n"
+                "<meta name=\"theme-color\" content=\"#0C0D10\">\n"
                 "</head>\n<body>\n" + page + "\n</body>\n</html>\n")
     with io.open(os.path.join(GEN, "artifact.html"), "w", encoding="utf-8") as f:
         f.write(page)

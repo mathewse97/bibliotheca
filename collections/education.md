@@ -1,10 +1,12 @@
 ---
 id: education
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/education.webp"
-  subject: "Iluminura de Laurentius de Voltolina (séc. XIV): aula de Henricus de Alemannia na Universidade de Bolonha"
-  supplied_by: mathews
-  added: 2026-09-25
+  subject: "Busto de Aristóteles (cópia romana de original de Lísipo)"
+  position: "25%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Educação"
 question: "O que é formar um ser humano — que fins a educação deve perseguir,
            por que meios, e que respostas diferentes tradições e épocas deram

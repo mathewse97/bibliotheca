@@ -6,11 +6,13 @@ question: "Como a cultura grega se formou, como ela se converteu em pensamento,
            Ocidente?"
 question_by: claude
 question_status: proposta
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/greco-roman.webp"
-  subject: "Cariátides do Erecteion, Acrópole de Atenas"
-  supplied_by: mathews
-  added: 2026-09-24
+  subject: "Busto de Homero (cópia romana de original helenístico)"
+  position: "25%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 
 # ---------------------------------------------------------------------------
 # NOTA DE IMPORTAÇÃO — 2026-09-12

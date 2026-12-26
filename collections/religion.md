@@ -1,10 +1,12 @@
 ---
 id: religion
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/religion.webp"
-  subject: "Grande Rolo de Isaías, manuscrito do Mar Morto (Qumran)"
-  supplied_by: mathews
-  added: 2026-09-25
+  subject: "Moisés de Michelangelo, San Pietro in Vincoli, Roma"
+  position: "20%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Religião"
 question: "O que é o fenômeno religioso, como as suas grandes tradições se
            formaram historicamente, e com que instrumentos — comparação,

@@ -238,47 +238,49 @@ function collCard(k){
         ${(k.paths||[]).length?`<span><b>${k.paths.length}</b> caminho(s)</span>`:''}</div></div>
     </div>`;
 }
+/* Início — visual escuro e dourado aprovado pelo Mathews em 2026-12-26
+   (review/referencias-visuais-2026-12-24.md). A gravura da Biblioteca de
+   Alexandria no alto, o nome grego, a busca, e as coleções como cartões com a
+   escultura escolhida por ele para cada uma. A ordem das coleções é a do
+   esboço aprovado; coleção nova entra no fim. */
+const HOME_ORDER=['history','philosophy','greco-roman','political-thought','religion','education',
+  'survival-self-sufficiency','culture','sciences','initiation','ancient-near-east-egypt'];
+const ROMAN=n=>{let r='',x=n;[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]
+  .forEach(([v,s])=>{while(x>=v){r+=s;x-=v;}});return r;};
+function homeColls(){
+  const all=Object.values(D.collections), pos=id=>{const i=HOME_ORDER.indexOf(id);return i<0?999:i;};
+  return all.slice().sort((a,b)=>pos(a.id)-pos(b.id));
+}
+function bustCard(k,i){
+  const t=k.title_pt||k.id, mv=(k.sequence||[]).filter(s=>s.kind==='movement').length, img=k.image&&k.image.data_uri;
+  const href='#/colecao/'+encodeURIComponent(k.id);
+  return `<a class="bcard reveal" href="${href}">
+    ${img?`<span class="bimg" style="background-image:url('${img}');background-position:center ${E((k.image.position)||'30%')}"></span>`
+         :`<span class="bnone" aria-hidden="true">${icon('#/colecoes')}</span>`}
+    <span class="btxt"><span class="bn">${ROMAN(i+1)}</span><span class="bt${t.split(/[\s\/]+/).some(w=>w.length>13)?' long':''}">${E(t).replace(/\//g,'/<wbr>')}</span>
+    <span class="meta2"><b>${k.member_count}</b>obras${mv?`<i class="sep mvx"></i><b class="mvx">${mv}</b><span class="mvx">movimentos</span>`:''}</span></span></a>`;
+}
+function homeSearch(ev){
+  ev.preventDefault();
+  const v=(ev.target.querySelector('input').value||'').trim();
+  if(v) location.hash='#/busca/'+encodeURIComponent(v);
+}
 function vHome(){
-  const c=D.counts, prov=D.gaps.filter(g=>g.provisional).length;
-  const colls = Object.values(D.collections);
-  const noEd = c.works - c.works_with_publication;
-  const noRes = c.works - c.works_researched_any;
-  const nAut = Object.values(D.authors).filter(a=>(a.works||[]).length).length;
-  const tenho = Object.values((D.state||{}).publications||{}).filter(s=>s&&s.ownership==='tenho').length;
-  const lidas = Object.values((D.state||{}).works||{}).filter(s=>s&&s.reading_status==='lido').length;
-  const pct = (a,b)=> b? Math.round(100*a/b) : 0;
-  const ico = href => `<span class="ico">${icon(href)}</span>`;
-  const kpi = (href,v,label,small,hero,click)=>`<a class="kpi${hero?' hero':''}" href="${href}"${click?` onclick="${click}"`:''}>
-      ${ico(href)}<div><div class="v">${v}</div><div class="l"><span>${label}</span>${small?`<small>${small}</small>`:''}</div></div></a>`;
-  const bar = (label,a,b,href,click)=>`<a class="pbar" href="${href}"${click?` onclick="${click}"`:''}>
-      <span class="pl"><span>${label}</span><span>${a} de ${b}</span></span>
-      <span class="pt"><i style="width:${pct(a,b)}%"></i></span></a>`;
-  const initials = t => (t||'').replace(/^(A|O|As|Os)\s+/,'').split(/\s+/).filter(x=>x.length>2)[0]?.[0] || (t||'?')[0];
-  return `<div class="ph"><div class="eyebrow">Acervo</div><h1>Bibliotheca</h1>
-  </div>
+  const c=D.counts, colls=homeColls();
+  return `<section class="hhero">
+    ${D.home_image?`<div class="hbg" style="background-image:url('${D.home_image}')" role="img" aria-label="Gravura da Biblioteca de Alexandria"></div>`:''}
+    <span class="ring" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span>
+    <div class="hmeta"><i></i><span class="meta2"><b>${c.collections}</b>coleções<i class="sep"></i><b>${c.works}</b>obras</span><i></i></div>
+    <h1 lang="grc" title="Bibliotheca">βιβλιοθήκη</h1>
+    <form class="hsearch" role="search" onsubmit="homeSearch(event)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" placeholder="Uma obra, um autor, uma coleção" aria-label="Buscar no acervo" autocomplete="off">
+    </form>
+  </section>
   <div class="withrail late"><div class="maincol">
-  <div class="homegrid">
-    <div class="kpis">
-      ${kpi('#/catalogo',c.works,'Obras',`${c.works_with_publication} com edição`,true)}
-      ${kpi('#/colecoes',c.collections,'Coleções','')}
-      ${kpi('#/publicacoes',c.publications,'Publicações',`${c.covers||0} com capa`)}
-      ${kpi('#/autores',nAut,'Autores',c.translators?`+${c.translators} tradutores`:'')}
-      ${kpi('#/leitura',tenho,'Na sua estante',`${lidas} lidas`)}
-      ${kpi('#/revisao',(D.decisions||[]).filter(d=>d.state==='decidir').length,'Decisões',`${(D.decisions||[]).filter(d=>d.state==='aguardando').length} aguardando`)}
-    </div>
-    <div class="pcard">
-      <h3>O que está por fazer</h3>
-      ${bar('Obras com edição identificada',c.works_with_publication,c.works,'#/catalogo',"goCat({ed:'sem'})")}
-      ${bar('Publicações com capa',c.covers||0,c.publications,'#/publicacoes','')}
-      <div class="more">
-        <a class="chip" href="#/revisao"><b>${(D.decisions||[]).filter(d=>d.state==='decidir').length}</b> decisões</a>
-        <a class="chip" href="#/catalogo" onclick="goCat({coll:'__none'})"><b>${c.pending_assignment}</b> sem coleção</a>
-      </div>
-    </div>
-  </div>
-  <h2>Coleções</h2>
-  <div class="cgrid">${colls.map(collCard).join('')}</div>
-  ${Object.keys(D.conversations||{}).length?`<h2>Conversas</h2>
+  <div class="hsec"><h2>As coleções</h2><span>I — ${ROMAN(colls.length)}</span></div>
+  <div class="bgrid">${colls.map(bustCard).join('')}</div>
+  ${Object.keys(D.conversations||{}).length?`<div class="hsec"><h2>As conversas</h2><span>${Object.keys(D.conversations).length}</span></div>
   <div class="cvlist">${Object.values(D.conversations).map(convCard).join('')}</div>`:''}
   </div>${railHome()}</div>`;
 }
@@ -1220,7 +1222,7 @@ function decComposition(cid, note){
   const k=C(cid); if(!k) return '';
   const mv=[]; let cur=null;
   (k.sequence||[]).forEach(s=>{ if(s.kind==='movement'){ const m=/^\s*[IVXLCDM]+\s*[.—-]\s*(.+)$/.exec(s.movement||''); cur={n:m?m[1]:s.movement,c:0}; mv.push(cur);} else if(cur) cur.c++; });
-  const cols=['#12509b','#1b6cd0','#3d82d8','#5b9be6','#8ab8ee','#b9d3f3','#7c8796','#9aa4b2','#4a6fa5','#2c5d9e','#c2cad6'];
+  const cols=['#8C6F34','#D9B86C','#B8964A','#E6CE92','#A39D90','#6E5418','#ECE4D4','#7A7468','#C9A85E','#5E574B','#F1E2B8'];
   return `<h4>Como a coleção está hoje</h4>
     <div class="dbar">${mv.map((m,i)=>`<span style="flex:${m.c};background:${cols[i%cols.length]}"></span>`).join('')}</div>
     <div class="dlegend">${mv.map((m,i)=>`<span><i style="background:${cols[i%cols.length]}"></i>${E(m.n)} · ${m.c}</span>`).join('')}</div>

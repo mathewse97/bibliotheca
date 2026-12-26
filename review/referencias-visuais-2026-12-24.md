@@ -118,3 +118,23 @@ Reações dele até aqui:
 - **Cartão do mapa:** o Atlas Farnese foi descartado, porque ficaria igual
   aos cartões de coleção; nova proposta: desenho dourado de uma esfera
   armilar, sem foto.
+
+## Decisões de 2026-12-26
+
+- **Sala do movimento:** aprovada como galeria contínua. As salas ficam lado a
+  lado e se passa de uma para outra arrastando, com mouse ou dedo. Há dois
+  modos, "A sala" (todas as obras do movimento) e "Obra a obra". Uma régua no
+  pé mostra as obras da coleção agrupadas por movimento.
+- **Nichos:** cada um mostra as três primeiras capas em leque estreito, mais um
+  selo com o número das restantes. As vitrines ficam de lado.
+- **Guia do ano:** a proposta A (roda) foi reprovada e saiu do esboço. A
+  proposta C é a que vale.
+- **Aplicação no aplicativo:** o esboço foi aprovado como base, para aplicar por
+  etapas. Os ajustes seguintes serão feitos direto no aplicativo. Etapas:
+  1. base visual e Início;
+  2. coleção;
+  3. obra;
+  4. Guia do ano;
+  5. as telas não desenhadas.
+- **Cartão do mapa (esfera armilar):** fica para quando houver um mapa das
+  obras no aplicativo. Hoje não há tela de mapa para a qual ele leve.

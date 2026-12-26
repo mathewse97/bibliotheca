@@ -1,10 +1,12 @@
 ---
 id: culture
-image:                      # foto de fundo do cartão — interface-rules.md §5
+image:                      # escultura do cartão — interface-rules.md §5
   file: "images/collections/culture.webp"
-  subject: "Real Gabinete Português de Leitura, Rio de Janeiro"
-  supplied_by: mathews
-  added: 2026-09-25
+  subject: "Apolo do Belvedere, Museus Vaticanos"
+  position: "25%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Cultura"
 question: "O que é a cultura, que valor ela tem, como se transmite, se degrada
            ou se perde — e o que as próprias obras de cultura, e a história

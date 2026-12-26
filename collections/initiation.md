@@ -1,5 +1,12 @@
 ---
 id: initiation
+image:                      # escultura do cartão — interface-rules.md §5
+  file: "images/collections/initiation.webp"
+  subject: "Hermes com o menino Dioniso, de Praxíteles, Olímpia"
+  position: "20%"
+  supplied_by: claude
+  chosen_by: voce             # escolha dele, 2026-12-25 (review/referencias-visuais-2026-12-24.md)
+  added: 2026-12-26
 title_pt: "Iniciação"
 title_by: claude
 title_approved_by: voce
