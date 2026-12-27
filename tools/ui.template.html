@@ -1608,6 +1608,13 @@ function decTab(st){DEC.st=st;decApply();}
 function decSel(id){DEC.sel=id;decApply(); const m=document.querySelector('.dmain'); if(m && m.getBoundingClientRect().top<0) m.scrollIntoView({block:'start'});}
 function decKind(k){DEC.k=k;decApply();}
 function decColl(c){DEC.c=c;decApply();}
+/* registro sem coleção (fotos, dependências, lugar e tema…): o nome sai do
+   arquivo, com a data à parte */
+function revName(r){
+  const kk=String(r.kind||''), pa=/\(([^)]+)\)\s*$/.exec(kk), k=(pa?pa[1]:kk).trim(), m=/(\d{4}-\d{2}-\d{2})/.exec(r.path||'');
+  const t=k?k.charAt(0).toUpperCase()+k.slice(1):String(r.path||'').split('/').pop().replace(/\.md$/,'');
+  return t+(m?' · '+m[1].split('-').reverse().join('/'):'');
+}
 function vRevisao(){
   const ds=(D.decisions||[]).slice();
   const cnt=s=>ds.filter(d=>d.state===s).length;
@@ -1634,9 +1641,9 @@ function vRevisao(){
   <div class="dmain">${ds.map(decCard).join('')}
   <div class="dempty" id="dempty" style="display:none">Nada aqui com estes filtros.</div></div></div>
   ${(D.issues||[]).length?`<div class="panel"><p class="small" style="margin:0">${D.issues.length} referência(s) quebrada(s) nos arquivos. Peça ao Claude para resolver.</p></div>`:''}
-  <h2>Histórico de cada coleção</h2>
-  ${D.reviews.map(r=>{const t=(C(r.collection)||{}).title_pt||r.collection||'(coleção)';
-    return `<details class="panel"><summary><b>${E(t)}</b></summary><div class="prose">${r.body_html}</div></details>`;}).join('')}
+  <h2>Histórico do trabalho</h2>
+  ${D.reviews.map(r=>{const t=(C(r.collection)||{}).title_pt||r.collection||revName(r);
+    return `<details class="panel rvd"><summary><b>${E(t)}</b></summary><div class="prose">${r.body_html}</div></details>`;}).join('')}
   <div class="dtoast" id="dtoast">Resposta copiada. Cole na conversa.</div>`;
 }
 
@@ -1814,7 +1821,7 @@ function ctxBar(r, arg){
   if(r === '') return '';
   const parts = [`<a href="#/">Visão geral</a>`];
   const par = PARENT[r];
-  if(par) parts.push(`<a href="${par[0]}">${par[1]}</a>`);
+  if(par && par[0]!=='#/') parts.push(`<a href="${par[0]}">${par[1]}</a>`);
   let here = RNAME[r] || r;
   if(r==='obra')       here = wTitle(arg);
   if(r==='colecao')    here = (C(arg)||{}).title_pt || arg;
