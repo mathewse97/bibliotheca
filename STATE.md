@@ -495,6 +495,53 @@ novas já entram com essa frase.
 
 ---
 
+## Modo livraria — pendência para depois (pedido do Mathews, 2026-12-27)
+
+Não começar agora. A ordem combinada:
+
+1. Terminar as etapas do visual escuro e dourado (as cinco etapas foram
+   juntadas até 2026-12-27; falta só o que ele pedir de ajuste).
+2. Voltar à análise das listas e à criação de conversas.
+3. Só depois construir o modo livraria.
+
+O que ficou combinado:
+
+1. **Leitura do código de barras** no celular (Android, pelo navegador). A
+   biblioteca responde uma de três coisas:
+   - "é a edição escolhida";
+   - "é outra edição já avaliada", com o motivo de não ser a preferida;
+   - "esta edição não está registrada".
+2. **Registro automático de preços da Amazon** para as edições que já têm
+   link de compra.
+   - A tarefa anota o preço com a data e calcula a média dos últimos 6 meses.
+   - A página da obra mostra: "Amazon: R$ X hoje · média dos últimos 6 meses:
+     R$ Y".
+   - A consulta à Amazon é só leitura: nada de carrinho, lista ou conta.
+   - Sites externos de histórico de preço não entram.
+3. **Aviso de promoção** quando o preço cair bem abaixo da média ou chegar ao
+   menor já visto.
+   - O critério é escolha dele: perguntar antes de construir.
+   - Aparece um bloco "Em promoção" no Início.
+   - Chega uma notificação do próprio aplicativo Bibliotheca no Android, com
+     o nome e o ícone dele.
+   - A verificar: quem envia o aviso (provavelmente a mesma tarefa automática
+     dos preços).
+4. **"Vistos na livraria".** Depois de ler o código de barras, se a edição não
+   estiver registrada, o botão "Guardar para avaliar" guarda:
+   - o ISBN e a data;
+   - opcionalmente, o preço da loja;
+   - opcionalmente, uma nota ditada pelo teclado;
+   - opcionalmente, uma foto da página de créditos.
+
+   A lista chega por "Gravar na pasta" ou pelo compartilhamento do Android.
+   - Cada item é avaliado pelas regras de edição (§F), e o resultado é
+     registrado como texto.
+   - Depois disso, as fotos e os itens avaliados são apagados sozinhos do
+     celular.
+   - A biblioteca não guarda as fotos.
+
+---
+
 ## O próximo passo
 
 A migração para o GitHub está feita e o site publica pelo Actions. O cartão
