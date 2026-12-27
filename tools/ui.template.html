@@ -1050,7 +1050,7 @@ function obraHero(w){
     ${orig||w.original_language?`<div class="orig">${orig?`<i>${E(orig)}</i>`:''}${orig&&w.original_language?'<i class="sep"></i>':''}${w.original_language?`<span>${E(langPt(w.original_language))}</span>`:''}</div>`:''}
     <div class="ostage">
       <div class="ring r1"></div><div class="ring r2"></div>
-      ${src?`<img class="ocover" src="${src}" alt="Capa de ${E(p.title_as_published||t)}">`:`<div class="ocover none" aria-hidden="true"><span class="ont">${E(t)}</span><i></i><span class="ona">${E(wAuthors(id))}</span></div>`}
+      ${src?`<img class="ocover cover" src="${src}" alt="Capa de ${E(p.title_as_published||t)}">`:`<div class="ocover none" aria-hidden="true"><span class="ont">${E(t)}</span><i></i><span class="ona">${E(wAuthors(id))}</span></div>`}
       ${facts}
     </div>
   </section>`;
@@ -1968,7 +1968,7 @@ function vPubs(){
    até serem gravadas na pasta da biblioteca ou coladas na conversa.        */
 const GP_MN=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 const GP_MA=GP_MN.map(m=>m.slice(0,3));
-const GP = {year:null, plan:null, sel:null, ix:0, editing:false, hist:[], snap:null, fio:null, fioView:null, tint:{}, q:'', measure:false};
+const GP = {year:null, plan:null, sel:null, ix:0, editing:false, hist:[], snap:null, fio:null, fioView:null, q:'', measure:false};
 const gpDays = (y,m)=> new Date(y, m+1, 0).getDate();
 const gpKey = y => 'bib.plano.'+y;
 function gpLoad(){
@@ -1993,7 +1993,6 @@ function gpPub(it){
 }
 function gpTitle(it){ return it.title || wTitle(gpWorks(it)[0]); }
 function gpShort(it){ return gpTitle(it).split(':')[0]; }
-function gpLabel(it){ const t = gpShort(it); return t.length>24 ? t.slice(0,23).trimEnd()+'…' : t; }
 function gpAuthors(it){ return [...new Set(gpWorks(it).map(wAuthors))].join(', '); }
 /* Caixas: cada livro tem as próprias páginas (contains[].pages); p.pages é o total. */
 function volPages(p, wid){ const c=(p&&p.contains||[]).find(c=>c.work===wid); return c&&+c.pages||0; }
@@ -2031,25 +2030,6 @@ function gpToday(){
   if(d.getFullYear() > y) return {phase:'depois', m:12, d:0};
   return {phase:'durante', m:d.getMonth(), d:d.getDate()};
 }
-function gpTint(src, key){
-  if(!src || GP.tint[key]) return GP.tint[key] || '';
-  const im = new Image();
-  im.onload = ()=>{ try{
-    const c = document.createElement('canvas'); c.width = 24; c.height = 36;
-    const x = c.getContext('2d'); x.drawImage(im,0,0,24,36);
-    const px = x.getImageData(0,0,24,36).data; let r=0,g=0,b=0,w=0;
-    for(let i=0;i<px.length;i+=4){ const mx=Math.max(px[i],px[i+1],px[i+2]), mn=Math.min(px[i],px[i+1],px[i+2]);
-      const k = .2 + (mx? (mx-mn)/mx : 0) * mx/255; r+=px[i]*k; g+=px[i+1]*k; b+=px[i+2]*k; w+=k; }
-    GP.tint[key] = `${Math.round(r/w)},${Math.round(g/w)},${Math.round(b/w)}`;
-    const el = document.querySelector('.gp [data-tint="'+key+'"]'); if(el) gpPaintBg(el, key);
-    const tl = document.getElementById('gp-tl'); if(tl) gpTimeline();
-  }catch(e){} };
-  im.src = src; return '';
-}
-function gpPaintBg(el, key){ const t = GP.tint[key]; if(t) el.style.background = `radial-gradient(110% 130% at 0% 0%,rgba(${t},.8),rgba(${t},.12) 55%,transparent 80%)`; }
-const gpTip = (e,h)=>{ const t=document.getElementById('gp-tip'); if(!t) return; t.innerHTML=h; t.style.opacity=1;
-  t.style.left=Math.min(e.clientX+14, innerWidth-270)+'px'; t.style.top=(e.clientY+14)+'px'; };
-const gpTipOff = ()=>{ const t=document.getElementById('gp-tip'); if(t) t.style.opacity=0; };
 const gpYr = y => y<0 ? (-y)+' a.C.' : String(y);
 
 
@@ -2228,34 +2208,35 @@ document.addEventListener('keydown', e=>{
   if(e.key!=='Enter') return; const c = document.activeElement;
   if(c && c.matches && c.matches('.ccard[data-href],.cvl[data-href]')) location.hash = c.dataset.href;
 });
+const GP_LAT=['IANVARIVS','FEBRVARIVS','MARTIVS','APRILIS','MAIVS','IVNIVS','IVLIVS','AVGVSTVS','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
+const GP_ARROW=d=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="${d?'M9 5l7 7-7 7':'M15 5l-7 7 7 7'}"/></svg>`;
 function vPlano(){
   if(!gpLoad()) return `<div class="ph"><div class="eyebrow">Você</div><h1>Guia do ano</h1>
     <p class="sub">Ainda não há plano de leitura. Os planos ficam em <code>plans/&lt;ano&gt;.yaml</code>.</p></div>`;
   const ys = Object.keys(D.plans).sort();
-  return `<div class="gp">
-  <div class="gbar"><h1>Guia do ano <small>${E(GP.year)}</small></h1>
-    <div style="display:flex;gap:8px;flex-wrap:wrap">${ys.length>1?ys.map(y=>`<button class="gbtn${y===GP.year?' pri':''}" onclick="GP.year='${y}';GP.plan=null;render()">${y}</button>`).join(''):''}
-    <button class="gbtn" id="gp-editb">Editar plano</button></div></div>
+  return `<div class="gp gp2">
+  <div class="gbar2"><div class="gtl2"><h1>Guia do ano</h1>
+    <div class="gyrs" role="group" aria-label="Ano">${ys.map(y=>`<button type="button" class="${y===GP.year?'on':''}" aria-pressed="${y===GP.year}" onclick="GP.year='${y}';GP.plan=null;GP.sel=null;render()">${ROMAN(+y)}</button>`).join('')}</div></div>
+    <button type="button" class="gpill2" id="gp-editb"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>Editar plano</button></div>
   <div id="gp-local"></div>
-  <div class="gcard gedit" id="gp-edit" hidden></div>
-  <div class="gnav"><button class="garr" id="gp-prev" aria-label="Mês anterior">‹</button><div class="gstrip" id="gp-strip"></div><button class="garr" id="gp-next" aria-label="Próximo mês">›</button></div>
-  <div class="ghero" id="gp-hero"></div><div id="gp-below"></div>
-  <div class="gsec"><h2>A viagem do ano · a época de que cada livro trata</h2><div class="gcard gtl" id="gp-tl"></div></div>
-  <div class="gsec"><h2>Os fios do ano</h2><div class="gcard gfios"><div class="gchips" id="gp-chips"></div><div class="gft" id="gp-ft">Passe o mouse ou toque num fio para ver o que liga os livros.</div><div class="garcs" id="gp-arcs"></div></div></div>
-  <div class="gsec"><h2>O peso dos meses</h2><div class="gcard gpeso"><div class="gbars" id="gp-bars"></div><div class="gml" id="gp-ml"></div><div class="gpn" id="gp-pn"></div></div></div>
-  <div class="gtip" id="gp-tip"></div></div>`;
+  <div class="gedit" id="gp-edit" hidden></div>
+  <section class="ghx" id="gp-hero"></section>
+  <div id="gp-below"></div>
+  <section class="gsec2 reveal"><h2 class="osh">A coluna do ano</h2>
+    <div class="gchips2" id="gp-chips"></div><p class="gft2" id="gp-ft"></p>
+    <div class="gcolumn" id="gp-col"></div><p class="gpn2" id="gp-pn"></p></section>
+  <section class="gsec2 reveal"><h2 class="osh">A viagem do ano</h2><div class="gvia" id="gp-tl"></div></section>
+  </div>`;
 }
 function gpMount(){
-  if(!document.getElementById('gp-strip')) return;
-  const root = document.querySelector('.gp');
+  if(!document.getElementById('gp-hero')) return;
   gpAll();
-  document.getElementById('gp-prev').onclick = ()=>gpPick(((GP.sel ?? gpCurM())+11)%12);
-  document.getElementById('gp-next').onclick = ()=>gpPick(((GP.sel ?? gpCurM())+1)%12);
   document.getElementById('gp-editb').onclick = ()=>{ GP.editing = true; GP.snap = JSON.stringify(GP.plan); GP.hist = []; gpEdit(); };
 }
 function gpCurM(){ const t = gpToday(); return t.phase==='durante' ? t.m : t.phase==='antes' ? 0 : 11; }
-function gpPick(m){ GP.sel = m; GP.ix = 0; gpNav(); gpHero(); }
-function gpAll(){ gpLocal(); gpNav(); gpHero(); gpTimeline(); gpFios(); gpPeso(); gpEdit(); gpReserve(); }
+function gpPick(m){ GP.sel = m; GP.ix = 0; gpHero(); gpColumn(); gpTimeline(); }
+function gpGoTop(m){ gpPick(m); const h=document.getElementById('gp-hero'); if(h) h.scrollIntoView({behavior:'smooth', block:'start'}); }
+function gpAll(){ gpLocal(); gpHero(); gpFios(); gpTimeline(); gpEdit(); gpReserve(); }
 /* Altura reservada: o card do mês e os quadros de baixo ficam com a altura do
    maior mês do ano, para a página não pular ao trocar de mês (§18). Medido
    de novo quando a largura da janela muda. */
@@ -2269,92 +2250,132 @@ function gpReserve(){
   hero.style.minHeight = hh + 'px'; below.style.minHeight = bh + 'px';
 }
 let gpRT = null;
-window.addEventListener('resize', ()=>{ clearTimeout(gpRT); gpRT = setTimeout(()=>{ if(document.getElementById('gp-hero')) gpReserve(); }, 150); });
+window.addEventListener('resize', ()=>{ clearTimeout(gpRT); gpRT = setTimeout(()=>{ if(document.getElementById('gp-hero')){ gpReserve(); gpTimeline(); } }, 150); });
 function gpLocal(){
   const el = document.getElementById('gp-local'); if(!el) return;
   el.innerHTML = gpDirty() && !GP.editing ? `<div class="gnote"><span><b>Plano alterado neste aparelho.</b> Para ficar na biblioteca, grave na pasta ou copie e cole na conversa.</span>
     <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="gbtn pri" onclick="gpSave()">Gravar na pasta</button><button class="gbtn" onclick="gpCopy()">Copiar plano</button><button class="gbtn" onclick="gpDiscard()">Descartar</button></span></div>` : '';
 }
-function gpNav(){
-  const t = gpToday(), vm = GP.sel ?? gpCurM();
-  const st = document.getElementById('gp-strip');
-  st.innerHTML = GP_MA.map((a,i)=>{
-    const its = gpItems(i), c0 = its[0] && gpCover(its[0]), c1 = its[1] && gpCover(its[1]);
-    const cls = t.phase==='depois'||(t.phase==='durante'&&i<t.m) ? 'past' : t.phase==='durante'&&i===t.m ? 'cur' : 'fut';
-    return `<button class="gcell ${cls}${i===vm?' sel':''}" data-m="${i}" title="${E(its.map(gpTitle).join(' · ')||'mês livre')}">
-      <div class="gcw">${c1?`<img class="g2" src="${c1}" alt="">`:''}${c0?`<img src="${c0}" alt="">`:`<div class="gph" style="background:var(--surface-3)"></div>`}</div>
-      ${cls==='past'?'<span class="gok">✓</span>':''}${its.length>1?`<span class="gn">${its.length}</span>`:''}<div class="gm">${a}</div></button>`;
-  }).join('');
-  st.querySelectorAll('.gcell').forEach(c=>c.onclick=()=>gpPick(+c.dataset.m));
-  const se = st.querySelector('.gcell.sel');
-  if(se && st.scrollWidth > st.clientWidth) st.scrollLeft = se.offsetLeft - st.clientWidth/2 + se.offsetWidth/2;
-}
+function gpSpanTxt(sp){ if(!sp) return '';
+  if(sp[1]-sp[0] < 60) return 'c. '+gpYr(Math.round((sp[0]+sp[1])/2/10)*10)+(sp[0]>=0?' d.C.':'');
+  const b = sp[1] >= new Date().getFullYear()-30 ? 'hoje' : gpYr(sp[1])+(sp[1]>=0?' d.C.':'');
+  return gpYr(sp[0])+(sp[0]>=0&&sp[1]<0?' d.C.':'')+' – '+b; }
 function gpHero(){
   const t = gpToday(), vm = GP.sel ?? gpCurM(), its = gpItems(vm), isCur = t.phase==='durante' && vm===t.m;
   const hero = document.getElementById('gp-hero'), below = document.getElementById('gp-below');
-  if(!its.length){ hero.innerHTML = `<div class="gin"><div></div><div><div class="gkick">${GP_MN[vm]}</div><h3>Mês livre</h3><div class="gau">Nenhuma leitura planejada. Use “Editar plano” para acrescentar.</div></div></div>`; below.innerHTML=''; return; }
-  const it = its[Math.min(GP.ix, its.length-1)], cov = gpCover(it), key = (gpPub(it)||{}).id || gpWorks(it)[0];
-  const Pm = gpPagesM(vm), days = gpDays(+GP.year, vm), left = isCur ? days - t.d + 1 : days;
-  const ref = isCur ? Math.round(Pm*(t.d-1)/days) : 0, per = x => Math.max(0, Math.ceil((Pm-x)/left));
-  let where = '', refIn = ref, acc = 0;
-  for(const x of its){ if(ref <= acc + gpPages(x)){ refIn = ref - acc; if(its.length>1) where = ` de <i>${E(gpShort(x))}</i>`; break; } acc += gpPages(x); }
-  const opts = [0, Math.round(ref/2/10)*10, Math.min(Pm, ref + Math.round(Pm*.15))].filter((x,i,a)=>x!==ref && a.indexOf(x)===i);
-  const mult = its.length>1, lbl = x => x===0 ? 'estaca zero' : (mult ? x+' p. no mês' : 'p. '+x);
-  const kick = isCur ? 'Este mês' : t.phase==='antes' ? 'O plano começa aqui' : (t.phase==='depois'||vm<t.m) ? 'Mês passado' : 'Mês futuro';
-  const ler = gpLer(it), w0 = gpWorks(it)[0];
-  let mk;
-  if(isCur && Pm) mk = `<div class="gmk"><div class="gl1"><span>Hoje, no ritmo do mês</span><span>referência: <b>página ${mult?refIn:ref}</b>${where}</span></div>
-    <div class="gbk"><i style="width:${ref/Pm*100}%"></i><s style="left:${ref/Pm*100}%"></s></div>
-    <div class="gch"><span>Em dia: <b>${per(ref)} p./dia</b></span>${opts.map(x=>`<span>${x<ref?'Na':'Se já leu'} ${lbl(x)}: <b>${per(x)} p./dia</b></span>`).join('')}<span>${left} dia${left>1?'s':''} restantes</span></div></div>`;
-  else if(Pm) mk = `<div class="gmk"><div class="gch">${t.phase==='antes'&&vm===0?`<span>Começa em 1º de janeiro · faltam <b>${t.left} dias</b></span>`:''}<span>${days} dias · ${Pm} páginas</span><span>≈ <b>${Math.ceil(Pm/days)} p./dia</b></span></div></div>`;
-  else mk = `<div class="gmk"><div class="gch"><span>Número de páginas ainda não registrado</span></div></div>`;
-  hero.innerHTML = `<div class="gbg" data-tint="${E(key)}"></div><div class="gin"><div>${cov?`<img class="gcv cover" src="${cov}" alt="Capa de ${E(gpTitle(it))}" title="Ver a capa em tela cheia">`:`<div class="gcvph">${E(gpTitle(it))}</div>`}</div><div>
-    <div class="gkick">${kick} · ${GP_MN[vm]}<span class="gpill">${E(gpColl(it))}</span></div>
-    ${mult?`<div class="gtabs">${its.map((x,k)=>`<button class="gtab${k===GP.ix?' on':''}" data-k="${k}">${E(gpShort(x))}</button>`).join('')}</div>`:''}
-    <h3><a href="#/obra/${E(w0)}" data-gpw="${E(w0)}" data-gpp="${E((gpPub(it)||{}).id||'')}">${E(gpTitle(it))}</a></h3><div class="gau">${E(gpAuthors(it))}${gpPages(it)?` · ${gpPages(it)} páginas`:''}</div>
-    ${mk}${ler.q?`<div class="gq">${ler.q}</div>`:''}</div></div>`;
-  gpTint(cov, key); gpPaintBg(hero.querySelector('.gbg'), key);
-  hero.querySelectorAll('.gtab').forEach(b=>b.onclick=()=>{ GP.ix = +b.dataset.k; gpHero(); });
-  const card = (h, x, empty)=>{
-    if(!x) return `<div class="gcard"><h4>${h}</h4><div class="gempty">${empty}</div></div>`;
+  const days = gpDays(+GP.year, vm), nxt = vm<11 ? gpItems(vm+1) : [], fact = (cls,k,v,sub)=>v?`<div class="ofact ${cls}"><span class="dot"></span><div><div class="ol">${k}</div><div class="ov">${v}</div>${sub?`<div class="os">${sub}</div>`:''}</div></div>`:'';
+  const nav = `<button type="button" class="garr2 l" id="gp-prev" aria-label="Mês anterior">${GP_ARROW(0)}</button><button type="button" class="garr2 r" id="gp-next" aria-label="Próximo mês">${GP_ARROW(1)}</button>`;
+  const head = `<div class="glat" aria-hidden="true">${GP_LAT[vm]}</div>`;
+  let it = null, stage, title, extra = '';
+  if(!its.length){
+    const n = nxt[0], long = n && gpPagesM(vm+1) > 500;
+    stage = `<div class="ocover none gfree"><span class="ont">Mês livre</span></div>`;
+    title = `<div class="gtt">Mês livre</div><div class="gby">${long?`Comece ${E(gpShort(n))}, de ${GP_MN[vm+1]}`:GP_MN[vm]}</div>`;
+  } else {
+    it = its[Math.min(GP.ix, its.length-1)];
+    const cov = gpCover(it), w0 = gpWorks(it)[0], Pm = gpPagesM(vm), pg = gpPages(it);
+    const left = isCur ? days - t.d + 1 : days, ref = isCur ? Math.round(Pm*(t.d-1)/days) : 0;
+    let refIn = ref, where = '', acc = 0;
+    for(const x of its){ if(ref <= acc + gpPages(x)){ refIn = ref - acc; if(its.length>1) where = ` de ${E(gpShort(x))}`; break; } acc += gpPages(x); }
+    const marco = !Pm ? ['',''] : isCur ? [`Página ${refIn}`, `${where?where.slice(4)+' · ':''}em dia: ${Math.max(0,Math.ceil((Pm-ref)/left))} p./dia · ${left} dia${left>1?'s':''}`]
+      : (t.phase==='antes' && vm===0) ? [`Faltam ${t.left} dias`, 'Começa em 1º de janeiro']
+      : (t.phase==='depois' || (t.phase==='durante' && vm<t.m)) ? ['Mês passado', ''] : ['Mês futuro', `Começa em 1º de ${GP_MN[vm]}`];
+    stage = `${cov?`<img class="ocover cover" src="${cov}" alt="Capa de ${E(gpTitle(it))}">`:`<div class="ocover none"><span class="ont">${E(gpTitle(it))}</span><i></i><span class="ona">${E(gpAuthors(it))}</span></div>`}
+      ${fact('f1','Coleção',E(gpColl(it)))}
+      ${fact('f2','Páginas',pg?String(pg):'', Pm?`${Math.ceil(Pm/days)} por dia${its.length>1?` · ${its.length} leituras no mês`:''}`:'')}
+      ${fact('f3','Época',E(gpSpanTxt(gpSpan(it))),'de que o livro trata')}
+      ${fact('f4','Marco do dia',marco[0],marco[1])}`;
+    title = `<div class="gtt"><a href="#/obra/${E(w0)}" data-gpp="${E((gpPub(it)||{}).id||'')}">${E(gpTitle(it))}</a></div><div class="gby">${E(gpAuthors(it))}</div>
+      ${its.length>1?`<div class="gtabs2" role="tablist">${its.map((x,k)=>`<button type="button" role="tab" aria-selected="${k===GP.ix}" class="${k===GP.ix?'on':''}" data-k="${k}">${E(gpShort(x))}</button>`).join('')}</div>`:''}`;
+  }
+  hero.innerHTML = `${head}${nav}<div class="ostage gstage"><div class="ring r1"></div><div class="ring r2"></div>${stage}</div><div class="gtitle">${title}</div>`;
+  hero.querySelector('#gp-prev').onclick = ()=>gpPick((vm+11)%12);
+  hero.querySelector('#gp-next').onclick = ()=>gpPick((vm+1)%12);
+  hero.querySelectorAll('.gtabs2 button').forEach(b=>b.onclick=()=>{ GP.ix = +b.dataset.k; gpHero(); });
+  const side = (h, x, empty)=>{
+    if(!x) return `<div class="gside2"><div class="ol">${h}</div><div class="gs2 muted">${empty}</div></div>`;
     const tt = x.text || (x.work ? wTitle(x.work) : '');
-    return `<div class="gcard"><h4>${h}</h4><div class="gt">${x.work?`<a href="#/obra/${E(x.work)}" data-gpw="${E(x.work)}">${E(tt)}</a>`:E(tt)}</div>${x.note?`<div class="gs">${E(x.note)}</div>`:''}</div>`;
+    return `<div class="gside2"><div class="ol">${h}</div>${x.work?`<a class="gst" href="#/obra/${E(x.work)}">${E(tt)}</a>`:`<div class="gst">${E(tt)}</div>`}${x.note?`<div class="gs2">${E(x.note)}</div>`:''}</div>`;
   };
+  const ler = it ? gpLer(it) : {}, q = ler.q || ler.centro || '';
   let nx = '';
-  if(((isCur && left<=7) || GP.measure) && vm<11 && gpItems(vm+1).length){ const n = gpItems(vm+1)[0], pn = gpPagesM(vm+1);
-    nx = `<div class="gnext">${gpCover(n)?`<img src="${gpCover(n)}" alt="">`:''}<div><b>Em ${GP_MN[vm+1]}:</b> ${E(gpTitle(n))}${pn?` · ${pn} páginas`:''}${pn>500?' · <span style="color:var(--flag)">é longo; vale começar já</span>':''}</div></div>`; }
-  below.innerHTML = `<div class="gtrio">${card('Antes de ler', it.before, 'Nada: pode começar direto.')}
-    <div class="gcard"><h4>Como ler</h4>${ler.centro?`<div class="glbl" style="margin-top:0">Onde está o centro</div><div class="gs">${ler.centro}</div>`:''}${ler.postura?`<div class="glbl">Postura</div><div class="gs">${ler.postura}</div>`:''}${!ler.centro&&!ler.postura?'<div class="gempty">A página da obra ainda não tem “Como ler”.</div>':''}</div>
-    ${card('Depois de ler', it.after, 'Por enquanto, nada na biblioteca continua este livro.')}</div>${nx}`;
+  if(nxt.length){ const n = nxt[0], pn = gpPagesM(vm+1), cv = gpCover(n);
+    nx = `<div class="gnext2"><button type="button" onclick="gpPick(${vm+1})">${cv?`<img src="${cv}" alt="">`:'<span class="gph2"></span>'}
+      <span class="gnx"><span class="ol">A seguir · ${GP_MN[vm+1]}</span><span class="gnt">${E(nxt.map(gpShort).join(' · '))}</span><span class="gna">${E(nxt.map(gpAuthors).join(' · '))}${pn?` · ${pn} páginas`:''}</span></span>
+      ${pn>500?'<span class="glong">Livro longo: comece antes</span>':''}</button></div>`; }
+  below.innerHTML = it ? `<section class="gtrio2">${side('Antes de ler', it.before, 'Pode começar direto.')}
+    <p class="gq2">${q}</p>
+    ${side('Depois de ler', it.after, 'Por enquanto, nada na biblioteca continua este livro.')}</section>${nx}` : nx;
 }
+function gpColumn(){
+  const el = document.getElementById('gp-col'); if(!el) return;
+  const t = gpToday(), vm = GP.sel ?? gpCurM(), th = (GP.threads||[])[GP.fioView ?? GP.fio], tm = th ? th.months.map(m=>m-1) : [];
+  const mx = Math.max(...GP_MA.map((_,i)=>gpPagesM(i)), 1);
+  el.innerHTML = `<div class="gcap top"><i></i><i></i><span>${ROMAN(+GP.year)}</span></div>` + GP_MN.map((mn,i)=>{
+    const its = gpItems(i), Pm = gpPagesM(i), cv = its[0] && gpCover(its[0]), L = i%2===0;
+    const inT = tm.includes(i), cur = t.phase==='durante' && i===t.m, past = t.phase==='depois'||(t.phase==='durante'&&i<t.m);
+    const cls = [L?'l':'r', i===vm?'sel':'', inT?'in':'', th&&!inT&&i!==vm?'dim':'', cur?'cur':'', past?'past':''].join(' ');
+    const card = `<button type="button" class="gccard" onclick="gpGoTop(${i})">${cv?`<img src="${cv}" alt="">`:'<span class="gph2"></span>'}
+      <span class="gcx"><span class="ol">${mn}</span><span class="gct">${its.length?E(its.map(gpShort).join(' · ')):'Mês livre'}</span>
+      <span class="gca">${its.length?E([...new Set(its.map(gpAuthors))].join(' · '))+(Pm?` · ${Pm} páginas`:''):''}</span></span></button>`;
+    const bar = `<span class="gbar3"><i style="width:${Pm/mx*100}%"></i>${Pm?`<b>${Pm} p</b>`:''}</span>`;
+    return `<div class="gcr ${cls}" style="--d:${inT?tm.indexOf(i)*120:0}ms">${L?card:bar}<span class="gdia"><i></i><b>${ROMAN(i+1)}</b></span>${L?bar:card}</div>`;
+  }).join('') + `<div class="gcap bot"><i></i><i></i></div>`;
+  const tot = GP_MA.reduce((s,_,i)=>s+gpPagesM(i),0);
+  document.getElementById('gp-pn').innerHTML = tot ? `<b>${tot.toLocaleString('pt-BR')}</b> páginas no ano<i class="sep"></i><b>${Math.round(tot/365)}</b> por dia` : '';
+}
+function gpFios(){
+  const th = GP.threads = gpThreads(), ch = document.getElementById('gp-chips'); if(!ch) return;
+  const KN = {lugar:'Lugares', tema:'Temas', dialogo:'Diálogos'}; let last = null, html = '';
+  th.forEach((f,i)=>{ if(f.kind!==last){ html += `<span class="gkind2">${KN[f.kind]}</span>`; last = f.kind; }
+    html += `<button type="button" class="gchip2" data-i="${i}">${E(f.name)}</button>`; });
+  ch.innerHTML = html;
+  const ft = document.getElementById('gp-ft');
+  const show = i => { GP.fioView = i; ft.textContent = i===null||i===undefined ? '' : (th[i].text||'');
+    ch.querySelectorAll('.gchip2').forEach(z=>{ z.classList.toggle('on', +z.dataset.i===GP.fio); z.setAttribute('aria-pressed', +z.dataset.i===GP.fio); });
+    gpColumn(); gpTimeline(); };
+  ch.querySelectorAll('.gchip2').forEach(c=>{ const i = +c.dataset.i;
+    c.onmouseenter = ()=>show(i); c.onmouseleave = ()=>show(GP.fio);
+    c.onclick = ()=>{ GP.fio = GP.fio===i ? null : i; show(GP.fio); }; });
+  ft.style.minHeight = ''; let mh = 0;
+  th.forEach(x=>{ ft.textContent = x.text||''; mh = Math.max(mh, ft.offsetHeight); });
+  ft.style.minHeight = mh + 'px';
+  if(GP.fio!==null && GP.fio>=th.length) GP.fio = null;
+  show(GP.fio);
+}
+/* A viagem do ano: a época de que cada livro trata, num eixo só. O eixo vai
+   do meio do livro mais antigo ao do mais recente; um livro que avança até
+   hoje ganha a seta no fim. */
+const GP_ERAS=[[-3000,-1200,'Idade do Bronze'],[-1200,-800,'Idade do Ferro'],[-800,-480,'Grécia arcaica'],[-480,-323,'Clássica'],[-323,-31,'Helenística'],[-31,476,'Roma imperial'],[476,1000,'Alta Idade Média'],[1000,1453,'Baixa Idade Média'],[1453,1789,'Idade Moderna'],[1789,2100,'Contemporânea']];
 function gpTimeline(){
   const el = document.getElementById('gp-tl'); if(!el) return;
-  const t = gpToday(), cm = gpCurM(), all = [];
-  GP_MA.forEach((_,i)=>gpItems(i).forEach(it=>{ const sp = gpSpan(it); if(sp) all.push([it,i,sp]); }));
-  if(!all.length){ el.innerHTML = '<div class="gempty" style="padding:8px">As obras do plano ainda não têm a época registrada.</div>'; return; }
-  const X0=-800, X1=2050, Wd=1000, L=175, R=16, rh=24, top=34, H=top+all.length*rh+8, x = y => L+(y-X0)/(X1-X0)*(Wd-L-R);
-  let s = `<svg viewBox="0 0 ${Wd} ${H}" role="img" aria-label="Época de que cada livro do plano trata">`;
-  [[-800,476,'Antiguidade'],[476,1453,'Idade Média'],[1453,1789,'Moderna'],[1789,2050,'Contemp.']].forEach(([a,c,n],k)=>{
-    s += `<rect x="${x(a)}" y="${top-8}" width="${x(c)-x(a)}" height="${H-top+8}" fill="${k%2?'transparent':'color-mix(in srgb,var(--ink) 4%,transparent)'}"/><text x="${(x(a)+x(c))/2}" y="${H-4}" text-anchor="middle" font-size="10" fill="var(--ink-faint)" letter-spacing="1">${n.toUpperCase()}</text>`; });
-  [-800,-400,0,400,800,1200,1600,2000].forEach(v=>{ s += `<line x1="${x(v)}" x2="${x(v)}" y1="${top-8}" y2="${H-16}" stroke="var(--rule)" stroke-dasharray="2 4"/><text x="${x(v)}" y="${top-16}" fill="var(--ink-faint)" font-size="11" text-anchor="middle">${gpYr(v)}</text>`; });
-  all.sort((a,b)=>a[2][0]-b[2][0]).forEach(([it,i,sp],r)=>{
-    const yy = top+r*rh+rh/2, cu = t.phase==='durante'&&i===t.m, past = t.phase==='depois'||(t.phase==='durante'&&i<t.m);
-    const key = (gpPub(it)||{}).id||gpWorks(it)[0], tn = GP.tint[key], col = tn?`rgb(${tn})`:'var(--accent)', op = cu?1:past?.9:.55;
-    const x1 = x(sp[0]), x2 = x(sp[1]), lt = sp[0]===sp[1] ? gpYr(sp[0]) : gpYr(sp[0])+' – '+gpYr(sp[1]);
-    s += `<g class="grow" data-m="${i}" data-h="${encodeURIComponent(`<b>${E(gpTitle(it))}</b><br>${GP_MN[i]} · ${lt}`)}"><text class="glab" x="${L-12}" y="${yy+4}" text-anchor="end" font-size="12" fill="${cu?'var(--ink)':'var(--ink-soft)'}" font-weight="${cu?700:400}">${GP_MA[i]} · ${E(gpLabel(it))}</text>`;
-    s += x2-x1<7 ? `<circle cx="${x1}" cy="${yy}" r="${cu?7:5.5}" fill="${col}" opacity="${op}" ${cu?'stroke="var(--accent)" stroke-width="2.5"':''}/>`
-                 : `<rect x="${x1}" y="${yy-(cu?6:4.5)}" width="${x2-x1}" height="${cu?12:9}" rx="4.5" fill="${col}" opacity="${op}" ${cu?'stroke="var(--accent)" stroke-width="2"':''}/>`;
-    s += '</g>'; gpTint(gpCover(it), key);
-  });
-  el.innerHTML = s + '</svg>';
-  el.querySelectorAll('.grow').forEach(g=>{ g.onmousemove = e=>gpTip(e, decodeURIComponent(g.dataset.h)); g.onmouseleave = gpTipOff;
-    g.onclick = ()=>{ gpPick(+g.dataset.m); document.getElementById('gp-strip').scrollIntoView({behavior:'smooth', block:'nearest'}); }; });
+  const vm = GP.sel ?? gpCurM(), th = (GP.threads||[])[GP.fioView ?? GP.fio], tm = th ? th.months.map(m=>m-1) : [];
+  const all = []; GP_MA.forEach((_,i)=>gpItems(i).forEach(it=>{ const sp = gpSpan(it); if(sp) all.push({it,i,sp,mid:(sp[0]+sp[1])/2}); }));
+  if(!all.length){ el.innerHTML = ''; el.closest('.gsec2').hidden = true; return; }
+  el.closest('.gsec2').hidden = false;
+  const mids = all.map(a=>a.mid), span0 = Math.max(400, Math.max(...mids)-Math.min(...mids));
+  const lo = Math.min(...mids)-span0*.08, hi = Math.max(...mids)+span0*.08, X = y => (Math.max(lo,Math.min(hi,y))-lo)/(hi-lo)*100;
+  const today = all.some(a=>a.sp[1] > hi);
+  const eras = GP_ERAS.filter(([a,b])=>b>lo && a<hi).map(([a,b,n])=>`<div class="gera" style="left:${X(a)}%;width:${X(b)-X(a)}%">${X(b)-X(a)>=7?`<span>${n}</span>`:''}</div>`).join('');
+  const step = [50,100,200,250,500,1000].find(s=>(hi-lo)/s<=6)||1000, ticks = [];
+  for(let v=Math.ceil(lo/step)*step; v<=hi; v+=step) ticks.push(v);
+  const sel = all.find(a=>a.i===vm);
+  const band = sel ? `<div class="gband2" style="left:${X(sel.sp[0])}%;width:${Math.max(.6,X(sel.sp[1])-X(sel.sp[0]))}%"></div>` : '';
+  /* cada capa vai para a primeira das quatro faixas (acima perto, abaixo
+     perto, acima longe, abaixo longe) onde não encosta na anterior */
+  const Wpx = Math.max(280, el.clientWidth - 52), gap = innerWidth<=900 ? 40 : 52, last = [-1e9,-1e9,-1e9,-1e9], SL = [['up',0],['dn',0],['up',1],['dn',1]];
+  const pins = all.sort((a,b)=>a.mid-b.mid).map(a=>{ const px = X(a.mid)/100*Wpx;
+    let k = last.findIndex(v=>px - v >= gap); if(k<0) k = last.indexOf(Math.min(...last)); last[k] = px;
+    const [side,lvl] = SL[k], up = side==='up', cv = gpCover(a.it);
+    return `<button type="button" class="gpin ${up?'up':'dn'} l${lvl}${a.i===vm?' sel':''}${th&&!tm.includes(a.i)&&a.i!==vm?' dim':''}" style="left:${X(a.mid)}%" onclick="gpGoTop(${a.i})" aria-label="${E(GP_MN[a.i]+': '+gpTitle(a.it))}">
+      <i class="stem"></i>${cv?`<img src="${cv}" alt="">`:'<span class="gph2"></span>'}<span class="gpm">${GP_MA[a.i]}</span></button>`; }).join('');
+  el.innerHTML = `<div class="gax"><div class="gline"></div>${band}${eras}${pins}${today?'<span class="gtoday">→ hoje</span>':''}</div>
+    <div class="gticks">${ticks.map(v=>`<span style="left:${X(v)}%">${v<0?-v:v} <small>${v<0?'a.C.':'d.C.'}</small></span>`).join('')}</div>`;
 }
 /* Fios do ano: saem das marcas de lugar e tema das obras e das relações entre
    elas (config/lugar-tema.yaml; cartão d-reg-lugar-tema, 2026-11-03). Um fio só
    existe quando liga obras de pelo menos dois meses. A frase vem de
    thread_notes do plano, se houver; senão, a página escreve a lista. */
-const GP_FIO=['#E0A458','#B79BE0','#6FBE93','#5B8DEF','#D86F6F','#7FC6D4','#C9B458','#E08AB8','#9CC46B','#F0866B','#8E9AF2','#5FC4B0'];
 function gpThreads(){
   const lt = D.lugar_tema||{}, PL = lt.places||{}, TH = lt.themes||{}, GR = lt.theme_groups||{}, MG = lt.thread_merge||{}, GEN = new Set(lt.thread_genre_themes||[]), MAXM = lt.thread_max_months||12, skip = new Set(lt.no_thread_places||[]);
   const notes = (D.plans[GP.year]||{}).thread_notes||{}, by = {}, wm = {};
@@ -2379,51 +2400,6 @@ function gpThreads(){
   list.sort((a,b)=>ko[a.kind]-ko[b.kind] || (a.kind==='tema' ? gOrder.indexOf(a.group)-gOrder.indexOf(b.group) : 0) || b.months.length-a.months.length || a.name.localeCompare(b.name,'pt'));
   return list;
 }
-function gpFios(){
-  const th = GP.threads = gpThreads(), ch = document.getElementById('gp-chips');
-  const KN = {lugar:'Lugares', tema:'Temas', dialogo:'Diálogos'}; let last = null, html = '';
-  th.forEach((f,i)=>{ if(f.kind!==last){ html += `<span class="gkind">${KN[f.kind]}</span>`; last = f.kind; }
-    html += `<button class="gchip${GP.fio===i?' on':''}" data-i="${i}"><i style="background:${GP_FIO[i%GP_FIO.length]}"></i>${E(f.name)}</button>`; });
-  ch.innerHTML = html || '<span class="gempty">Nenhum fio: as obras do plano ainda não têm lugar nem tema em comum.</span>';
-  const ft = document.getElementById('gp-ft'), base = 'Passe o mouse ou toque num fio para ver o que liga os livros.';
-  const show = i => { GP.fioView = i; ft.textContent = i===null ? base : (th[i].text||''); ch.querySelectorAll('.gchip').forEach(z=>z.classList.toggle('on', +z.dataset.i===GP.fio)); gpArcs(); };
-  ch.querySelectorAll('.gchip').forEach(c=>{ const i = +c.dataset.i;
-    c.onmouseenter = ()=>show(i);
-    c.onmouseleave = ()=>show(GP.fio);
-    c.onclick = ()=>{ GP.fio = GP.fio===i ? null : i; show(GP.fio===null ? null : i); }; });
-  ft.style.minHeight = ''; let mh = 0;
-  [base, ...th.map(t=>t.text||'')].forEach(x=>{ ft.textContent = x; mh = Math.max(mh, ft.offsetHeight); });
-  ft.style.minHeight = mh + 'px';
-  if(GP.fio!==null && GP.fio>=th.length) GP.fio = null;
-  show(GP.fio);
-}
-function gpArcs(){
-  const th = GP.threads||[], t = gpToday(), cm = t.phase==='durante'?t.m:-1, AW=1000, base=170, nx = i=>40+i*(AW-80)/11;
-  let a = `<svg viewBox="0 0 ${AW} 220" role="img" aria-label="Meses que conversam entre si">`;
-  const act = GP.fioView ?? GP.fio;
-  th.forEach((f,fi)=>{ const ms = (f.months||[]).map(m=>m-1).sort((p,q)=>p-q), on = act===null||act===undefined||act===fi, c = GP_FIO[fi%GP_FIO.length];
-    for(let k=0;k<ms.length-1;k++){ const x1=nx(ms[k]), x2=nx(ms[k+1]), h=Math.min(140,(x2-x1)*.5+14+(fi%8)*3);
-      a += `<path d="M${x1},${base-26} C${x1},${base-26-h} ${x2},${base-26-h} ${x2},${base-26}" fill="none" stroke="${c}" stroke-width="${act===fi?4:2.2}" stroke-linecap="round" opacity="${on?(act===null||act===undefined?.55:.95):.08}"/>`; } });
-  GP_MA.forEach((m,i)=>{ const it = gpItems(i)[0], cv = it && gpCover(it), past = t.phase==='depois'||(t.phase==='durante'&&i<t.m);
-    a += `<g class="grow" data-m="${i}"><clipPath id="gpc${i}"><circle cx="${nx(i)}" cy="${base}" r="22"/></clipPath>${cv?`<image href="${cv}" x="${nx(i)-22}" y="${base-33}" width="44" height="66" clip-path="url(#gpc${i})" preserveAspectRatio="xMidYMid slice" opacity="${past||i===cm?1:.55}"/>`:`<circle cx="${nx(i)}" cy="${base}" r="22" fill="var(--surface-3)"/>`}<circle cx="${nx(i)}" cy="${base}" r="22" fill="none" stroke="${i===cm?'var(--accent)':'var(--rule)'}" stroke-width="${i===cm?3:1.5}"/><text x="${nx(i)}" y="${base+40}" text-anchor="middle" font-size="12" fill="${i===cm?'var(--accent)':'var(--ink-soft)'}" font-weight="${i===cm?700:400}">${m}</text></g>`; });
-  const el = document.getElementById('gp-arcs'); el.innerHTML = a + '</svg>';
-  el.querySelectorAll('.grow').forEach(g=>g.onclick = ()=>{ gpPick(+g.dataset.m); document.getElementById('gp-strip').scrollIntoView({behavior:'smooth', block:'nearest'}); });
-}
-function gpPeso(){
-  const t = gpToday(), mx = Math.max(...GP_MA.map((_,i)=>gpPagesM(i)), 1), el = document.getElementById('gp-bars');
-  el.innerHTML = GP_MA.map((_,i)=>{ const Pm = gpPagesM(i), its = gpItems(i);
-    const cls = t.phase==='depois'||(t.phase==='durante'&&i<t.m) ? 'past' : t.phase==='durante'&&i===t.m ? 'cur' : '';
-    return `<div class="gbc ${cls}" data-m="${i}" data-h="${encodeURIComponent(`<b>${GP_MN[i]}</b> · ${Pm} páginas<br>${its.map(x=>E(gpTitle(x))+(gpPages(x)?' ('+gpPages(x)+')':'')).join('<br>')}`)}">
-      <div class="gv" style="bottom:calc(${Pm/mx*100}% + 4px)">${Pm||''}</div>${Pm>500?`<div class="gfl" style="bottom:calc(${Pm/mx*100}% + 20px)">⚑</div>`:''}
-      ${its.map(x=>`<div class="gbs" style="height:${gpPages(x)/mx*100}%"></div>`).join('')}</div>`; }).join('');
-  el.querySelectorAll('.gbc').forEach(c=>{ c.onmousemove = e=>gpTip(e, decodeURIComponent(c.dataset.h)); c.onmouseleave = gpTipOff;
-    c.onclick = ()=>{ gpPick(+c.dataset.m); document.getElementById('gp-strip').scrollIntoView({behavior:'smooth', block:'nearest'}); }; });
-  const cm = t.phase==='durante'?t.m:-1;
-  document.getElementById('gp-ml').innerHTML = GP_MA.map((m,i)=>`<div style="${i===cm?'color:var(--accent);font-weight:700':''}">${m}</div>`).join('');
-  const tot = GP_MA.reduce((s,_,i)=>s+gpPagesM(i),0), hv = GP_MA.map((_,i)=>i).filter(i=>gpPagesM(i)>500);
-  document.getElementById('gp-pn').innerHTML = `Total do ano: <b>${tot.toLocaleString('pt-BR')}</b> páginas · média de <b>${Math.round(tot/365)}</b> por dia.`
-    + hv.map(i=>` <span style="color:var(--flag)">⚑ ${GP_MN[i]} tem ${gpPagesM(i)} páginas; vale começar na segunda metade de ${GP_MN[(i+11)%12]}.</span>`).join('');
-}
 function gpPush(){ GP.hist.push(JSON.stringify(GP.plan)); }
 function gpEdit(){
   const box = document.getElementById('gp-edit'), btn = document.getElementById('gp-editb'); if(!box) return;
@@ -2432,7 +2408,7 @@ function gpEdit(){
   const q = norm(GP.q), inPlan = new Set(GP_MA.flatMap((_,i)=>gpItems(i).flatMap(gpWorks)));
   const cat = Object.values(D.works).filter(w=>!inPlan.has(w.id) && (!q || norm(wTitle(w.id)+' '+wAuthors(w.id)).includes(q)))
     .sort((a,b)=>wTitle(a.id).localeCompare(wTitle(b.id),'pt')).slice(0,40);
-  box.innerHTML = `<div class="gebar"><span class="msg">Arraste obras entre os meses ou do catálogo para um mês; no celular, use o seletor de mês. Um mês pode ter mais de uma obra.</span>
+  box.innerHTML = `<div class="gebar"><span class="msg">Editando o plano de ${E(GP.year)}</span>
     <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="gbtn" id="gp-undo"${GP.hist.length?'':' disabled'}>↶ Desfazer</button><button class="gbtn" id="gp-cancel">Cancelar alterações</button><button class="gbtn pri" id="gp-done">Concluir</button></span></div>
     <div class="gegrid"><div class="gmonths">${GP_MN.map((m,i)=>`<div class="gmz" data-m="${i}"><h5>${m}${gpPagesM(i)?' · '+gpPagesM(i)+' p.':''}</h5>${gpItems(i).map((it,k)=>{const cv=gpCover(it);
       return `<div class="git" draggable="true" data-m="${i}" data-k="${k}">${cv?`<img src="${cv}" alt="">`:'<span class="gph"></span>'}<span>${E(gpShort(it))}</span>

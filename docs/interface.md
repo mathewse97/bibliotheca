@@ -66,7 +66,7 @@ Cada componente é uma função no template mais as classes no arquivo de estilo
 | Painel lateral | `railObra`, `railColecao`, `railHome` | `.rail`, `.rcard` |
 | Trilha e Voltar | `ctxBar` | `.ctx`, `.back`, `.crumb` |
 | Menu e barra do celular | `nav`, `tabbar` | `.side`, `.tabbar` |
-| Guia do ano | `vPlano`, `gp*` | `.gp*` |
+| Guia do ano (proposta C) | `vPlano`, `gpHero`, `gpColumn`, `gpFios`, `gpTimeline`, `gpEdit` | `.gp2`, `.ghx`, `.gtrio2`, `.gcolumn`, `.gvia` |
 | Início (visual escuro e dourado) | `vHome`, `bustCard` | `.hhero`, `.bgrid`, `.bcard` |
 | Alto da coleção e nichos | `collHero`, `collNichos` | `.chero`, `.cinfo`, `.nichos`, `.nicho` |
 | Galeria dos movimentos | `galOpen`, `galRender`, `galSlide`, `galRuler` | `.gal`, `.gsala`, `.gobra`, `.gruler` |

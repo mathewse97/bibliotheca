@@ -426,6 +426,23 @@ Página `#/plano`, no menu "Você". Mostra o plano de leitura de um ano, lido de
   clicar no título do mês ou nas obras de "Antes" e "Depois" abre o card da
   obra, com a edição do plano, sem sair do Guia. A capa do mês e a do card
   abrem em tela cheia. Um fio clicado de novo é desmarcado.
+- **Visual escuro e dourado (proposta C, 2026-12-27; §22):**
+  - **O alto:** o nome do mês em latim ao fundo, com setas ao lado. A capa
+    fica no centro entre elipses, e em volta ficam coleção, páginas (com
+    páginas por dia), época e o marco do dia (página de referência e ritmo).
+    O marco do dia substitui a barra e as etiquetas de conta pronta.
+  - **Logo abaixo:** "Antes de ler", a pergunta da obra e "Depois de ler".
+    O livro do mês seguinte aparece sempre, com aviso quando passa de 500
+    páginas.
+  - **A coluna do ano** substitui a faixa dos meses, os arcos dos fios e o
+    peso dos meses:
+    - os doze meses num eixo vertical, com cartões alternados;
+    - em cada mês, uma linha do tamanho do mês em páginas;
+    - os fios viram botões acima da coluna e acendem os meses ligados;
+    - o total do ano fica no pé.
+  - **A viagem do ano** vira um eixo horizontal com as capas. Livro que chega
+    a hoje ganha a seta "→ hoje".
+  - **Editar plano** continua igual no funcionamento, no visual novo.
 
 ## 17 · Escolha dele abaixo da recomendada — 2026-11-02
 
@@ -595,6 +612,7 @@ e pelo Início.
       dele.
   - **A lista completa continua abaixo dos nichos,** com os boxes, os selos e o
     estado de leitura.
+- **Guia do ano** (etapa 4, 2026-12-27): proposta C; detalhes no §16.
 - **Obra** (etapa 3, 2026-12-26):
   - **No alto,** o caminho (coleção e movimento), o título, o título original
     em itálico e a língua.
