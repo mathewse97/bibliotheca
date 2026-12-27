@@ -70,6 +70,7 @@ Cada componente é uma função no template mais as classes no arquivo de estilo
 | Início (visual escuro e dourado) | `vHome`, `bustCard` | `.hhero`, `.bgrid`, `.bcard` |
 | Alto da coleção e nichos | `collHero`, `collNichos` | `.chero`, `.cinfo`, `.nichos`, `.nicho` |
 | Galeria dos movimentos | `galOpen`, `galRender`, `galSlide`, `galRuler` | `.gal`, `.gsala`, `.gobra`, `.gruler` |
+| Página da obra (alto, leitura, relações) | `obraHero`, `obraLer`, `lerItens`, `obraRels` | `.ohero`, `.ostage`, `.ofact`, `.oread`, `.orels` |
 
 **Visual escuro e dourado (2026-12-26):** a última camada de `tools/ui.styles.css` redefine as variáveis e acrescenta o Início, o alto da coleção, os nichos e a galeria (`config/interface-rules.md` §22).
 
