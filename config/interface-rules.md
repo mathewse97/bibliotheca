@@ -613,6 +613,19 @@ e pelo Início.
   - **A lista completa continua abaixo dos nichos,** com os boxes, os selos e o
     estado de leitura.
 - **Guia do ano** (etapa 4, 2026-12-27): proposta C; detalhes no §16.
+- **Outras telas** (etapa 5, 2026-12-27):
+  - **Cabeçalho comum** (`pageHead`) em Catálogo, Coleções, Conversas,
+    Autores, Publicações, Leitura e acervo, Estado pessoal, Decisões e Busca:
+    seção em dourado, título grande, filete com losango e as contagens. As
+    frases explicativas debaixo dos títulos saíram (§4).
+  - **Títulos de seção** nas versaletes douradas das outras páginas.
+  - **Listas** sem caixa, só com filetes.
+  - **Coleções:** usa a grade de esculturas do Início.
+  - **Autor:** as obras em capas, com data e coleção.
+  - **Edição:** capa grande ao lado dos dados.
+  - **Conversas:** cartões com borda fina.
+  - **Navegação:** a barra lateral continua. A barra no alto do esboço fica
+    para quando ele decidir.
 - **Obra** (etapa 3, 2026-12-26):
   - **No alto,** o caminho (coleção e movimento), o título, o título original
     em itálico e a língua.

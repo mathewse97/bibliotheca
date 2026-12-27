@@ -172,8 +172,7 @@ function convCard(c){
 }
 function vConversas(){
   const cs = Object.values(D.conversations||{});
-  return `<div class="ph"><div class="eyebrow">Acervo</div><h1>Conversas</h1>
-  <p class="sub">Livros de coleções diferentes que respondem à mesma pergunta. A coleção é um argumento em sequência; a conversa junta quem responde, e cada livro continua morando na coleção dele.</p></div>
+  return `${pageHead('Acervo','Conversas',[[cs.length,cs.length===1?'conversa':'conversas']])}
   ${cs.length?`<div class="cvlist">${cs.map(convCard).join('')}</div>`:'<p class="muted">Nenhuma conversa ainda.</p>'}`;
 }
 function vConversa(id){
@@ -247,6 +246,14 @@ const HOME_ORDER=['history','philosophy','greco-roman','political-thought','reli
   'survival-self-sufficiency','culture','sciences','initiation','ancient-near-east-egypt'];
 const ROMAN=n=>{let r='',x=n;[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']]
   .forEach(([v,s])=>{while(x>=v){r+=s;x-=v;}});return r;};
+/* Cabeçalho comum das telas de lista (etapa 5): seção, título e contagens,
+   sem frase explicativa (§4). */
+function pageHead(eb, title, meta){
+  const m=(meta||[]).filter(x=>x&&x[0]!==undefined&&x[0]!==null);
+  return `<header class="phd">${eb?`<div class="pheb">${E(eb)}</div>`:''}<h1>${title}</h1>
+    <div class="phr" aria-hidden="true"><i></i><span class="sep"></span><i></i></div>
+    ${m.length?`<span class="meta2">${m.map(([n,l],i)=>`${i?'<i class="sep"></i>':''}<b>${n}</b>${E(l)}`).join('')}</span>`:''}</header>`;
+}
 function homeColls(){
   const all=Object.values(D.collections), pos=id=>{const i=HOME_ORDER.indexOf(id);return i<0?999:i;};
   return all.slice().sort((a,b)=>pos(a.id)-pos(b.id));
@@ -376,8 +383,7 @@ function vCatalogo(){
   let list = catFilter(all, f);
   list.sort((a,b)=> (a.title_pt||'').localeCompare(b.title_pt||'','pt'));
   const opt=(v,l,cur)=>`<option value="${E(v)}"${cur===v?' selected':''}>${E(l)}</option>`;
-  return `<h1>Catálogo</h1>
-  <p class="muted small">Todas as obras da biblioteca, de todas as coleções.</p>
+  return `${pageHead('Acervo','Catálogo',[[all.length,'obras'],[colls.length,'coleções']])}
   <div class="withrail"><div class="maincol">
   <div class="filters top">
     <select id="fc">${opt('','Todas as coleções',f.coll)}${opt('__none','Sem coleção',f.coll)}${colls.map(c=>opt(c.id,c.title_pt,f.coll)).join('')}</select>
@@ -524,9 +530,9 @@ function rowWork(w, n){
 }
 
 function vColecoes(){
-  return `<div class="ph"><div class="eyebrow">Acervo</div><h1>Coleções</h1>
-  <p class="sub">Uma coleção é um argumento com uma sequência, não uma pasta.</p></div>
-  <div class="cgrid">${Object.values(D.collections).map(collCard).join('')}</div>`;
+  const ks=homeColls();
+  return `${pageHead('Acervo','Coleções',[[ks.length,'coleções'],[Object.keys(D.works).length,'obras']])}
+  <div class="bgrid">${ks.map(bustCard).join('')}</div>`;
 }
 function vColecao(id){
   const k = C(id); if(!k) return '<p>Coleção não encontrada.</p>';
@@ -1252,10 +1258,14 @@ function vAutor(id){
   const a = A(id); if(!a) return '<p>Autor não encontrado.</p>';
   const ws = (a.works||[]).map(W).filter(Boolean);
   const colls = new Set(); ws.forEach(w=>w.memberships.forEach(m=>colls.add(m.collection)));
-  return `<h1>${E(a.name_display||id)}</h1>
-  ${a.dates?`<p class="muted">${E(a.dates)}</p>`:''}
-  <h2>Obras</h2><div class="rows">${ws.map(w=>rowWork(w)).join('')}</div>
-  ${colls.size?`<h2>Aparece em</h2><p>${[...colls].map(c=>lk('colecao/'+c,(C(c)||{}).title_pt||c)).join(' · ')}</p>`:''}`;
+  const cov = w => { const de=w.display_edition, p=de&&P(de.publication); return p&&p.cover&&(p.cover.data_uri||p.cover.relative_path)||''; };
+  return `<header class="phd ahd">${a.dates?`<div class="pheb">${E(a.dates)}</div>`:''}<h1>${E(a.name_display||id)}</h1>
+    <div class="phr" aria-hidden="true"><i></i><span class="sep"></span><i></i></div>
+    <span class="meta2"><b>${ws.length}</b>${ws.length===1?'obra':'obras'}${colls.size?`<i class="sep"></i><b>${colls.size}</b>${colls.size===1?'coleção':'coleções'}`:''}</span>
+    ${colls.size?`<div class="acolls">${[...colls].map(c=>lk('colecao/'+c,(C(c)||{}).title_pt||c)).join('<i class="sep"></i>')}</div>`:''}</header>
+  <div class="agrid">${ws.map(w=>{ const c=cov(w), m=(w.memberships||[])[0];
+    return `<a class="acard reveal" href="#/obra/${encodeURIComponent(w.id)}">${c?`<img src="${c}" alt="" loading="lazy">`:`<span class="anc"><span>${E(wTitle(w.id))}</span></span>`}
+      <span class="at">${E(wTitle(w.id))}</span>${w.date_written?`<span class="ad">${E(w.date_written)}</span>`:''}${m?`<span class="ac">${E(m.collection_title).replace(/\//g,'/<wbr>')}</span>`:''}</a>`; }).join('')}</div>`;
 }
 
 /* ---------- capa e aquisição --------------------------------------------
@@ -1320,17 +1330,11 @@ function vAutores(){
   const tr = all.filter(a=>(a.role||'author')!=='author');
   const pubsOf = id => Object.values(D.publications).filter(p=>
       (p.contains||[]).some(c=>(c.translator||[]).includes(id)));
-  return `<h1>Autores</h1>
-  <p class="muted small">Quem assina obra. Tradutores e estabelecedores de texto vivem no mesmo
-     arquivo — não há outro lugar para pessoas que não são autores — mas são contados à parte:
-     somá-los fazia esta biblioteca anunciar mais autores do que obras.</p>
+  return `${pageHead('Acervo','Autores',[[as.length,'autores'],[tr.length||null,'tradutores']])}
   <div class="rows">${as.map(a=>`<div class="row"><div class="n">${(a.works||[]).length}</div>
     <div class="t">${lk('autor/'+a.id,a.name_display||a.id)}
     <div class="au">${(a.works||[]).map(w=>wTitle(w)).join(' · ')}</div></div><div></div></div>`).join('')}</div>
   ${tr.length?`<h2>Tradutores e estabelecedores de texto <span class="b">${tr.length}</span></h2>
-  <p class="muted small">Você escolheu edições por tradutor. Isto existe para que essa escolha seja
-     visível e verificável — foi assim que apareceu que <i>O Banquete</i> é o único Platão fora da
-     série que você adotou para os outros diálogos.</p>
   <div class="rows">${tr.map(a=>{const ps=pubsOf(a.id);
     return `<div class="row"><div class="n">${ps.length||''}</div>
     <div class="t">${E(a.name_display||a.id)}
@@ -1346,7 +1350,7 @@ function vLeitura(){
   const g = {}; rows.forEach(r=>{(g[r.rs]=g[r.rs]||[]).push(r)});
   const order=['lendo','relendo','nao-lido','lido','abandonado'];
   const pubs = Object.values(D.publications).map(p=>({p, ow: readState('publication',p.id,'ownership')||'nenhum'}));
-  return `<h1>Leitura e acervo</h1>
+  return `${pageHead('Você','Leitura e acervo',[[rows.filter(r=>READ_DONE(r.rs)).length,'lidas'],[rows.filter(r=>r.rs==='lendo'||r.rs==='relendo').length,'lendo'],[pubs.filter(x=>x.ow==='tenho').length,'exemplares']])}
   ${order.filter(k=>g[k]).map(k=>`<h2>${E(VAL_PT[k]||k)} <span class="b">${g[k].length}</span></h2>
     <div class="rows">${g[k].map(r=>`<div class="row"><div class="n">${thumbWork(r.w)}</div>
       <div class="t">${lk('obra/'+r.w.id,wTitle(r.w.id))}<div class="au">${E(wAuthors(r.w.id))}</div></div>
@@ -1612,8 +1616,7 @@ function vRevisao(){
   const kinds=[...new Set(ds.map(d=>d.kind))];
   const colls=[...new Set(ds.flatMap(d=>d.collections||[]))];
   setTimeout(decApply,0);
-  return `<div class="ph"><div class="eyebrow">Curadoria</div><h1>Decisões</h1>
-  <p class="sub">O que espera uma resposta sua, com o que muda em cada escolha. Nada é aplicado à biblioteca sem você.</p></div>
+  return `${pageHead('Curadoria','Decisões')}
   <div class="dtabs">
     <button class="dtab" data-st="decidir" onclick="decTab('decidir')"><b>${cnt('decidir')}</b> Para decidir</button>
     <button class="dtab" data-st="aguardando" onclick="decTab('aguardando')"><b>${cnt('aguardando')}</b> Aguardando</button>
@@ -1632,7 +1635,6 @@ function vRevisao(){
   <div class="dempty" id="dempty" style="display:none">Nada aqui com estes filtros.</div></div></div>
   ${(D.issues||[]).length?`<div class="panel"><p class="small" style="margin:0">${D.issues.length} referência(s) quebrada(s) nos arquivos. Peça ao Claude para resolver.</p></div>`:''}
   <h2>Histórico de cada coleção</h2>
-  <p class="small muted" style="margin:-4px 0 10px">O registro completo do trabalho feito em cada coleção.</p>
   ${D.reviews.map(r=>{const t=(C(r.collection)||{}).title_pt||r.collection||'(coleção)';
     return `<details class="panel"><summary><b>${E(t)}</b></summary><div class="prose">${r.body_html}</div></details>`;}).join('')}
   <div class="dtoast" id="dtoast">Resposta copiada. Cole na conversa.</div>`;
@@ -1642,8 +1644,7 @@ function vEstado(){
   const yaml = stateYaml();
   const n = pendCount();
   const canSave = !!(window.showDirectoryPicker || window.showSaveFilePicker);
-  return `<div class="ph"><div class="eyebrow">Você</div><h1>Estado pessoal</h1>
-  <p class="sub">Suas marcações de leitura e de exemplares.</p></div>
+  return `${pageHead('Você','Estado pessoal')}
   <div class="panel ${n?'prov':''}"><p style="margin:0">${n
     ? `<b>${n} alteraç${n===1?'ão':'ões'} ainda não salva${n===1?'':'s'}.</b> Se fechar esta aba, elas se perdem.`
     : `Tudo salvo.${LASTSAVED?` Última gravação às ${E(LASTSAVED)}.`:''}`}</p></div>
@@ -1739,7 +1740,7 @@ function copyState(){
 }
 
 function vBusca(q){
-  q=(q||'').toLowerCase().trim(); if(!q) return '<h1>Busca</h1><p class="muted">Escreva algo acima.</p>';
+  q=(q||'').toLowerCase().trim(); if(!q) return pageHead('','Busca');
   const hit=(s)=>plainRefs(s).toLowerCase().includes(q);   /* a marcação [[...]] não entra na busca */
   const ws=Object.values(D.works).filter(w=>hit(w.title_pt)||hit(w.title_original)||hit(w.id)||hit(wAuthors(w.id))
     ||w.memberships.some(m=>hit(m.why_here)));
@@ -1749,7 +1750,8 @@ function vBusca(q){
   const as=Object.values(D.authors).filter(a=>hit(a.name_display)&&(a.works||[]).length);
   const gs=D.gaps.filter(g=>hit(g.statement)||hit(g.id)||(g.candidates||[]).some(c=>hit(c.work_title)));
   const sec=(t,items)=>items.length?`<h2>${t} <span class="b">${items.length}</span></h2><div class="rows">${items.join('')}</div>`:'';
-  return `<h1>Busca: ${E(q)}</h1>
+  const tot=ws.length+cs.length+cvs.length+ps.length+as.length+gs.length;
+  return `${pageHead('Busca','“'+E(q)+'”',[[tot,tot===1?'resultado':'resultados']])}
   ${sec('Obras', ws.map(w=>rowWork(w)))}
   ${sec('Coleções', cs.map(c=>`<div class="row"><div class="n"></div><div class="t">${lk('colecao/'+c.id,c.title_pt)}<div class="au">${E(c.question||'')}</div></div><div></div></div>`))}
   ${sec('Conversas', cvs.map(c=>`<div class="row"><div class="n">↔</div><div class="t">${lk('conversa/'+c.id,c.question)}${c.subtitle?` <span class="cvst">${E(c.subtitle)}</span>`:''}<div class="au">${E(c.summary||'')}</div></div><div></div></div>`))}
@@ -1951,8 +1953,7 @@ function vPubs(){
   const f = state.pub||{};
   const all = Object.values(D.publications);
   const list = pubFilter(all, f);
-  return `<h1>Publicações</h1>
-  <p class="muted small">As edições registradas na biblioteca.</p>
+  return `${pageHead('Acervo','Publicações',[[all.length,'edições']])}
   <div class="withrail"><div class="maincol">
   <p class="small muted">${list.length} de ${all.length}</p>
   <div class="rows">${list.map(p=>`<div class="row"><div class="n">${coverImg(p,'sm')||'<span class="nothumb"></span>'}</div>
