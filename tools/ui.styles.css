@@ -2084,3 +2084,8 @@ body[data-route=autores] #view .row .au{display:-webkit-box;-webkit-line-clamp:1
 }
 @media(min-width:901px){.azbar{flex-wrap:nowrap;justify-content:space-between;gap:0;padding:10px 4px}.azbar button{min-width:0;flex:1 1 0;max-width:30px;font-size:12.5px}}
 .rows:empty{display:none}
+/* ==== Revisão, lote 3: celular ==== */
+@media(max-width:760px){
+  .bcard .bt.wide{font-size:14.5px;letter-spacing:.01em;line-height:1.2}
+  .bcard .bt.long{font-size:12.5px}
+}

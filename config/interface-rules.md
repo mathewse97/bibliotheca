@@ -651,6 +651,12 @@ e pelo Início.
   - **Leitura e acervo:** cada grupo mostra 24 obras, em ordem alfabética, e
     um botão para as outras. "Seus exemplares" lista só o que tem posse
     marcada.
+- **Revisão, lote 3 — celular** (2026-12-27):
+  - **Cartões das coleções:** nomes longos em letra menor, para caber em duas
+    linhas.
+  - **Guia do ano:** no celular não se reserva altura para o mês mais longo
+    nem para o texto dos temas; a página encolhe junto com o conteúdo, sem
+    vãos.
 - **Obra** (etapa 3, 2026-12-26):
   - **No alto,** o caminho (coleção e movimento), o título, o título original
     em itálico e a língua.
