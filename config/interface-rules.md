@@ -626,6 +626,22 @@ e pelo Início.
   - **Conversas:** cartões com borda fina.
   - **Navegação:** a barra lateral continua. A barra no alto do esboço fica
     para quando ele decidir.
+- **Revisão de componentes** (lote 1, 2026-12-27, pedido de revisão completa):
+  - **Selos** (indispensável, exigente, complementar, 2 coleções…): pílulas
+    finas de contorno dourado, em versalete; nada de fundo cinza.
+  - **Seletores e campos de data/texto:** pílula com contorno dourado e seta
+    própria em dourado; nunca a seta do sistema.
+  - **Filtros do painel lateral:** o escolhido ganha filete dourado à esquerda.
+  - **Grupos do catálogo** (letra, autor, coleção): letra grande dourada.
+  - **Lista completa da coleção:** movimentos com algarismo romano dourado e
+    filete no alto, sem caixa; a etiqueta Box em dourado cheio.
+  - **Card de consulta:** títulos em versalete dourado, botões em pílula.
+  - **Conversa:** cabeçalho centrado como nas outras páginas; grupos com
+    losango e filete.
+  - **Decisões:** abas em pílula; o histórico em linhas com losango. Os
+    registros sem coleção aparecem pelo assunto e a data, nunca "(coleção)".
+  - **Celular:** a trilha (Visão geral • …) some; fica só o "Voltar". Títulos
+    nunca são hifenizados, só a prosa.
 - **Obra** (etapa 3, 2026-12-26):
   - **No alto,** o caminho (coleção e movimento), o título, o título original
     em itálico e a língua.
