@@ -595,3 +595,18 @@ e pelo Início.
       dele.
   - **A lista completa continua abaixo dos nichos,** com os boxes, os selos e o
     estado de leitura.
+- **Obra** (etapa 3, 2026-12-26):
+  - **No alto,** o caminho (coleção e movimento), o título, o título original
+    em itálico e a língua.
+  - **A capa no centro,** entre duas elipses douradas. Em volta ficam autor,
+    data, lugar e edição (com páginas).
+    - Sem edição escolhida, um volume sóbrio com título e autor ocupa o lugar
+      da capa.
+    - Em telas estreitas, os quatro dados descem para uma grade abaixo da capa.
+  - **"Sobre a obra" e "Como ler" lado a lado,** num painel. Os itens de "Como
+    ler" ganham um losango numerado.
+  - **As relações viram cartões "Conversa com",** com capa, tipo de relação,
+    título e autor.
+  - **O resto da página continua como era:** "Antes de ler", "Nas coleções",
+    "Nas conversas", "Edições", "Por que esta edição", alternativas, "Sua
+    leitura" e o painel lateral.

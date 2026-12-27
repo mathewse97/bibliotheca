@@ -863,7 +863,7 @@ const VAL_PT = {
   nenhum:'Não tenho', 'quero-comprar':'Quero comprar', encomendado:'Encomendado', tenho:'Tenho', dispensei:'Dispensei'};
 const LANG_PT = {pt:'Português','pt-BR':'Português','pt-PT':'Português (Portugal)',en:'Inglês',de:'Alemão',fr:'Francês',
   es:'Espanhol',it:'Italiano',grc:'Grego antigo',la:'Latim',akk:'Acádio',he:'Hebraico',pi:'Páli',sa:'Sânscrito',
-  zh:'Chinês',ar:'Árabe',ru:'Russo'};
+  zh:'Chinês',ar:'Árabe',ru:'Russo',da:'Dinamarquês',nl:'Holandês',sv:'Sueco',no:'Norueguês',ja:'Japonês',pl:'Polonês',cs:'Tcheco',hu:'Húngaro',fa:'Persa',egy:'Egípcio antigo',sux:'Sumério',got:'Gótico',non:'Nórdico antigo',ang:'Inglês antigo',fro:'Francês antigo',ga:'Irlandês',cy:'Galês',el:'Grego',tr:'Turco',ko:'Coreano',syc:'Siríaco',arc:'Aramaico',hbo:'Hebraico bíblico'};
 const REL_PT = {complements:'Complementa', requires:'Precisa ter lido', prerequisite_for:'É base para',
   prepares_for:'Ajuda a ler', prepared_by:'Ajuda ter lido',
   same_tradition_as:'Mesma tradição que', continued_by:'Continuada por', continues:'Continua',
@@ -1017,6 +1017,61 @@ function altsBlock(w){
 }
 
 /* ---------- Obra --------------------------------------------------------- */
+/* ---------- página da obra (etapa 3 do visual escuro e dourado) ---------- */
+/* "Como ler" vem como lista: rótulo em negrito e texto. Vira itens com
+   losango numerado; se não for lista, fica como prosa. */
+function lerItens(h){
+  const lis=[...String(h).matchAll(/<li>([\s\S]*?)<\/li>/gi)].map(m=>m[1]);
+  if(!lis.length || /<p>/i.test(String(h).replace(/<ul>[\s\S]*<\/ul>/i,''))) return null;
+  return lis.map(li=>{ const m=/^\s*<strong>([\s\S]*?):?\s*<\/strong>:?\s*([\s\S]*)$/i.exec(li);
+    let lb=m?m[1].replace(/:$/,'').trim():'', tx=m?m[2]:li;
+    lb=lb.replace(/^Onde está o centro$/i,'O centro');
+    tx=tx.replace(/^\s*([a-zà-ú])/,c=>c.toUpperCase());
+    return {lb, tx}; });
+}
+function obraHero(w){
+  const id=w.id, t=wTitle(id);
+  const de=w.display_edition, p=de&&P(de.publication);
+  const src=p&&p.cover&&(p.cover.data_uri||p.cover.relative_path);
+  const m0=(w.memberships||[])[0];
+  const orig=(w.title_original && w.title_original!==t) ? w.title_original : '';
+  const PL=(D.lugar_tema||{}).places||{};
+  const lugares=(w.places||[]).map(k=>PL[k]).filter(Boolean);
+  const aus=(w.authors||[]);
+  const fact=(cls,lbl,val,sub)=>val?`<div class="ofact ${cls}"><span class="dot"></span><div><div class="ol">${lbl}</div><div class="ov">${val}</div>${sub?`<div class="os">${sub}</div>`:''}</div></div>`:'';
+  const facts=[
+    fact('f1', aus.length>1?'Autores':'Autor', aus.map(a=>lk('autor/'+a,(A(a)||{}).name_display||a)).join(', ')||'<span class="unk">a confirmar</span>'),
+    fact('f2','Escrito em', E(w.date_written||'')),
+    fact('f3', lugares.length>1?'Lugares':'Lugar', lugares.map(E).join(', ')),
+    fact('f4','Edição', p?lk('publicacao/'+p.id,[p.publisher,p.year].filter(Boolean).map(E).join(', ')):'', p&&p.pages?`${p.pages} páginas`:'')].join('');
+  return `<section class="ohero">
+    ${m0?`<div class="crumb2">${lk('colecao/'+m0.collection, m0.collection_title)}${m0.movement?`<i class="sep"></i><span>${E(m0.movement)}</span>`:''}</div>`:''}
+    <h1 class="${t.length>34?'long':''}">${E(t)}</h1>
+    ${orig||w.original_language?`<div class="orig">${orig?`<i>${E(orig)}</i>`:''}${orig&&w.original_language?'<i class="sep"></i>':''}${w.original_language?`<span>${E(langPt(w.original_language))}</span>`:''}</div>`:''}
+    <div class="ostage">
+      <div class="ring r1"></div><div class="ring r2"></div>
+      ${src?`<img class="ocover" src="${src}" alt="Capa de ${E(p.title_as_published||t)}">`:`<div class="ocover none" aria-hidden="true"><span class="ont">${E(t)}</span><i></i><span class="ona">${E(wAuthors(id))}</span></div>`}
+      ${facts}
+    </div>
+  </section>`;
+}
+function obraLer(sobre, ler){
+  if(!sobre.length && !ler.length) return '';
+  const it=ler.length&&lerItens(ler[0]);
+  const lerHtml=ler.length?(it?it.map((x,i)=>`<div class="oli"><span class="dia"><i></i><b>${ROMAN(i+1)}</b></span>
+      <p>${x.lb?`<span class="ol">${E(x.lb)}</span>`:''}${x.tx}</p></div>`).join(''):`<div class="prose">${ler[0]}</div>`):'';
+  return `<section class="oread${sobre.length&&ler.length?'':' one'}">
+    ${sobre.length?`<div id="s-sobre"><h2 class="osh">Sobre a obra</h2><div class="prose">${sobre.join('')}</div></div>`:''}
+    ${ler.length?`<div id="s-ler"><h2 class="osh">Como ler</h2>${lerHtml}</div>`:''}
+  </section>`;
+}
+function obraRels(rels){
+  if(!rels.length) return '';
+  return `<h2 id="s-relacoes" class="osh">Conversa com</h2><div class="orels">${rels.map(r=>{const t=W(r.target);
+    return `<a class="orel" href="#/obra/${encodeURIComponent(r.target)}">${t?thumbWork(t):'<span class="nothumb"></span>'}
+      <span class="orx"><span class="ol">${E(REL_PT[r.type]||r.type)}</span><span class="ot">${E(t?wTitle(r.target):r.target)}</span>
+      <span class="oa">${E(t?wAuthors(r.target):'')}</span></span></a>`;}).join('')}</div>`;
+}
 function vObra(id){
   const w = W(id); if(!w) return '<p>Obra não encontrada.</p>';
   const pubs = w.publications||[];
@@ -1027,18 +1082,11 @@ function vObra(id){
   /* "Como ler": a pergunta, o centro e a postura de leitura desta obra
      (interface-rules §13). Opcional: sem ela, nada aparece */
   const ler = [sec['Como ler']].filter(h=>h && !vazio(h));
-  const facts = [
-    (w.title_original && w.title_original!==wTitle(id)) ? ['Título original', E(w.title_original)] : null,
-    w.original_language ? ['Língua original', E(langPt(w.original_language))] : null,
-    w.date_written ? ['Data', E(w.date_written)] : null].filter(Boolean);
   const rels = [...(w.relations||[]), ...(w.relations_in||[]).filter(r=>!ORDER_IN.includes(r.type))];
-  return `<h1>${E(wTitle(id))}</h1>
-  <p class="muted">${(w.authors||[]).map(a=>lk('autor/'+a,(A(a)||{}).name_display||a)).join(', ')||'Autoria a confirmar'}</p>
-  ${facts.length?`<dl class="kv">${facts.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:''}
+  return `${obraHero(w)}
+  ${obraLer(sobre, ler)}
   <div class="withrail"><div class="maincol">
-  ${sobre.length?`<h2 id="s-sobre">Sobre a obra</h2><div class="panel prose">${sobre.join('')}</div>`:''}
   ${antesBlock(w)}
-  ${ler.length?`<h2 id="s-ler">Como ler</h2><div class="panel prose">${ler.join('')}</div>`:''}
 
   ${w.memberships.length?`<h2 id="s-colecoes">Nas coleções</h2><div class="rows">${w.memberships.map(m=>`<div class="row stack">
     <div class="n">${m.n}</div>
@@ -1064,9 +1112,7 @@ function vObra(id){
   ${pubs.length?whyBlock(w):''}
   ${altsBlock(w)}
 
-  ${rels.length?`<h2 id="s-relacoes">Relações</h2><div class="rows">${rels.map(r=>`<div class="row"><div class="n">↔</div><div class="t">
-     <span class="small muted">${E(REL_PT[r.type]||r.type)}</span> ${wLink(r.target)}
-     ${r.note?`<div class="small muted">${mdi(r.note)}</div>`:''}</div><div></div></div>`).join('')}</div>`:''}
+  ${obraRels(rels)}
 
   <div id="s-leitura">${personalPanel('work', id)}</div>
   </div>${railObra(w, {sobre:sobre.length, antes:(w.relations_in||[]).some(r=>ORDER_IN.includes(r.type)), ler:ler.length, rels:rels.length})}</div>`;
@@ -1122,7 +1168,7 @@ function railObra(w, has){
 
   const secs=[has.sobre&&['s-sobre','Sobre a obra'], has.antes&&['s-antes','Antes de ler'], has.ler&&['s-ler','Como ler'],
     (w.memberships||[]).length&&['s-colecoes','Nas coleções'], (w.conversations||[]).length&&['s-conversas','Nas conversas'], ['s-edicoes','Edições'],
-    has.rels&&['s-relacoes','Relações'], ['s-leitura','Sua leitura (detalhes)']].filter(Boolean);
+    has.rels&&['s-relacoes','Conversa com'], ['s-leitura','Sua leitura (detalhes)']].filter(Boolean);
   out.push(`<div class="rcard"><h4>Nesta página</h4><div class="rnav">${secs.map(([id,l])=>
     `<button type="button" onclick="railJump('${id}')"><span class="k">↓</span><span>${l}</span><span></span></button>`).join('')}</div></div>`);
   return `<aside class="rail" aria-label="Resumo da obra">${out.join('')}</aside>`;
