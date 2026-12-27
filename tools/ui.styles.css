@@ -2051,3 +2051,36 @@ details.rvd[open]>summary::before{background:var(--accent)}
 details.rvd>summary b{font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.03em;color:var(--ink)}
 details.rvd>summary:hover b{color:var(--accent)}
 details.rvd>.prose{padding:4px 4px 28px 24px}
+
+/* ==== Revisão, lote 2: listas longas ==== */
+.azbar{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin:0 0 6px;padding:10px 0;
+  background:color-mix(in srgb,var(--ground) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border-bottom:1px solid color-mix(in srgb,var(--accent) 22%,transparent)}
+.azbar button{all:unset;cursor:pointer;min-width:24px;height:26px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;
+  font-family:var(--serif);font-size:13px;color:var(--accent);transition:background .2s,color .2s}
+.azbar button:hover{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.azbar button:disabled{color:var(--muted);opacity:.35;cursor:default;background:none}
+.gh[data-az]{scroll-margin-top:60px}
+/* linhas compactas nas listas de muitas entradas */
+body[data-route=catalogo] #view .rows .row,body[data-route=publicacoes] #view .rows .row,
+body[data-route=autores] #view .rows .row,body[data-route=leitura] #view .rows .row,body[data-route=busca] #view .rows .row{padding:10px 8px!important;gap:14px!important}
+body[data-route=catalogo] #view .row .cover,body[data-route=publicacoes] #view .row .cover,body[data-route=leitura] #view .row .cover,body[data-route=busca] #view .row .cover,
+body[data-route=catalogo] #view .row .nothumb,body[data-route=publicacoes] #view .row .nothumb,body[data-route=leitura] #view .row .nothumb,body[data-route=busca] #view .row .nothumb{width:38px!important;height:auto;max-height:58px}
+body[data-route=catalogo] #view .row .t>a,body[data-route=publicacoes] #view .row .t>a,body[data-route=autores] #view .row .t>a,body[data-route=leitura] #view .row .t>a,body[data-route=busca] #view .row .t>a{font-size:15px;line-height:1.3}
+body[data-route=autores] #view .row .au{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.morebtn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:center;align-items:center;width:100%;height:46px;margin-top:10px;border-radius:999px;
+  border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);font-family:var(--serif);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.morebtn:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+@media(max-width:900px){
+  body[data-route=catalogo] #view .rows .row,body[data-route=publicacoes] #view .rows .row,body[data-route=autores] #view .rows .row,
+  body[data-route=leitura] #view .rows .row,body[data-route=busca] #view .rows .row{grid-template-columns:38px 1fr!important;padding:9px 2px!important;gap:4px 12px!important}
+  body[data-route=catalogo] #view .row .meta,body[data-route=publicacoes] #view .row .meta,body[data-route=leitura] #view .row .meta,body[data-route=busca] #view .row .meta{grid-column:2!important;margin:2px 0 0!important;padding:0!important;justify-content:flex-start}
+  body[data-route=catalogo] #view .row .meta:empty,body[data-route=publicacoes] #view .row .meta:empty,body[data-route=leitura] #view .row .meta:empty,body[data-route=busca] #view .row .meta:empty{display:none}
+  body[data-route=autores] #view .rows .row{grid-template-columns:22px 1fr!important}
+  body[data-route=autores] #view .row>div:last-child:empty{display:none}
+  .azbar{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -16px 6px;padding:8px 12px}
+  .azbar::-webkit-scrollbar{display:none}
+  .azbar button{min-width:30px;height:30px;flex:none;font-size:14px}
+}
+@media(min-width:901px){.azbar{flex-wrap:nowrap;justify-content:space-between;gap:0;padding:10px 4px}.azbar button{min-width:0;flex:1 1 0;max-width:30px;font-size:12.5px}}
+.rows:empty{display:none}

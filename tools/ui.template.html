@@ -333,6 +333,33 @@ function groupKeys(w, mode){
 }
 const GEMPTY={autor:'Autoria por confirmar',colecao:'Sem coleção',
               editora:'Sem edição registrada',tradutor:'Sem tradutor registrado'};
+/* Índice A–Z das listas longas (revisão, lote 2): cada cabeçalho de letra
+   leva data-az; depois do desenho, uma barra fixa salta para a letra. */
+const azKey = t => { const c=String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^[^\p{L}\p{N}]+/u,'').charAt(0).toUpperCase();
+  return /[A-Z]/.test(c)?c:'#'; };
+function azRows(items, keyFn, rowFn){
+  const g={}; items.forEach(x=>{const k=azKey(keyFn(x)); (g[k]=g[k]||[]).push(x);});
+  const ks=Object.keys(g).sort((a,b)=>a==='#'?-1:b==='#'?1:a.localeCompare(b));
+  return '<div class="rows">'+ks.map(k=>`<div class="gh" data-az="${k}"><span>${k==='#'?'0–9':k}</span><span>${g[k].length}</span></div>`+g[k].map(rowFn).join('')).join('')+'</div>';
+}
+function azMount(){
+  const hs=[...document.querySelectorAll('#view .gh[data-az]')]; if(hs.length<6) return;
+  const first=hs[0].closest('.rows'); if(!first) return;
+  const have=new Set(hs.map(h=>h.dataset.az));
+  const bar=document.createElement('nav'); bar.className='azbar'; bar.setAttribute('aria-label','Índice');
+  bar.innerHTML=['#',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].filter(k=>k!=='#'||have.has('#')).map(k=>
+    `<button type="button" data-k="${k}"${have.has(k)?'':' disabled'}>${k==='#'?'0–9':k}</button>`).join('');
+  bar.onclick=e=>{const b=e.target.closest('button[data-k]'); if(!b||b.disabled) return;
+    const h=document.querySelector(`#view .gh[data-az="${b.dataset.k}"]`); if(!h) return;
+    window.scrollTo({top:h.getBoundingClientRect().top+scrollY-bar.offsetHeight-6});};
+  first.before(bar);
+}
+/* Lista que mostra as primeiras n e um botão para o resto */
+const MORE={};
+function moreRows(key, arr, n, fn){
+  if(arr.length<=n+6 || MORE[key]) return arr.map(fn).join('');
+  return arr.slice(0,n).map(fn).join('')+`<button type="button" class="morebtn" onclick="MORE['${key}']=1;rerender()">Mostrar as outras ${arr.length-n}</button>`;
+}
 function grouped(list, mode){
   const g={};
   list.forEach(w=>{
@@ -341,7 +368,7 @@ function grouped(list, mode){
   });
   const keys=Object.keys(g).sort((a,b)=>a.localeCompare(b,'pt'));
   return '<div class="rows">'+keys.map(k=>
-    `<div class="gh"><span>${E(k)}</span><span>${g[k].length}</span></div>`+
+    `<div class="gh"${mode?'':` data-az="${E(k)}"`}><span>${E(k)}</span><span>${g[k].length}</span></div>`+
     g[k].map(w=>rowWork(w)).join('')).join('')+'</div>';
 }
 
@@ -1331,9 +1358,9 @@ function vAutores(){
   const pubsOf = id => Object.values(D.publications).filter(p=>
       (p.contains||[]).some(c=>(c.translator||[]).includes(id)));
   return `${pageHead('Acervo','Autores',[[as.length,'autores'],[tr.length||null,'tradutores']])}
-  <div class="rows">${as.map(a=>`<div class="row"><div class="n">${(a.works||[]).length}</div>
+  ${azRows(as, a=>a.name_display||a.id, a=>`<div class="row"><div class="n">${(a.works||[]).length}</div>
     <div class="t">${lk('autor/'+a.id,a.name_display||a.id)}
-    <div class="au">${(a.works||[]).map(w=>wTitle(w)).join(' · ')}</div></div><div></div></div>`).join('')}</div>
+    <div class="au">${(a.works||[]).map(w=>wTitle(w)).join(' · ')}</div></div><div></div></div>`)}
   ${tr.length?`<h2>Tradutores e estabelecedores de texto <span class="b">${tr.length}</span></h2>
   <div class="rows">${tr.map(a=>{const ps=pubsOf(a.id);
     return `<div class="row"><div class="n">${ps.length||''}</div>
@@ -1346,17 +1373,18 @@ function vAutores(){
 function vLeitura(){
   const rows = Object.values(D.works).map(w=>({w,
     rs: readState('work',w.id,'reading_status')||'nao-lido',
-    pp: readState('work',w.id,'priority_personal')}));
+    pp: readState('work',w.id,'priority_personal')})).sort((a,b)=>wTitle(a.w.id).localeCompare(wTitle(b.w.id),'pt'));
   const g = {}; rows.forEach(r=>{(g[r.rs]=g[r.rs]||[]).push(r)});
   const order=['lendo','relendo','nao-lido','lido','abandonado'];
   const pubs = Object.values(D.publications).map(p=>({p, ow: readState('publication',p.id,'ownership')||'nenhum'}));
   return `${pageHead('Você','Leitura e acervo',[[rows.filter(r=>READ_DONE(r.rs)).length,'lidas'],[rows.filter(r=>r.rs==='lendo'||r.rs==='relendo').length,'lendo'],[pubs.filter(x=>x.ow==='tenho').length,'exemplares']])}
   ${order.filter(k=>g[k]).map(k=>`<h2>${E(VAL_PT[k]||k)} <span class="b">${g[k].length}</span></h2>
-    <div class="rows">${g[k].map(r=>`<div class="row"><div class="n">${thumbWork(r.w)}</div>
+    <div class="rows">${moreRows('lt-'+k, g[k], 24, r=>`<div class="row"><div class="n">${thumbWork(r.w)}</div>
       <div class="t">${lk('obra/'+r.w.id,wTitle(r.w.id))}<div class="au">${E(wAuthors(r.w.id))}</div></div>
-      <div class="meta">${r.pp?`<span class="b acc">prioridade ${E(VAL_PT[r.pp]||r.pp)}</span>`:''}</div></div>`).join('')}</div>`).join('')}
+      <div class="meta">${r.pp?`<span class="b acc">prioridade ${E(VAL_PT[r.pp]||r.pp)}</span>`:''}</div></div>`)}</div>`).join('')}
   <h2>Seus exemplares</h2>
-  <div class="rows">${pubs.map(x=>`<div class="row"><div class="n">${coverImg(x.p,'sm')||'<span class="nothumb"></span>'}</div>
+  ${!pubs.some(x=>x.ow!=='nenhum')?`<p class="small muted">Nenhum exemplar marcado. ${lk('publicacoes','Ver as publicações')}</p>`:''}
+  <div class="rows">${pubs.filter(x=>x.ow!=='nenhum').map(x=>`<div class="row"><div class="n">${coverImg(x.p,'sm')||'<span class="nothumb"></span>'}</div>
     <div class="t">${lk('publicacao/'+x.p.id,pubTitulo(x.p))}
       <div class="au">${[x.p.publisher,x.p.year].filter(Boolean).map(E).join(', ')}</div></div>
     <div class="meta"><span class="b ${x.ow==='tenho'?'ok':''}">${E(VAL_PT[x.ow]||x.ow)}</span></div></div>`).join('')}</div>`;
@@ -1963,10 +1991,10 @@ function vPubs(){
   return `${pageHead('Acervo','Publicações',[[all.length,'edições']])}
   <div class="withrail"><div class="maincol">
   <p class="small muted">${list.length} de ${all.length}</p>
-  <div class="rows">${list.map(p=>`<div class="row"><div class="n">${coverImg(p,'sm')||'<span class="nothumb"></span>'}</div>
-    <div class="t">${lk('publicacao/'+p.id,p.title_as_published||p.id)}
+  ${list.length?azRows(list.slice().sort((a,b)=>pubTitulo(a).localeCompare(pubTitulo(b),'pt')), p=>pubTitulo(p), p=>`<div class="row"><div class="n">${coverImg(p,'sm')||'<span class="nothumb"></span>'}</div>
+    <div class="t">${lk('publicacao/'+p.id,pubTitulo(p))}
       <div class="au">${[p.publisher,p.year].filter(Boolean).map(E).join(', ')}</div></div>
-    <div class="meta">${buyLink(p)}</div></div>`).join('')||'<div class="row"><div class="unk">Nada corresponde a estes filtros.</div></div>'}</div>
+    <div class="meta">${buyLink(p)}</div></div>`):'<div class="rows"><div class="row"><div class="unk">Nada corresponde a estes filtros.</div></div></div>'}
   </div>${pubRail(all, f)}</div>`;
 }
 /* ---------- Guia do ano (#/plano) ---------------------------------------
@@ -2492,6 +2520,7 @@ function render(){
   nav(); updateSaveUI();
   window.scrollTo(0, scrollMem[location.hash||'#/'] || 0);
   if(r==='plano') gpMount();
+  azMount();
   const fc=$('#fc'),fr=$('#fr'),fd=$('#fd');
   if(fc)fc.onchange=e=>setSub('cat','coll',e.target.value);
   if(fr)fr.onchange=e=>setSub('cat','rs',e.target.value);

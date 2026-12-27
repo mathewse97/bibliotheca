@@ -642,6 +642,15 @@ e pelo Início.
     registros sem coleção aparecem pelo assunto e a data, nunca "(coleção)".
   - **Celular:** a trilha (Visão geral • …) some; fica só o "Voltar". Títulos
     nunca são hifenizados, só a prosa.
+- **Revisão, lote 2 — listas longas** (2026-12-27):
+  - **Índice A–Z fixo** no alto do Catálogo (sem agrupar), Autores e
+    Publicações; salta para a letra. Publicações e Autores passam a ter
+    cabeçalho de letra.
+  - **Linhas compactas** nessas listas, na Leitura e na Busca: capa pequena;
+    no celular os selos ficam sob o autor, sem coluna própria.
+  - **Leitura e acervo:** cada grupo mostra 24 obras, em ordem alfabética, e
+    um botão para as outras. "Seus exemplares" lista só o que tem posse
+    marcada.
 - **Obra** (etapa 3, 2026-12-26):
   - **No alto,** o caminho (coleção e movimento), o título, o título original
     em itálico e a língua.
