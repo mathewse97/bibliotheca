@@ -264,7 +264,7 @@ function bustCard(k,i){
   return `<a class="bcard reveal" href="${href}">
     ${img?`<span class="bimg" style="background-image:url('${img}');background-position:center ${E((k.image.position)||'30%')}"></span>`
          :`<span class="bnone" aria-hidden="true">${icon('#/colecoes')}</span>`}
-    <span class="btxt"><span class="bn">${ROMAN(i+1)}</span><span class="bt${t.split(/[\s\/]+/).some(w=>w.length>13)?' long':''}">${E(t).replace(/\//g,'/<wbr>')}</span>
+    <span class="btxt"><span class="bn">${ROMAN(i+1)}</span><span class="bt${t.split(/[\s\/]+/).some(w=>w.length>13)?' long':t.length>22?' wide':''}">${E(t).replace(/\//g,'/<wbr>')}</span>
     <span class="meta2"><b>${k.member_count}</b>obras${mv?`<i class="sep mvx"></i><b class="mvx">${mv}</b><span class="mvx">movimentos</span>`:''}</span></span></a>`;
 }
 function homeSearch(ev){
@@ -2279,6 +2279,8 @@ function gpAll(){ gpLocal(); gpHero(); gpFios(); gpTimeline(); gpEdit(); gpReser
 function gpReserve(){
   const hero = document.getElementById('gp-hero'), below = document.getElementById('gp-below'); if(!hero) return;
   const keep = [GP.sel, GP.ix]; hero.style.minHeight = below.style.minHeight = '';
+  /* no celular a reserva vira vão: a página só cresce ou encolhe abaixo das setas */
+  if(matchMedia('(max-width:900px)').matches) return;
   let hh = 0, bh = 0; GP.measure = true;
   for(let m=0;m<12;m++){ const n = Math.max(1, gpItems(m).length);
     for(let k=0;k<n;k++){ GP.sel = m; GP.ix = k; gpHero(); hh = Math.max(hh, hero.offsetHeight); bh = Math.max(bh, below.offsetHeight); } }
@@ -2374,8 +2376,10 @@ function gpFios(){
     c.onmouseenter = ()=>show(i); c.onmouseleave = ()=>show(GP.fio);
     c.onclick = ()=>{ GP.fio = GP.fio===i ? null : i; show(GP.fio); }; });
   ft.style.minHeight = ''; let mh = 0;
+  if(!matchMedia('(max-width:900px)').matches){
   th.forEach(x=>{ ft.textContent = x.text||''; mh = Math.max(mh, ft.offsetHeight); });
   ft.style.minHeight = mh + 'px';
+  }
   if(GP.fio!==null && GP.fio>=th.length) GP.fio = null;
   show(GP.fio);
 }
